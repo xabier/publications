@@ -3,6 +3,8 @@
 - **Authors:** Xabier E. Barandiaran, Pablo G. de la Torre, Marta Pérez-Verdugo
 - **Year:** 2026
 - **Type:** Preprint
+- **Publisher:** SocArXiv
+- **DOI:** [10.31235/osf.io/cbv4d_v1](https://doi.org/10.31235/osf.io/cbv4d_v1)
 - **Keywords:** Intention economy, Generative AI, Intentionality, Midtended cognition, Extractivism of the will, Dividuality, Computational general intellect, Technopolitics, Attention economy
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/
@@ -148,7 +150,7 @@ Withdrawal is not an option: digital detox is a privilege, and abstention would 
 
 ## Cite
 
-Barandiaran, X. E., de la Torre, P. G., & Pérez-Verdugo, M. (2026). *A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect* [Preprint].
+Barandiaran, X. E., de la Torre, P. G., & Pérez-Verdugo, M. (2026). *A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect* [Preprint]. SocArXiv. https://doi.org/10.31235/osf.io/cbv4d_v1
 
 BibTeX: https://publications.barandiaran.net/citations/2026-a-critique-of-the-new-technopolitical.bib · RIS: https://publications.barandiaran.net/citations/2026-a-critique-of-the-new-technopolitical.ris
 
