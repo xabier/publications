@@ -61,6 +61,46 @@
    "keywords_note": "",
    "featured": false,
    "talks": [],
+   "materials": [
+    {
+     "kind": "translation",
+     "lang": "es",
+     "label": "Versión en español",
+     "note": "Machine translation (AI)",
+     "title": "Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)",
+     "url": "https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf"
+    },
+    {
+     "kind": "video",
+     "label": "Video summary",
+     "note": "AI-generated with NotebookLM",
+     "title": "Video summary of the paper (AI-generated with NotebookLM)",
+     "url": "https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4"
+    },
+    {
+     "kind": "slides",
+     "title": "Hacia una economía tecnopolítica de la intención",
+     "date": "2026-06",
+     "host": "XX Jornadas de Economía Crítica, Bilbao",
+     "lang": "ES",
+     "url": "https://publications.barandiaran.net/slides/2026-06-economia-tecnopolitica-de-la-intencion-jornadas-economia-critica.pdf"
+    },
+    {
+     "kind": "slides",
+     "title": "A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI",
+     "date": "2026-11-07",
+     "host": "reFIA 2026, Santiago de Compostela",
+     "url": "https://publications.barandiaran.net/slides/2026-11-critique-of-the-new-intention-economy-refia.pdf"
+    },
+    {
+     "kind": "slides",
+     "title": "Crítica de la nueva economía de la intención",
+     "date": "2026-12-03",
+     "host": "Seminario de Filosofía, EHU",
+     "lang": "ES",
+     "url": "https://publications.barandiaran.net/slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf"
+    }
+   ],
    "has_summary": false,
    "presentation": null,
    "reviews": [],
@@ -73,6 +113,7 @@
     "html": "https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html",
     "txt": "https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt",
     "audio": "https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b",
+    "podcast": "https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a",
     "bibtex": "https://publications.barandiaran.net/citations/2026-a-critique-of-the-new-technopolitical.bib",
     "ris": "https://publications.barandiaran.net/citations/2026-a-critique-of-the-new-technopolitical.ris"
    }

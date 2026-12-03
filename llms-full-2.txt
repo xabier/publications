@@ -2,6 +2,46 @@
 
 > Newest first. Generated 2026-12-03. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-3.txt.
 
+## Defining Collective Identities in Technopolitical Interaction Networks
+
+- **Authors:** Xabier E. Barandiaran, Antonio Calleja-López, Emanuele Cozzo
+- **Year:** 2020
+- **Type:** Journal Article
+- **Published in:** Frontiers in Psychology, 11
+- **Publisher:** Frontiers
+- **DOI:** [10.3389/fpsyg.2020.01549](https://doi.org/10.3389/fpsyg.2020.01549)
+- **Keywords:** Collective identity, Social identity, Social interaction, Digital networks, Social network analysis, Technopolitics
+- **Landing page:** https://publications.barandiaran.net/p/2020-defining-collective-identities-in-technopolitical-interaction/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2020-defining-collective-identities-in-technopolitical-interaction.pdf)
+
+### Abstract
+
+We are currently witnessing the emergence of new forms of collective identities and a redefinition of the old ones through networked digital interactions, and these can be explicitly measured and analysed. We distinguish between three major trends on the development of the concept of identity in the realm of the social: 1) an essentialist sense (based on conditions and properties shared by members of a group), 2) a representational or ideational sense (based on the application of categories by oneself or others), and 3) a relational and interactional sense (based on interaction processes between actors and their environments). The interactional approach aligns with current empirical and methodological progress in social network analysis. Moreover, it has been argued that within the network society, the notion of collective identity (Melucci, 1995) in the political field must be rethought as technologically mediated and interactive. We suggest that collective identities should be understood as recurrent, cohesive and coordinated communicative interaction networks. We here propose that such identities can be depicted by a) mapping and filtering a relevant interaction network, b) delimiting a set of communities, c) determining the strongly connected component(s) of such communities (the core identity) in a directed graph and d) defining the identity audiences and sources within the community. This technical graph-theoretical characterization is explained and justified in detail through a toy model and applied to three empirical case studies to characterize political identities in: party politics (communicative interaction in Twitter during the Spanish elections in 2018), contentious politics in confrontation (in Twitter) during Catalan strike for independence (2019) and the multitudinous identity of Spanish Indignados/15 social movement in Facebook fan pages (2011). We discuss how the proposed definition is useful to delimit and characterize the internal structure of collective identities in technopolitical interaction networks, we suggest how the proposed methods can be improved and complemented with other approaches and draw the theoretical implications of understanding collective identities as emerging from interaction networks in a progressive platformization of social interactions in a digital world.
+
+### Cite
+
+Barandiaran, X. E., Calleja-López, A., & Cozzo, E. (2020). Defining Collective Identities in Technopolitical Interaction Networks. *Frontiers in Psychology*, *11*. https://doi.org/10.3389/fpsyg.2020.01549
+
+---
+
+## Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo
+
+- **Authors:** Xabier E. Barandiaran
+- **Year:** 2020
+- **Type:** Book Chapter
+- **Published in:** DecidimFest20: Democracia y tecnología en tiempos de emergencia
+- **Publisher:** Ajuntament de Barcelona, Barcelona
+- **URL:** https://xabier.barandiaran.net/wp-content/uploads/2025/10/barandiaran.pdf
+- **Topics (assigned by the site; no author keywords):** Technopolitics, Decidim
+- **Landing page:** https://publications.barandiaran.net/p/2020-autonomia-tecnopolitica-que-significa-y-porque/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2020-autonomia-tecnopolitica-que-significa-y-porque.pdf)
+
+### Cite
+
+Barandiaran, X. E. (2020). Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo. In Decidim (Ed.), *DecidimFest20: Democracia y tecnología en tiempos de emergencia*. Ajuntament de Barcelona. https://xabier.barandiaran.net/wp-content/uploads/2025/10/barandiaran.pdf
+
+---
+
 ## Artificial Democratic Life. Re-engineering the autonomy of the social, a research program
 
 - **Authors:** Xabier E. Barandiaran
@@ -746,47 +786,5 @@ According to the sensorimotor approach, perception is a form of embodied know-ho
 ### Cite
 
 Buhrmann, T., Di Paolo, E. A., & Barandiaran, X. E. (2013). A dynamical systems account of sensorimotor contingencies. *Frontiers in Cognition*, *4*, 285. https://doi.org/10.3389/fpsyg.2013.00285
-
----
-
-## Informe para el diseño de políticas e infra- estructura para publicaciones académicas y colaboración científica
-
-- **Authors:** Xabier E. Barandiaran
-- **Year:** 2013
-- **Type:** Report
-- **Publisher:** IAEN (Instituto de Altos Estudios Nacionales), Quito, Ecuador
-- **URL:** http://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2013_-_informe_politicas_e_infraestructura_ciencia_abierta_y_colaborativa_-_iaen-flok.pdf
-- **Topics (assigned by the site; no author keywords):** Informe, Diseño, Políticas
-- **Landing page:** https://publications.barandiaran.net/p/2013-informe-para-el-diseno-de-politicas/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-informe-para-el-diseno-de-politicas.pdf)
-
-### Abstract
-
-Se detalla a continuación un breve análisis de los requisitos, modelos y plataformas para publicaciones de revistas científicas o académicas de libre acceso (Open Access), los obstáculos principales para que una nueva revista de esta naturaleza se pueda abrir paso en el ecosistema internacional de publicaciones y algunas guías de cómo superar dicho obstáculos. En la segunda parte de este informe se describen una serie de lineamiento y se introducen una serie de herramientas para facilitar procesos de investigación académica colaborativa (desde la gestión bibliográfica hasta la escritura colaborativa, pasando por la liberación de datos estructurados y la gestión de proyectos).
-
-### Cite
-
-Barandiaran, X. E. (2013). *Informe para el diseño de políticas e infra- estructura para publicaciones académicas y colaboración científica*. IAEN (Instituto de Altos Estudios Nacionales). http://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2013_-_informe_politicas_e_infraestructura_ciencia_abierta_y_colaborativa_-_iaen-flok.pdf
-
----
-
-## The situated HKB model: how sensorimotor spatial coupling can alter oscillatory brain dynamics
-
-- **Authors:** Miguel Aguilera, Manuel G. Bedia, Bruno A. Santos, Xabier E. Barandiaran
-- **Year:** 2013
-- **Type:** Journal Article
-- **Published in:** Frontiers in Computational Neuroscience, 7
-- **DOI:** [10.3389/fncom.2013.00117](https://doi.org/10.3389/fncom.2013.00117)
-- **Keywords:** HKB model, Situated HKB model, Embodied cognition, Sensorimotor coupling, Coordination dynamics, Dynamical analysis, Neurodynamics
-- **Landing page:** https://publications.barandiaran.net/p/2013-the-situated-hkb-model-how-sensorimotor/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-the-situated-hkb-model-how-sensorimotor.pdf)
-
-### Abstract
-
-Despite the increase of both dynamic and embodied/situated approaches in cognitive science, there is still little research on how coordination dynamics under a closed sensorimotor loop might induce qualitatively different patterns of neural oscillations compared to those found in isolated systems. We take as a departure point the Haken-Kelso-Bunz (HKB) model, a generic model for dynamic coordination between two oscillatory components, which has proven useful for a vast range of applications in cognitive science and whose dynamical properties are well understood. In order to explore the properties of this model under closed sensorimotor conditions we present what we call the situated HKB model: a robotic model that performs a gradient climbing task and whose “brain” is modeled by the HKB equation. We solve the differential equations that define the agent-environment coupling for increasing values of the agent’s sensitivity (sensor gain), finding different behavioral strategies. These results are compared with two different models: a decoupled HKB with no sensory input and a passively-coupled HKB that is also decoupled but receives a structured input generated by a situated agent. We can precisely quantify and qualitatively describe how the properties of the system, when studied in coupled conditions, radically change in a manner that cannot be deduced from the decoupled HKB models alone. We also present the notion of neurodynamic signature as the dynamic pattern that correlates with a specific behavior and we show how only a situated agent can display this signature compared to an agent that simply receives the exact same sensory input. To our knowledge, this is the first analytical solution of the HKB equation in a sensorimotor loop and qualitative and quantitative analytic comparison of spatially coupled vs. decoupled oscillatory controllers. Finally, we discuss the limitations and possible generalization of our model to contemporary neuroscience and philosophy of mind.
-
-### Cite
-
-Aguilera, M., Bedia, M. G., Santos, B. A., & Barandiaran, X. E. (2013). The situated HKB model: how sensorimotor spatial coupling can alter oscillatory brain dynamics. *Frontiers in Computational Neuroscience*, *7*. https://doi.org/10.3389/fncom.2013.00117
 
 ---

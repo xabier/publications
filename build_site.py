@@ -285,6 +285,12 @@ def entry_html(r, e):
             lab = {"pdf": "Preprint" if r["Item Type"] == "preprint" else "PDF"}.get(kind, label_)
             acts.append(f'<a class="pub-action" href="{esc(e["links"][kind])}" target="_blank" '
                         f'rel="noopener" title="{esc(tip)}">{lab}</a>')
+    for m in e.get("materials", []):
+        if m["kind"] in ("translation", "video"):
+            lab = ("Video" if m["kind"] == "video" else
+                   {"es": "Español", "eu": "Euskara", "en": "English"}.get(m.get("lang", ""), "Translation"))
+            acts.append(f'<a class="pub-action" href="{esc(m.get("path") or m["url"])}" target="_blank" '
+                        f'rel="noopener" title="{esc(m["title"])}">{lab}</a>')
     if not any(k in e["links"] for k in ("pdf", "html", "txt")):
         acts.append('<span class="pub-action-none">No open-access version yet</span>')
     if e["talks"]:
@@ -294,6 +300,16 @@ def entry_html(r, e):
             rows.append(f'<li><a href="{esc(tk["url"])}" target="_blank" rel="noopener">{esc(tk["title"])}</a> '
                         f'<span class="talk-meta">{esc(m)}</span></li>')
         lab = "Talk" if len(rows) == 1 else f"Talks ({len(rows)})"
+        acts.append(f'<details class="pub-details pub-talks"><summary class="pub-action-btn">{lab}</summary>'
+                    f'<div class="pub-panel pub-talks-panel"><ul class="talk-list">{"".join(rows)}</ul></div></details>')
+    slides = [m for m in e.get("materials", []) if m["kind"] == "slides"]
+    if slides:
+        rows = []
+        for m in slides:
+            meta = " · ".join(x for x in (m.get("date"), m.get("host"), m.get("lang")) if x)
+            rows.append(f'<li><a href="{esc(m.get("path") or m["url"])}" target="_blank" rel="noopener">{esc(m["title"])}</a> '
+                        f'<span class="talk-meta">{esc(meta)}</span></li>')
+        lab = "Slides" if len(rows) == 1 else f"Slides ({len(rows)})"
         acts.append(f'<details class="pub-details pub-talks"><summary class="pub-action-btn">{lab}</summary>'
                     f'<div class="pub-panel pub-talks-panel"><ul class="talk-list">{"".join(rows)}</ul></div></details>')
     L.append('        <div class="pub-actions">\n          ' + "\n          ".join(acts) + "\n        </div>")
@@ -309,6 +325,8 @@ def card_html(r, e):
     bits += [lab for k, lab in (("audio", "Audio"), ("podcast", "Podcast")) if k in e["links"]]
     if e["talks"]:
         bits.append("1 talk" if len(e["talks"]) == 1 else f"{len(e['talks'])} talks")
+    kinds = [m["kind"] for m in e.get("materials", [])]
+    bits += [lab for k, lab in (("translation", "Translation"), ("slides", "Slides"), ("video", "Video")) if k in kinds]
     venue = r["Publication Title"] or r["Publisher"]
     cover = cover_of(e["slug"])
     img = f'<img class="feat-cover" src="{cover}" alt="" width="54" loading="lazy">' if cover else ""
@@ -426,6 +444,7 @@ def main():
     featured = set(site.get("featured", []))
     media = site.get("media", {})
     talks = site.get("talks", {})
+    materials = site.get("materials", {})
     redirects = site.get("redirects", {})
     old_by_new = {}
     for old, new in redirects.items():
@@ -484,6 +503,8 @@ def main():
             "abstract_html": "",
             "summary_html": open(sp, encoding="utf-8").read().strip() if os.path.exists(sp) else "",
             "talks": talks.get(k, []),
+            "materials": [m for m in materials.get(k, [])
+                          if m.get("url") or (m.get("path") and os.path.exists(os.path.join(ROOT, m["path"])))],
             "presentation": load_presentation(slug),
             "reviews": reviews_of(k),
             "links": links,

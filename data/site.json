@@ -122,7 +122,8 @@
   },
   "3F5W5D5B": {
    "txt": "txt/Barandiaran2026_IntentionEconomy.txt",
-   "audio": "audio/2026-a-critique-of-the-new-technopolitical.m4b"
+   "audio": "audio/2026-a-critique-of-the-new-technopolitical.m4b",
+   "podcast": "podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a"
   }
  },
  "talks": {
@@ -325,5 +326,48 @@
   ]
  },
  "_reviews_about": "Published reviews of a book: {book's Zotero key: [Zotero keys of the reviews]}. sync_zotero.py reads their metadata into data/reviews.json; they are listed on the book's landing page.",
- "_presentations_about": "data/presentations/{slug}.html: the author's presentation of a book (e.g. its blog post), shown as 'About the book'. First line: <!-- source: URL | title: ... | date: YYYY-MM-DD | lang: en -->."
+ "_presentations_about": "data/presentations/{slug}.html: the author's presentation of a book (e.g. its blog post), shown as 'About the book'. First line: <!-- source: URL | title: ... | date: YYYY-MM-DD | lang: en -->.",
+ "materials": {
+  "3F5W5D5B": [
+   {
+    "kind": "translation",
+    "lang": "es",
+    "label": "Versión en español",
+    "note": "Machine translation (AI)",
+    "title": "Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)",
+    "path": "pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf"
+   },
+   {
+    "kind": "video",
+    "label": "Video summary",
+    "note": "AI-generated with NotebookLM",
+    "title": "Video summary of the paper (AI-generated with NotebookLM)",
+    "path": "videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4"
+   },
+   {
+    "kind": "slides",
+    "title": "Hacia una economía tecnopolítica de la intención",
+    "date": "2026-06",
+    "host": "XX Jornadas de Economía Crítica, Bilbao",
+    "lang": "ES",
+    "path": "slides/2026-06-economia-tecnopolitica-de-la-intencion-jornadas-economia-critica.pdf"
+   },
+   {
+    "kind": "slides",
+    "title": "A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI",
+    "date": "2026-11-07",
+    "host": "reFIA 2026, Santiago de Compostela",
+    "path": "slides/2026-11-critique-of-the-new-intention-economy-refia.pdf"
+   },
+   {
+    "kind": "slides",
+    "title": "Crítica de la nueva economía de la intención",
+    "date": "2026-12-03",
+    "host": "Seminario de Filosofía, EHU",
+    "lang": "ES",
+    "path": "slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf"
+   }
+  ]
+ },
+ "_materials_about": "Translations, slides and videos of a publication: {ZoteroKey: [{kind: translation|slides|video, title, path or url, optional label, note, lang, date, host}]}. Shown as tiles and a Slides section on the landing page, and as links on the homepage."
 }

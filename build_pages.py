@@ -241,6 +241,10 @@ def build_record(e, rec, node):
         "talks": [{"url": t["url"], "title": t["title"],
                    "meta": t.get("meta") or " · ".join(x for x in (t.get("date"), t.get("host"), t.get("lang")) if x)}
                   for t in e["talks"]],
+        **({"materials": [dict({k: v for k, v in m.items() if k != "path"},
+                              url=m.get("url") or f"{BASE}/{m['path']}") for m in e["materials"]]}
+           if e.get("materials") else {}),
+        "_materials": e.get("materials", []),
         "has_summary": bool(e["summary_html"]),
         "presentation": ({k: v for k, v in e["presentation"].items() if k != "html"}
                          if e.get("presentation") else None),
@@ -333,6 +337,15 @@ def jsonld(r):
                    ("audio", "audio/mp4"), ("podcast", "audio/mp4")):
         if k in r["links"]:
             media.append({"@type": "MediaObject", "contentUrl": r["links"][k], "encodingFormat": fmt})
+    fmt = {"pdf": "application/pdf", "mp4": "video/mp4", "m4a": "audio/mp4"}
+    for m in r.get("materials", []):
+        ext = m["url"].rsplit(".", 1)[-1].lower()
+        if m["kind"] == "translation":
+            node.setdefault("workTranslation", []).append(
+                {"@type": "CreativeWork", "name": m["title"], "url": m["url"], "inLanguage": m.get("lang", "")})
+        else:
+            media.append({"@type": "VideoObject" if m["kind"] == "video" else "PresentationDigitalDocument",
+                          "name": m["title"], "contentUrl": m["url"], **({"encodingFormat": fmt[ext]} if ext in fmt else {})})
     if media:
         node["associatedMedia"] = media
     if "pdf" in r["links"]:
@@ -543,9 +556,21 @@ def resource_index(r):
     if "podcast" in L:
         tiles.append(("Listen", "Podcast", " · ".join(x for x in ("Short audio summary", fsize(L["podcast"])) if x),
                       "../../" + L["podcast"], True))
+    for m in r.get("_materials", []):
+        href = "../../" + m["path"] if m.get("path") else m["url"]
+        size = fsize(m["path"]) if m.get("path") else ""
+        if m["kind"] == "translation":
+            tiles.append(("Read", m.get("label") or "Translation",
+                          " · ".join(x for x in (m.get("note", ""), size) if x), href, True))
+        elif m["kind"] == "video":
+            tiles.append(("Watch", m.get("label") or "Video",
+                          " · ".join(x for x in (m.get("note", ""), size) if x), href, True))
     if r["talks"]:
         n = len(r["talks"])
         tiles.append(("Watch", "Talk" if n == 1 else f"{n} talks", "Video recordings", "#talks", False))
+    nsl = sum(1 for m in r.get("_materials", []) if m["kind"] == "slides")
+    if nsl:
+        tiles.append(("Slides", "Slides" if nsl == 1 else f"{nsl} presentations", "PDF slides from talks", "#slides", False))
     if r["_summary_html"]:
         tiles.append(("Summary", "Extended summary", "Key ideas with quotes", "#summary", False))
     if r["_presentation_html"]:
@@ -587,6 +612,8 @@ def resource_index(r):
         toc.append(("reviews", "Reviews"))
     if r["talks"]:
         toc.append(("talks", "Talks"))
+    if nsl:
+        toc.append(("slides", "Slides"))
     toc += [("cite", "Cite"), ("details", "Publication details")]
     return ('<nav class="pub-index" aria-label="Available for this publication">\n'
             '        <div class="res-grid">\n          ' + "\n          ".join(cards) + "\n        </div>\n"
@@ -663,6 +690,17 @@ def render_page(r, newer, older, bibtex):
             + (f' <span class="talk-meta">{esc(t["meta"])}</span>' if t["meta"] else "") + "</li>"
             for t in r["talks"])
         sections.append(f'<section id="talks" class="pub-section">\n<h2>Talks and video</h2>\n'
+                        f'<ul class="talk-list">\n{items}\n</ul>\n</section>')
+    slides = [m for m in r.get("_materials", []) if m["kind"] == "slides"]
+    if slides:
+        items = "\n".join(
+            f'<li><a href="{esc("../../" + m["path"] if m.get("path") else m["url"])}" target="_blank" rel="noopener">'
+            f'{esc(m["title"])}</a>'
+            + (lambda meta: f' <span class="talk-meta">{esc(meta)}</span>' if meta else "")(
+                " · ".join(x for x in (m.get("date"), m.get("host"), m.get("lang"),
+                                       fsize(m["path"]) if m.get("path") else "") if x))
+            + "</li>" for m in slides)
+        sections.append(f'<section id="slides" class="pub-section">\n<h2>Slides</h2>\n'
                         f'<ul class="talk-list">\n{items}\n</ul>\n</section>')
     cite = [f'<section id="cite" class="pub-section">\n<h2>Cite</h2>',
             f'<p class="pub-citation" id="apa">{r["_citation_html"]}</p>',
@@ -816,6 +854,11 @@ def render_md(r, bibtex=None, full=True, heading="#"):
           if k in r["links"]]
     if au:
         L.append(f"- **Audio:** {' · '.join(au)}")
+    for kind, lab in (("translation", "Translations"), ("video", "Video"), ("slides", "Slides")):
+        ms = [m for m in r.get("materials", []) if m["kind"] == kind]
+        if ms:
+            L.append(f"- **{lab}:** " + " · ".join(
+                f"[{m['title']}]({m['url']})" + (f" ({m['date']})" if m.get("date") else "") for m in ms))
     L.append("")
     sub = heading + "#"
     if r["abstract"]:
@@ -893,6 +936,9 @@ How to read this site (for AI agents and crawlers):
             extra.append(f"{len(r['reviews'])} review" + ("s" if len(r["reviews"]) > 1 else ""))
         if r["talks"]:
             extra.append("talks")
+        for kind, lab in (("translation", "translation"), ("slides", "slides"), ("video", "video")):
+            if any(m["kind"] == kind for m in r.get("materials", [])):
+                extra.append(lab)
         L.append(f"- [{r['title']}]({r['links']['markdown']}): "
                  f"{short_authors(r)} ({r['year']}). {r['type_label']}"
                  + (f", {r['venue']}" if r["venue"] else "") + "."
