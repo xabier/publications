@@ -12,6 +12,7 @@ Writes
   p/{slug}/index.html   landing page (people, Google Scholar, Zotero, agents)
   p/{slug}/index.md     the same content as Markdown (AI agents)
   p/{slug}/index.json   the same record as JSON
+  cards/{slug}.png      link-preview image (og:image), drawn by og_card.py
   publications.json     every record, structured
   publications.csl.json CSL-JSON (Zotero, pandoc, citation tools)
   all.bib / all.ris     every citation in one file
@@ -34,6 +35,8 @@ import re
 import shutil
 import sys
 from xml.sax.saxutils import escape as xml_escape
+
+import og_card
 
 BASE = "https://publications.barandiaran.net"
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -658,6 +661,15 @@ def cover_path(slug):
 def render_page(r, newer, older, bibtex):
     slug = r["slug"]
     cover = cover_path(slug)
+    # link preview (Telegram, Mastodon, Bluesky…): the card drawn by og_card.py
+    card = og_card.path(slug)
+    if card:
+        og_image = (f'<meta property="og:image" content="{BASE}/{card}">\n'
+                    f'<meta property="og:image:width" content="{og_card.W}">\n'
+                    f'<meta property="og:image:height" content="{og_card.H}">\n'
+                    f'<meta property="og:image:alt" content="{esc(r["title"])}">')
+    else:
+        og_image = f'<meta property="og:image" content="{BASE}/{cover}">' if cover else ""
     cover_img = ""
     if cover:
         href = "../../" + r["_local"]["pdf"] if "pdf" in r["_local"] else "../../" + cover
@@ -787,8 +799,8 @@ def render_page(r, newer, older, bibtex):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{r['id']}">
-{f'<meta property="og:image" content="{BASE}/{cover}">' if cover else ''}
-<meta name="twitter:card" content="summary">
+{og_image}
+<meta name="twitter:card" content="{'summary_large_image' if card else 'summary'}">
 {highwire(r)}
 <script type="application/ld+json">
 {ld}
@@ -1164,6 +1176,9 @@ def run(entries):
         if r["_presentation_html"]:
             r["_presentation_html"] = link_internal(r["_presentation_html"], doimap)
 
+    # ---- link-preview cards (cards/{slug}.png), before the pages that point to them
+    cards_drawn, cards_total = og_card.build(chron)
+
     # ---- landing pages
     live = set()
     for i, r in enumerate(chron):
@@ -1244,6 +1259,7 @@ def run(entries):
 
     size = lambda fn: os.path.getsize(os.path.join(ROOT, fn)) // 1024
     print(f"Landing pages: {len(live)} in p/  (stale removed: {stale or 'none'})")
+    print(f"Preview cards: {cards_total} in cards/  (redrawn: {cards_drawn})")
     print(f"index.html {size('index.html')} KB · llms.txt {size('llms.txt')} KB · "
           f"llms-full.txt {size('llms-full.txt')} KB · publications.json {size('publications.json')} KB")
     print(f"llms-full.txt split into {len(parts)} parts: "
