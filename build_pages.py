@@ -13,6 +13,8 @@ Writes
   p/{slug}/index.md     the same content as Markdown (AI agents)
   p/{slug}/index.json   the same record as JSON
   cards/{slug}.png      link-preview image (og:image), drawn by og_card.py
+(landing pages of publications with audio get a "Listen" section: player.js,
+ durations and chapters read from the files by audiometa.py)
   publications.json     every record, structured
   publications.csl.json CSL-JSON (Zotero, pandoc, citation tools)
   all.bib / all.ris     every citation in one file
@@ -36,6 +38,7 @@ import shutil
 import sys
 from xml.sax.saxutils import escape as xml_escape
 
+import audiometa
 import og_card
 
 BASE = "https://publications.barandiaran.net"
@@ -339,10 +342,15 @@ def jsonld(r):
     elif r["url"]:
         node["sameAs"] = r["url"]
     media = []
-    for k, fmt in (("pdf", "application/pdf"), ("postprint", "application/pdf"), ("html", "text/html"), ("txt", "text/plain"),
-                   ("audio", "audio/mp4"), ("podcast", "audio/mp4")):
+    for k, fmt in (("pdf", "application/pdf"), ("postprint", "application/pdf"), ("html", "text/html"), ("txt", "text/plain")):
         if k in r["links"]:
             media.append({"@type": "MediaObject", "contentUrl": r["links"][k], "encodingFormat": fmt})
+    for t in audio_tracks(r):
+        node_a = {"@type": "AudioObject", "name": f'{t["name"]}: {r["title"]}',
+                  "contentUrl": r["links"][t["kind"]], "encodingFormat": "audio/mp4"}
+        if t["duration"]:
+            node_a["duration"] = audiometa.iso8601(t["duration"])
+        media.append(node_a)
     fmt = {"pdf": "application/pdf", "mp4": "video/mp4", "m4a": "audio/mp4"}
     for m in r.get("materials", []):
         ext = m["url"].rsplit(".", 1)[-1].lower()
@@ -538,6 +546,72 @@ def absolute_links(fragment):
     return fragment.replace('href="../', f'href="{BASE}/p/')
 
 
+AUDIO_KINDS = [  # (kind, name on the page, default note, what the download is)
+    ("audio", "Audio narration", "Full paper", "audiobook"),
+    ("podcast", "Podcast", "Audio summary", "file"),
+]
+
+
+def audio_tracks(r):
+    """The audio files of a publication, with what audiometa.py reads from them
+    (duration, chapters). Cached on the record: tiles, JSON-LD and the player use it."""
+    if "_audio" in r:
+        return r["_audio"]
+    tracks = []
+    for kind, name, default, what in AUDIO_KINDS:
+        path = r["_local"].get(kind)
+        if not path:
+            continue
+        meta = audiometa.probe(os.path.join(ROOT, path))
+        dur = meta.get("duration") or 0
+        if meta and not meta.get("streamable"):
+            print(f"  ! {path}: {meta['why']}. Fix (lossless): python3 audiometa.py --fix")
+        note = r["_media_notes"].get(kind, default)
+        if dur:   # the exact duration is shown: drop a hand-written "about 1 hour" from the note
+            note = " · ".join(p for p in note.split(" · ") if not re.match(r"(?i)about\b.*\b(hours?|min)", p.strip()))
+        tracks.append({"kind": kind, "id": f"listen-{kind}", "name": name, "what": what, "path": path,
+                       "note": note, "duration": dur, "length": audiometa.human(dur) if dur else "",
+                       "size": fsize(path), "chapters": meta.get("chapters", [])})
+    r["_audio"] = tracks
+    return tracks
+
+
+def listen_section(r, artwork):
+    """The "Listen" section of a landing page: one player per audio file.
+    Plain <audio controls> + a chapter list, which player.js upgrades (speed, skip,
+    chapters, resume where you stopped, lock-screen controls)."""
+    tracks = audio_tracks(r)
+    if not tracks:
+        return ""
+    by = ", ".join(person_name(a) for a in r["authors"])
+    out = [f'<section id="listen" class="pub-section pub-listen" data-title="{esc(r["title"])}" '
+           f'data-artist="{esc(by)}"' + (f' data-artwork="../../{esc(artwork)}"' if artwork else "") + '>',
+           '<h2>Listen</h2>']
+    for t in tracks:
+        src = esc("../../" + t["path"])
+        ext = t["path"].rsplit(".", 1)[-1].upper()
+        out.append(f'<div class="ap" id="{t["id"]}" data-file="{esc(t["path"])}" data-label="{esc(t["name"])}"'
+                   + (f' data-duration="{t["duration"]:.2f}"' if t["duration"] else "") + '>')
+        out.append(f'<div class="ap-head"><p class="ap-title">{esc(t["name"])}</p>'
+                   f'<p class="ap-note">{esc(" · ".join(x for x in (t["note"], t["length"]) if x))}</p></div>')
+        out.append(f'<audio controls preload="none" src="{src}" title="{esc(t["name"])}: {esc(r["title"])}"></audio>')
+        if len(t["chapters"]) > 1:
+            items = "\n".join(
+                f'<li><a href="{src}#t={int(c["start"])}" data-t="{c["start"]:.3f}">'
+                f'<span class="ap-ch-name">{esc(c["title"])}</span> '
+                f'<span class="ap-ch-time">{audiometa.clock(c["start"])}</span></a></li>' for c in t["chapters"])
+            out.append(f'<details class="ap-chapters" open><summary>Chapters</summary>\n'
+                       f'<ol class="ap-chapter-list">\n{items}\n</ol></details>')
+        size = f', {t["size"]}' if t["size"] else ""
+        hint = (" with chapters, to listen offline in any audiobook or podcast app"
+                if len(t["chapters"]) > 1 else " to listen offline")
+        out.append(f'<p class="ap-foot"><a href="{src}" download>Download the {t["what"]}</a> '
+                   f'({ext}{size}){hint}.</p>')
+        out.append('</div>')
+    out.append('</section>')
+    return "\n".join(out)
+
+
 def resource_index(r):
     """The 'Available' block at the top of a landing page: one tile per thing a
     reader can open (full texts, audio, talks, summary, citation, publisher),
@@ -556,12 +630,9 @@ def resource_index(r):
         tiles.append(("Read", "Web version", "Full text as a web page", "../../" + L["html"], True))
     if "txt" in L:
         tiles.append(("Read", "Plain text", "For screen readers and text-to-speech", "../../" + L["txt"], True))
-    if "audio" in L:
-        tiles.append(("Listen", "Audio narration", " · ".join(x for x in (r["_media_notes"].get("audio", "Full paper"), fsize(L["audio"])) if x),
-                      "../../" + L["audio"], True))
-    if "podcast" in L:
-        tiles.append(("Listen", "Podcast", " · ".join(x for x in (r["_media_notes"].get("podcast", "Short audio summary"), fsize(L["podcast"])) if x),
-                      "../../" + L["podcast"], True))
+    for t in audio_tracks(r):   # opens the player on this page (section "Listen")
+        tiles.append(("Listen", t["name"], " · ".join(x for x in (t["note"], t["length"], t["size"]) if x),
+                      "#" + t["id"], False))
     for m in r.get("_materials", []):
         href = "../../" + m["path"] if m.get("path") else m["url"]
         size = fsize(m["path"]) if m.get("path") else ""
@@ -610,6 +681,8 @@ def resource_index(r):
     toc = []
     if r["abstract"]:
         toc.append(("abstract", "Abstract"))
+    if audio_tracks(r):
+        toc.append(("listen", "Listen"))
     if r["_figures_html"]:
         toc.append(("figures", "Figures and tables"))
     if r["keywords"] or r["topics"]:
@@ -687,6 +760,9 @@ def render_page(r, newer, older, bibtex):
     if r["abstract"]:
         body = r["_abstract_html"] or f"<p>{esc(r['abstract'])}</p>"
         sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
+    listen = listen_section(r, cover or card)
+    if listen:
+        sections.append(listen)
     if r["_figures_html"]:
         sections.append(f'<section id="figures" class="pub-section pub-figures">\n<h2>Figures and tables</h2>\n'
                         f'{r["_figures_html"]}\n</section>')
@@ -794,7 +870,7 @@ def render_page(r, newer, older, bibtex):
 <link rel="icon" href="{LOGO}?w=32" sizes="32x32">
 <link rel="apple-touch-icon" href="{LOGO}?w=180">
 <link rel="stylesheet" href="../../style.css">
-<meta property="og:type" content="article">
+{'<link rel="stylesheet" href="../../player.css">' + chr(10) if listen else ''}<meta property="og:type" content="article">
 <meta property="og:site_name" content="{esc(SITE_NAME)}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -850,7 +926,7 @@ def render_page(r, newer, older, bibtex):
 
 </div>
 <script src="../../page.js" defer></script>
-<script src="../../scholar-citations.js" defer></script>
+{'<script src="../../player.js" defer></script>' + chr(10) if listen else ''}<script src="../../scholar-citations.js" defer></script>
 </body>
 </html>
 """

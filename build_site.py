@@ -49,8 +49,8 @@ MEDIA = [  # (kind, label, tooltip)
     ("pdf", "Full PDF", "Open the full PDF (new tab)"),
     ("postprint", "Postprint", "Revised postprint: improved version of the published paper (PDF, new tab)"),
     ("txt", "Text", "Plain text adapted for text-to-speech / screen readers"),
-    ("audio", "Audio", "Audio narration of the full paper (M4B)"),
-    ("podcast", "Podcast", "Podcast summary (M4A)"),
+    ("audio", "Audio", "Listen to the audio narration of the full paper (player with chapters)"),
+    ("podcast", "Podcast", "Listen to the podcast about this publication"),
 ]
 
 
@@ -283,6 +283,9 @@ def entry_html(r, e):
     for kind, label_, tip in MEDIA:
         if kind in e["links"]:
             lab = {"pdf": "Preprint" if r["Item Type"] == "preprint" else "PDF"}.get(kind, label_)
+            if kind in ("audio", "podcast"):   # the player on the landing page, not the bare file
+                acts.append(f'<a class="pub-action" href="p/{slug}/#listen-{kind}" title="{esc(tip)}">{lab}</a>')
+                continue
             acts.append(f'<a class="pub-action" href="{esc(e["links"][kind])}" target="_blank" '
                         f'rel="noopener" title="{esc(tip)}">{lab}</a>')
     for m in e.get("materials", []):
