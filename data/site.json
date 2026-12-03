@@ -104,7 +104,8 @@
   "V6HMK33Q": "2003-activismo-digital-y-telematico-poder-y",
   "I7SGA7C4": "2002-adaptive-behaviour-autonomy-and-value-systems",
   "YYL5MQ94": "2017-virtual-actions-and-abstract-attitudes-chapter",
-  "R5WQRJST": "2026-incorporating-machine-others-an-enactive-exploration"
+  "R5WQRJST": "2026-incorporating-machine-others-an-enactive-exploration",
+  "3F5W5D5B": "2026-a-critique-of-the-new-technopolitical"
  },
  "redirects": {
   "2025-sensorimotor-teleology-and-goal-directedness-an": "2026-sensorimotor-teleology-and-goal-directedness-an",
@@ -118,6 +119,10 @@
   },
   "62DGAE77": {
    "postprint": "pdfs/2025-emergence-and-autonomous-agency-postprint.pdf"
+  },
+  "3F5W5D5B": {
+   "txt": "txt/Barandiaran2026_IntentionEconomy.txt",
+   "audio": "audio/2026-a-critique-of-the-new-technopolitical.m4b"
   }
  },
  "talks": {

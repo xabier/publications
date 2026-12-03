@@ -1,5 +1,35 @@
 [
  {
+  "id": "2026-a-critique-of-the-new-technopolitical",
+  "type": "article",
+  "title": "A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect",
+  "author": [
+   {
+    "family": "Barandiaran",
+    "given": "Xabier E."
+   },
+   {
+    "family": "de la Torre",
+    "given": "Pablo G."
+   },
+   {
+    "family": "Pérez-Verdugo",
+    "given": "Marta"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11
+    ]
+   ]
+  },
+  "abstract": "Whereas the attention economy captures and commodifies perceiving, the emerging intention economy captures and commodifies doing: the formation, orientation, planning, orchestration and execution of human intentions. We analyse it as a tendency of the AI stage of platform capitalism, driven by the monetisation needs of a structurally loss-making industry. Its mechanisms can be identified but are not fully consolidated yet. The hybrid forms of cognition and intentionality enabled by generative AI technologies, together with the possibility of delegating actions to artificial agents and the becoming operating system of AI services, create new ways of organising cognition, intention and action. Combining cognitive science, political economy and the philosophy of technology, and against the classical model of intention as an internal mental state, we defend an embodied, material and interactive conception of how the intention economy could unfold. It reveals a gradient of externalised digital support for commodified intentional action: suggestion proposes intentional items; persuasion orients intentionality; injection introduces foreign content into the very process of forming the intention; directed orchestration arranges and selects options we act upon; substitution, finally, executes on our behalf. We characterise the resulting technopolitical economy as an extractivism of the will, founded on the enclosure of the socially produced conditions under which wills, understood as the nested attention-intention streams, are formed and executed. Against the temptation of withdrawal, we map the communalist and statist tensors of reappropriation of the computational general intellect that could turn a technopolitical economy of intention into a technopolitical intentionality of the commons.",
+  "language": "en",
+  "keyword": "Intention economy, Generative AI, Intentionality, Midtended cognition, Extractivism of the will, Dividuality, Computational general intellect, Technopolitics, Attention economy"
+ },
+ {
   "id": "2026-incorporating-machine-others-an-enactive-exploration",
   "type": "article",
   "title": "Incorporating Machine-Others: An Enactive Exploration of Human-LLM Interactions",

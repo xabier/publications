@@ -1,6 +1,27 @@
 # Publications of Xabier E. Barandiaran — full records, part 2 of 3
 
-> Newest first. Generated 2026-11-19. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-3.txt.
+> Newest first. Generated 2026-12-03. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-3.txt.
+
+## Artificial Democratic Life. Re-engineering the autonomy of the social, a research program
+
+- **Authors:** Xabier E. Barandiaran
+- **Year:** 2019
+- **Type:** Conference Paper
+- **Published in:** The 2019 Conference on Artificial Life, 31, 11-12
+- **DOI:** [10.1162/isal_a_00131](https://doi.org/10.1162/isal_a_00131)
+- **Topics (assigned by the site; no author keywords):** Autonomy, Artificial life, Complexity
+- **Landing page:** https://publications.barandiaran.net/p/2019-artificial-democratic-life-re-engineering-the/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2019-artificial-democratic-life-re-engineering-the.pdf)
+
+### Abstract
+
+By Artificial Democratic Life we mean the design and deployment of artificial (digital) infrastructures aimed at enhancing or improving social democratic life. Artificial Life, as a discipline and as a community, has much to contribute to the contemporary challenge of redesigning democracy in the network era, in understanding and designing democracy as a form of life: one that evolves into increasingly higher complexity and diversity while preserving homeostatic invariants and designing the infrastructures capable to resiliently enhance it. We identify some opportunities and specific challenges that can be faced using Alife simulation techniques and conceptual resources.
+
+### Cite
+
+Barandiaran, X. E. (2019). Artificial Democratic Life. Re-engineering the autonomy of the social, a research program. In *The 2019 Conference on Artificial Life* (pp. 11-12). https://doi.org/10.1162/isal_a_00131
+
+---
 
 ## Towards modelling social habits: an organismically inspired evolutionary robotics approach
 
@@ -767,26 +788,5 @@ Despite the increase of both dynamic and embodied/situated approaches in cogniti
 ### Cite
 
 Aguilera, M., Bedia, M. G., Santos, B. A., & Barandiaran, X. E. (2013). The situated HKB model: how sensorimotor spatial coupling can alter oscillatory brain dynamics. *Frontiers in Computational Neuroscience*, *7*. https://doi.org/10.3389/fncom.2013.00117
-
----
-
-## Behavioral Metabolution: The Adaptive and Evolutionary Potential of Metabolism-Based Chemotaxis
-
-- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran, Ezequiel A. Di Paolo
-- **Year:** 2012
-- **Type:** Journal Article
-- **Published in:** Artificial Life, 18(1), 1-25
-- **DOI:** [10.1162/artl_a_00047](https://doi.org/10.1162/artl_a_00047)
-- **Keywords:** Metabolism, Adaptive behavior, Autopoiesis, Chemotaxis
-- **Landing page:** https://publications.barandiaran.net/p/2012-behavioral-metabolution-the-adaptive-and-evolutionary/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2012-behavioral-metabolution-the-adaptive-and-evolutionary.pdf)
-
-### Abstract
-
-We use a minimal model of metabolism-based chemotaxis to show how a coupling between metabolism and behavior can affect evolutionary dynamics in a process we refer to as behavioral metabolution. This mutual influence can function as an in-the-moment, intrinsic evaluation of the adaptive value of a novel situation, such as an encounter with a compound that activates new metabolic pathways. Our model demonstrates how changes to metabolic pathways can lead to improvement of behavioral strategies, and conversely, how behavior can contribute to the exploration and fixation of new metabolic pathways. These examples indicate the potentially important role that the interplay between behavior and metabolism could have played in shaping adaptive evolution in early life and protolife. We argue that the processes illustrated by these models can be interpreted as an unorthodox instantiation of the principles of evolution by random variation and selective retention. We then discuss how the interaction between metabolism and behavior can facilitate evolution through (i) increasing exposure to environmental variation, (ii) making more likely the fixation of some beneficial metabolic pathways, (iii) providing a mechanism for in-the-moment adaptation to changes in the environment and to changes in the organization of the organism itself, and (iv) generating conditions that are conducive to speciation.
-
-### Cite
-
-Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2012). Behavioral Metabolution: The Adaptive and Evolutionary Potential of Metabolism-Based Chemotaxis. *Artificial Life*, *18*(1), 1-25. https://doi.org/10.1162/artl_a_00047
 
 ---

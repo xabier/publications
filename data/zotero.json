@@ -5070,5 +5070,57 @@
   "pdf_attachments": [
    "storage/RZGXS64G/Cabello et al. - 2026 - Socialecological affective arrangements mapping with a small sea of many seas.pdf"
   ]
+ },
+ {
+  "Key": "3F5W5D5B",
+  "Item Type": "preprint",
+  "Publication Year": "2026",
+  "Author": "Barandiaran, Xabier E.; de la Torre, Pablo G.; Pérez-Verdugo, Marta",
+  "Editor": "",
+  "Title": "A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect",
+  "Short Title": "A Critique of the New Technopolitical Economy of Intention",
+  "Publication Title": "",
+  "Conference Name": "",
+  "Journal Abbreviation": "",
+  "ISBN": "",
+  "ISSN": "",
+  "DOI": "",
+  "Url": "",
+  "Abstract Note": "Whereas the attention economy captures and commodifies perceiving, the emerging intention economy captures and commodifies doing: the formation, orientation, planning, orchestration and execution of human intentions. We analyse it as a tendency of the AI stage of platform capitalism, driven by the monetisation needs of a structurally loss-making industry. Its mechanisms can be identified but are not fully consolidated yet. The hybrid forms of cognition and intentionality enabled by generative AI technologies, together with the possibility of delegating actions to artificial agents and the becoming operating system of AI services, create new ways of organising cognition, intention and action. Combining cognitive science, political economy and the philosophy of technology, and against the classical model of intention as an internal mental state, we defend an embodied, material and interactive conception of how the intention economy could unfold. It reveals a gradient of externalised digital support for commodified intentional action: suggestion proposes intentional items; persuasion orients intentionality; injection introduces foreign content into the very process of forming the intention; directed orchestration arranges and selects options we act upon; substitution, finally, executes on our behalf. We characterise the resulting technopolitical economy as an extractivism of the will, founded on the enclosure of the socially produced conditions under which wills, understood as the nested attention-intention streams, are formed and executed. Against the temptation of withdrawal, we map the communalist and statist tensors of reappropriation of the computational general intellect that could turn a technopolitical economy of intention into a technopolitical intentionality of the commons.",
+  "Date": "2026-11",
+  "Date Original": "2026-11",
+  "Pages": "",
+  "Issue": "",
+  "Volume": "",
+  "Series": "",
+  "Publisher": "",
+  "Place": "",
+  "Language": "en",
+  "Rights": "cc_by_4",
+  "Type": "",
+  "Number": "",
+  "Extra": "Submitted to Big Data & Society (2 December 2026). Preprint DOI pending.",
+  "Manual Tags": "Intentionality; Technopolitics; Generative AI; Attention economy; Computational general intellect; Dividuality; Extractivism of the will; Intention economy; Midtended cognition",
+  "Automatic Tags": "",
+  "Date Added": "2026-12-03 00:20:00",
+  "Date Modified": "2026-12-03 00:20:00",
+  "creators": [
+   {
+    "type": "author",
+    "family": "Barandiaran",
+    "given": "Xabier E."
+   },
+   {
+    "type": "author",
+    "family": "de la Torre",
+    "given": "Pablo G."
+   },
+   {
+    "type": "author",
+    "family": "Pérez-Verdugo",
+    "given": "Marta"
+   }
+  ],
+  "pdf_attachments": []
  }
 ]
