@@ -8,6 +8,7 @@
 - **Year:** 2026
 - **Type:** Preprint
 - **Keywords:** Intention economy, Generative AI, Intentionality, Midtended cognition, Extractivism of the will, Dividuality, Computational general intellect, Technopolitics, Attention economy
+- **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
@@ -181,7 +182,6 @@ Prokop, M., & Barandiaran, X. E. (2026). Sensorimotor Norms and Social Norms: A 
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9](https://doi.org/10.1007/978-3-032-05501-9)
 - **Keywords:** Outonomy, Autonomy, Human autonomy, Animal autonomy, Biology and politics, Contemporary philosophy of autonomy
-- **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-outonomy-fleshing-out-the-concept-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-fleshing-out-the-concept-of.pdf)
 

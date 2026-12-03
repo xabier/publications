@@ -20,9 +20,9 @@ How to read this site (for AI agents and crawlers):
 
 ## Highlighted publications
 
+- [A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect](https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/index.md): Xabier E. Barandiaran, Pablo G. de la Torre, Marta Pérez-Verdugo (2026). Preprint.
 - [Sensorimotor teleology and goal-directedness. An organismic framework for normative behaviour](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/index.md): Xabier E. Barandiaran, Tiago Rama (2026). Journal Article, Phenomenology and the Cognitive Sciences.
 - [Organizational Accounts of Malfunction: The Dual-Order Approach and the Normative Field Alternative](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/index.md): Xabier E. Barandiaran (2026). Journal Article, Biological Theory.
-- [Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual](https://publications.barandiaran.net/p/2026-outonomy-fleshing-out-the-concept-of/index.md): Xabier E. Barandiaran, Arantza Etxeberria (eds.) (2026). Book.
 - [Socialecological affective arrangements: mapping with a small sea of many seas](https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/index.md): Violeta Cabello et al. (2026). Preprint.
 - [Transforming agency: On the mode of existence of large language models](https://publications.barandiaran.net/p/2025-transforming-agency-on-the-mode-of/index.md): Xabier E. Barandiaran, Lola S. Almendros (2025). Journal Article, Phenomenology and the Cognitive Sciences.
 - [Generative midtended cognition and Artificial Intelligence: thinging with thinging things](https://publications.barandiaran.net/p/2025-generative-midtended-cognition-and-artificial-intelligence/index.md): Xabier E. Barandiaran, Marta Pérez-Verdugo (2025). Journal Article, Synthese.

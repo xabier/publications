@@ -59,7 +59,7 @@
    ],
    "topics": [],
    "keywords_note": "",
-   "featured": false,
+   "featured": true,
    "talks": [],
    "materials": [
     {
@@ -416,7 +416,7 @@
    ],
    "topics": [],
    "keywords_note": "",
-   "featured": true,
+   "featured": false,
    "talks": [],
    "has_summary": false,
    "presentation": {

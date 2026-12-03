@@ -4,6 +4,7 @@
 - **Year:** 2026
 - **Type:** Preprint
 - **Keywords:** Intention economy, Generative AI, Intentionality, Midtended cognition, Extractivism of the will, Dividuality, Computational general intellect, Technopolitics, Attention economy
+- **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
