@@ -346,6 +346,8 @@ def jsonld(r):
         if k in r["links"]:
             media.append({"@type": "MediaObject", "contentUrl": r["links"][k], "encodingFormat": fmt})
     for t in audio_tracks(r):
+        if t["kind"] not in r["links"]:   # extra audio (materials) is described below
+            continue
         node_a = {"@type": "AudioObject", "name": f'{t["name"]}: {r["title"]}',
                   "contentUrl": r["links"][t["kind"]], "encodingFormat": "audio/mp4"}
         if t["duration"]:
@@ -358,7 +360,7 @@ def jsonld(r):
             node.setdefault("workTranslation", []).append(
                 {"@type": "CreativeWork", "name": m["title"], "url": m["url"], "inLanguage": m.get("lang", "")})
         else:
-            media.append({"@type": "VideoObject" if m["kind"] == "video" else "PresentationDigitalDocument",
+            media.append({"@type": {"video": "VideoObject", "audio": "AudioObject"}.get(m["kind"], "PresentationDigitalDocument"),
                           "name": m["title"], "contentUrl": m["url"], **({"encodingFormat": fmt[ext]} if ext in fmt else {})})
     if media:
         node["associatedMedia"] = media
@@ -572,6 +574,17 @@ def audio_tracks(r):
         tracks.append({"kind": kind, "id": f"listen-{kind}", "name": name, "what": what, "path": path,
                        "note": note, "duration": dur, "length": audiometa.human(dur) if dur else "",
                        "size": fsize(path), "chapters": meta.get("chapters", [])})
+    # other audio listed under materials (e.g. a podcast in another language): its own player too
+    for i, m in enumerate(x for x in r.get("_materials", []) if x["kind"] == "audio" and x.get("path")):
+        meta = audiometa.probe(os.path.join(ROOT, m["path"]))
+        dur = meta.get("duration") or 0
+        note = m.get("note", "")
+        if dur:
+            note = " · ".join(p for p in note.split(" · ") if not re.match(r"(?i)about\b.*\b(hours?|min)", p.strip()))
+        tracks.append({"kind": "audio-extra", "id": f"listen-extra-{i + 1}", "name": m.get("label") or "Audio",
+                       "what": "file", "path": m["path"], "note": note, "duration": dur,
+                       "length": audiometa.human(dur) if dur else "", "size": fsize(m["path"]),
+                       "chapters": meta.get("chapters", []), "lang": m.get("lang", "")})
     r["_audio"] = tracks
     return tracks
 
@@ -971,7 +984,7 @@ def render_md(r, bibtex=None, full=True, heading="#"):
           if k in r["links"]]
     if au:
         L.append(f"- **Audio:** {' · '.join(au)}")
-    for kind, lab in (("translation", "Translations"), ("video", "Video"), ("slides", "Slides")):
+    for kind, lab in (("translation", "Translations"), ("video", "Video"), ("audio", "Other audio"), ("slides", "Slides")):
         ms = [m for m in r.get("materials", []) if m["kind"] == kind]
         if ms:
             L.append(f"- **{lab}:** " + " · ".join(
@@ -1055,7 +1068,7 @@ How to read this site (for AI agents and crawlers):
             extra.append(f"{len(r['reviews'])} review" + ("s" if len(r["reviews"]) > 1 else ""))
         if r["talks"]:
             extra.append("talks")
-        for kind, lab in (("translation", "translation"), ("slides", "slides"), ("video", "video")):
+        for kind, lab in (("translation", "translation"), ("slides", "slides"), ("video", "video"), ("audio", "audio")):
             if any(m["kind"] == kind for m in r.get("materials", [])):
                 extra.append(lab)
         L.append(f"- [{r['title']}]({r['links']['markdown']}): "

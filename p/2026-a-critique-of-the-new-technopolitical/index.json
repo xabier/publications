@@ -68,6 +68,15 @@
    "url": "https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4"
   },
   {
+   "kind": "audio",
+   "lang": "es",
+   "label": "Pódcast en español",
+   "short_label": "Pódcast ES",
+   "note": "NotebookLM · about 20 minutes",
+   "title": "Cómo la IA monetiza nuestras intenciones: pódcast en español (generado con NotebookLM, unos 20 minutos)",
+   "url": "https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm-es.m4a"
+  },
+  {
    "kind": "slides",
    "title": "A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI",
    "date": "2026-11-07",

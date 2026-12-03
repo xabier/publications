@@ -12,6 +12,7 @@
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
 - **Translations:** [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf)
 - **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4)
+- **Other audio:** [Cómo la IA monetiza nuestras intenciones: pódcast en español (generado con NotebookLM, unos 20 minutos)](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm-es.m4a)
 - **Slides:** [A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI](https://publications.barandiaran.net/slides/2026-11-critique-of-the-new-intention-economy-refia.pdf) (2026-11-07) · [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional](https://publications.barandiaran.net/slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf) (2026-12-03)
 
 ## Abstract

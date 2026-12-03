@@ -289,8 +289,9 @@ def entry_html(r, e):
             acts.append(f'<a class="pub-action" href="{esc(e["links"][kind])}" target="_blank" '
                         f'rel="noopener" title="{esc(tip)}">{lab}</a>')
     for m in e.get("materials", []):
-        if m["kind"] in ("translation", "video"):
+        if m["kind"] in ("translation", "video", "audio"):
             lab = ("Video" if m["kind"] == "video" else
+                   m.get("short_label", "Podcast") if m["kind"] == "audio" else
                    {"es": "Español", "eu": "Euskara", "en": "English"}.get(m.get("lang", ""), "Translation"))
             acts.append(f'<a class="pub-action" href="{esc(m.get("path") or m["url"])}" target="_blank" '
                         f'rel="noopener" title="{esc(m["title"])}">{lab}</a>')
@@ -329,7 +330,7 @@ def card_html(r, e):
     if e["talks"]:
         bits.append("1 talk" if len(e["talks"]) == 1 else f"{len(e['talks'])} talks")
     kinds = [m["kind"] for m in e.get("materials", [])]
-    bits += [lab for k, lab in (("translation", "Translation"), ("slides", "Slides"), ("video", "Video")) if k in kinds]
+    bits += [lab for k, lab in (("translation", "Translation"), ("slides", "Slides"), ("video", "Video"), ("audio", "Podcast")) if k in kinds]
     venue = r["Publication Title"] or r["Publisher"]
     cover = cover_of(e["slug"])
     img = f'<img class="feat-cover" src="{cover}" alt="" width="54" loading="lazy">' if cover else ""
