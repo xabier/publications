@@ -361,5 +361,13 @@
    }
   ]
  },
- "_materials_about": "Translations, slides and videos of a publication: {ZoteroKey: [{kind: translation|slides|video, title, path or url, optional label, note, lang, date, host}]}. Shown as tiles and a Slides section on the landing page, and as links on the homepage."
+ "_materials_about": "Translations, slides and videos of a publication: {ZoteroKey: [{kind: translation|slides|video, title, path or url, optional label, note, lang, date, host}]}. Shown as tiles and a Slides section on the landing page, and as links on the homepage.",
+ "media_notes": {
+  "3F5W5D5B": {
+   "podcast": "Long audio discussion (NotebookLM) · about 1 hour",
+   "audio": "Full paper · about 1 hour"
+  }
+ },
+ "_media_notes_about": "Optional note shown on a media tile instead of the default: {ZoteroKey: {audio|podcast: note}}.",
+ "_figures_about": "data/figures/{slug}.html: figures and tables reproduced from the paper, shown right after the abstract on the landing page (images in html/{slug}-figN.png)."
 }

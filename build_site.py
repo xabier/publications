@@ -483,6 +483,7 @@ def main():
             if os.path.exists(os.path.join(ROOT, path)):
                 links[kind] = path
         sp = os.path.join(DATA, "summaries", f"{slug}.html")
+        fp = os.path.join(DATA, "figures", f"{slug}.html")
         crow = coins_row(r, kws)
         if override_abstract(k):
             crow["Abstract Note"] = override_abstract(k)
@@ -503,6 +504,8 @@ def main():
             "abstract_html": "",
             "summary_html": open(sp, encoding="utf-8").read().strip() if os.path.exists(sp) else "",
             "talks": talks.get(k, []),
+            "figures_html": open(fp, encoding="utf-8").read().strip() if os.path.exists(fp) else "",
+            "media_notes": site.get("media_notes", {}).get(k, {}),
             "materials": [m for m in materials.get(k, [])
                           if m.get("url") or (m.get("path") and os.path.exists(os.path.join(ROOT, m["path"])))],
             "presentation": load_presentation(slug),

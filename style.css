@@ -671,3 +671,15 @@ a.res:hover .res-name{ color: var(--accent); }
 .review-list{ padding-left: 1.1em; margin: 0; }
 .review-list li{ margin: .55em 0; line-height: 1.5; }
 .review-list a{ word-break: break-all; font-size: .875rem; }
+
+/* landing page: figures and tables reproduced from the paper (2026-12-03) */
+.pub-figures .figs-meta{ font-style: italic; color: var(--text-light); font-size: .9375rem; }
+.pub-figures .paper-fig{ margin: 1.75em 0; text-align: center; }
+.pub-figures .paper-fig img{ max-width: 100%; height: auto; border: 1px solid var(--border); }
+.pub-figures figcaption, .pub-figures caption{ text-align: left; font-size: .875rem; color: var(--text-light); line-height: 1.55; margin: .6em 0; }
+.pub-figures .paper-table{ margin: 1.75em 0; overflow-x: auto; }
+.pub-figures table{ border-collapse: collapse; width: 100%; font-size: .8125rem; line-height: 1.45; }
+.pub-figures caption{ caption-side: top; }
+.pub-figures th{ text-align: left; border-bottom: 2px solid var(--text); padding: .4em .5em; vertical-align: bottom; }
+.pub-figures td{ border-bottom: 1px solid var(--border); padding: .45em .5em; vertical-align: top; }
+.pub-figures .fig-page{ white-space: nowrap; }

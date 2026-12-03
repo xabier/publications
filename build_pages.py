@@ -246,6 +246,9 @@ def build_record(e, rec, node):
            if e.get("materials") else {}),
         "_materials": e.get("materials", []),
         "has_summary": bool(e["summary_html"]),
+        **({"has_figures": True} if e.get("figures_html") else {}),
+        "_figures_html": e.get("figures_html", ""),
+        "_media_notes": e.get("media_notes", {}),
         "presentation": ({k: v for k, v in e["presentation"].items() if k != "html"}
                          if e.get("presentation") else None),
         "reviews": [dict(v, citation_apa=review_apa(v), link=review_link(v)) for v in e.get("reviews", [])],
@@ -551,10 +554,10 @@ def resource_index(r):
     if "txt" in L:
         tiles.append(("Read", "Plain text", "For screen readers and text-to-speech", "../../" + L["txt"], True))
     if "audio" in L:
-        tiles.append(("Listen", "Audio narration", " · ".join(x for x in ("Full paper", fsize(L["audio"])) if x),
+        tiles.append(("Listen", "Audio narration", " · ".join(x for x in (r["_media_notes"].get("audio", "Full paper"), fsize(L["audio"])) if x),
                       "../../" + L["audio"], True))
     if "podcast" in L:
-        tiles.append(("Listen", "Podcast", " · ".join(x for x in ("Short audio summary", fsize(L["podcast"])) if x),
+        tiles.append(("Listen", "Podcast", " · ".join(x for x in (r["_media_notes"].get("podcast", "Short audio summary"), fsize(L["podcast"])) if x),
                       "../../" + L["podcast"], True))
     for m in r.get("_materials", []):
         href = "../../" + m["path"] if m.get("path") else m["url"]
@@ -571,6 +574,8 @@ def resource_index(r):
     nsl = sum(1 for m in r.get("_materials", []) if m["kind"] == "slides")
     if nsl:
         tiles.append(("Slides", "Slides" if nsl == 1 else f"{nsl} presentations", "PDF slides from talks", "#slides", False))
+    if r["_figures_html"]:
+        tiles.append(("Figures", "Figures and tables", "Reproduced from the paper", "#figures", False))
     if r["_summary_html"]:
         tiles.append(("Summary", "Extended summary", "Key ideas with quotes", "#summary", False))
     if r["_presentation_html"]:
@@ -602,6 +607,8 @@ def resource_index(r):
     toc = []
     if r["abstract"]:
         toc.append(("abstract", "Abstract"))
+    if r["_figures_html"]:
+        toc.append(("figures", "Figures and tables"))
     if r["keywords"] or r["topics"]:
         toc.append(("keywords", "Keywords" if r["keywords"] else "Topics"))
     if r["_presentation_html"]:
@@ -619,6 +626,25 @@ def resource_index(r):
             '        <div class="res-grid">\n          ' + "\n          ".join(cards) + "\n        </div>\n"
             '        <p class="pub-toc"><span>On this page:</span> '
             + " · ".join(f'<a href="#{a}">{b}</a>' for a, b in toc) + "</p>\n      </nav>")
+
+
+def figures_md(fragment):
+    """Markdown for a 'Figures and tables' fragment: images with captions, tables as pipe tables."""
+    out = []
+    for m in re.finditer(r'<figure.*?</figure>|<table>.*?</table>', fragment, re.S):
+        blk = m.group(0)
+        if blk.startswith("<figure"):
+            src = re.search(r'<img src="([^"]+)"', blk).group(1).replace("../../", BASE + "/")
+            alt = re.search(r'alt="([^"]*)"', blk).group(1)
+            cap = squash(strip_tags(re.search(r"<figcaption>(.*?)</figcaption>", blk, re.S).group(1)))
+            out += [f"![{alt}]({src})", "", cap, ""]
+        else:
+            cap = squash(strip_tags(re.search(r"<caption>(.*?)</caption>", blk, re.S).group(1)))
+            rows = [[squash(strip_tags(c)).replace("|", "/") for c in re.findall(r"<t[hd]>(.*?)</t[hd]>", tr, re.S)]
+                    for tr in re.findall(r"<tr>(.*?)</tr>", blk, re.S)]
+            out += [cap, "", "| " + " | ".join(rows[0]) + " |", "|" + "---|" * len(rows[0])]
+            out += ["| " + " | ".join(r) + " |" for r in rows[1:]] + [""]
+    return out
 
 
 def cover_path(slug):
@@ -649,6 +675,9 @@ def render_page(r, newer, older, bibtex):
     if r["abstract"]:
         body = r["_abstract_html"] or f"<p>{esc(r['abstract'])}</p>"
         sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
+    if r["_figures_html"]:
+        sections.append(f'<section id="figures" class="pub-section pub-figures">\n<h2>Figures and tables</h2>\n'
+                        f'{r["_figures_html"]}\n</section>')
     kwl, head = (r["keywords"], "Keywords") if r["keywords"] else (r["topics"], "Topics")
     if kwl:
         kws = ' <span class="kw-sep">·</span> '.join(
@@ -863,6 +892,8 @@ def render_md(r, bibtex=None, full=True, heading="#"):
     sub = heading + "#"
     if r["abstract"]:
         L += [f"{sub} Abstract", "", r["abstract"], ""]
+    if r["_figures_html"]:
+        L += [f"{sub} Figures and tables", ""] + figures_md(r["_figures_html"])
     if full and r["_summary_html"]:
         L += [f"{sub} Extended summary", "", html_to_md(r["_summary_html"]).replace("\n### ", f"\n{sub}# "), ""]
     if full and r["_presentation_html"]:

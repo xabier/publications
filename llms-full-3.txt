@@ -2,6 +2,86 @@
 
 > Newest first. Generated 2026-12-03. Index of all publications: https://publications.barandiaran.net/llms.txt. This is the last part.
 
+## Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter
+
+- **Authors:** Miguel Aguilera, Ignacio Morer, Xabier E. Barandiaran, Manuel Bedia
+- **Year:** 2013
+- **Type:** Conference Paper
+- **Published in:** P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013, 395-402
+- **Publisher:** MIT Press
+- **DOI:** [10.7551/978-0-262-31709-2-ch057](https://doi.org/10.7551/978-0-262-31709-2-ch057)
+- **Topics (assigned by the site; no author keywords):** Self-organization, Social movements
+- **Landing page:** https://publications.barandiaran.net/p/2013-quantifying-political-self-organization-in-social/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-quantifying-political-self-organization-in-social.pdf)
+
+### Abstract
+
+The objective of this work is to better analyse and understand social self-organization in the context of social media and political activism. More specifically, we centre our analysis in the presence of fractal scaling in the form of 1/f noise in different Twitter communication networks related to the Spanish 15M movement. We show how quantitative indexes of brown, white and pink noise correlate with qualitatively different forms of social coordination of protests: rigidly organized protests (brown noise), reactive-spontaneous protests (white noise) and complex genuinely self-organized protests (pink noise). In addition, pink noise processes present correlations that reach much further in time, maintaining a dynamical coherence that last several days, and also show a balance between mean distance and clustering coefficient within the interaction network.
+
+### Cite
+
+Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. (2013). Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter. In *P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013* (pp. 395-402). MIT Press. https://doi.org/10.7551/978-0-262-31709-2-ch057
+
+---
+
+## Sumak Yachay - Devenir Sociedad del Conocimiento Común y Abierto -Designing the FLOK Society (v.1.5.2)
+
+- **Authors:** Xabier E. Barandiaran, Daniel Vázquez
+- **Year:** 2013
+- **Type:** Report
+- **Publisher:** IAEN (Instituto de Altos Estudios Nacionales), Quito, Ecuador
+- **Keywords:** Knowledge society, FLOK (Free/Libre Open Knowledge) society, Sumak kawsay, Sumak yachay, Knowledge Pachamama, Collaborative investigation, Process-summit, Copyleft, Free software, Commons, Procommons, Cognitive autonomy, Community economy, Social economy of knowledge
+- **Landing page:** https://publications.barandiaran.net/p/2013-sumak-yachay-devenir-sociedad-del-conocimiento/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-sumak-yachay-devenir-sociedad-del-conocimiento.pdf)
+
+### Abstract
+
+Este es el documento madre (ampliable y revisable) para el diseño de un proceso de colaboración y participación social (popular e institucional) y de expertos que culmine en una cumbre productiva (no meramente expositiva). El objetivo es desencadenar y coordinar un proceso participativo a escala global y de inmediata aplicación nacional para el cambio de matriz productiva hacia una sociedad del conocimiento común y abierto en el Ecuador, que resulte en 10 documentos base para el desarrollo legislativo y de políticas de Estado (orientadas al código orgánico para la economía social del conocimiento) así como de utilidad para las redes productivas de conocimiento que ya existen en Ecuador. Se detalla el marco conceptual, económico y filosófico del proceso y del contexto histórico y económico-cognitivo, los principios organizativos que regirán el proceso, las herramientas digitales colaborativas y comunicativas y una propuesta de planificación de todo el proceso-cumbre.
+
+### Cite
+
+Barandiaran, X. E., & Vázquez, D. (2013). *Sumak Yachay - Devenir Sociedad del Conocimiento Común y Abierto -Designing the FLOK Society (v.1.5.2)*. IAEN (Instituto de Altos Estudios Nacionales).
+
+---
+
+## eSMCs and Embodied Cognition
+
+- **Authors:** Xabier E. Barandiaran, Michael JS Beaton, Thomas Buhrmann, Ezequiel A. Di Paolo
+- **Year:** 2013
+- **Type:** Report
+- **Publisher:** UPV/EHU, University of the Basque Country
+- **URL:** http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
+- **Topics (assigned by the site; no author keywords):** Cognition, Embodiment
+- **Landing page:** https://publications.barandiaran.net/p/2013-esmcs-and-embodied-cognition/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-esmcs-and-embodied-cognition.pdf)
+
+### Cite
+
+Barandiaran, X. E., Beaton, M. J., Buhrmann, T., & Di Paolo, E. A. (2013). *eSMCs and Embodied Cognition* (Deliverable for EU project "Extending Sensorimotor Contingencies to Cognition" FP7-ICT-2009-6 Grant Agreement No. 270212, D1.2). UPV/EHU, University of the Basque Country. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
+
+---
+
+## A dynamical systems account of sensorimotor contingencies
+
+- **Authors:** Thomas Buhrmann, Ezequiel A. Di Paolo, Xabier E. Barandiaran
+- **Year:** 2013
+- **Type:** Journal Article
+- **Published in:** Frontiers in Cognition, 4, 285
+- **DOI:** [10.3389/fpsyg.2013.00285](https://doi.org/10.3389/fpsyg.2013.00285)
+- **Keywords:** Embodied cognition, Sensorimotor contingencies, Dynamical systems, Sensorimotor approach to perception, Minimal cognition
+- **Landing page:** https://publications.barandiaran.net/p/2013-a-dynamical-systems-account-of-sensorimotor/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-a-dynamical-systems-account-of-sensorimotor.pdf)
+
+### Abstract
+
+According to the sensorimotor approach, perception is a form of embodied know-how, constituted by lawful regularities in the sensorimotor flow or in sensorimotor contingencies (SMCs) in an active and situated agent. Despite the attention that this approach has attracted, there have been few attempts to define its core concepts formally. In this paper, we examine the idea of SMCs and argue that its use involves notions that need to be distinguished. We introduce four distinct kinds of SMCs, which we define operationally. These are the notions of sensorimotor environment (open-loop motor-induced sensory variations), sensorimotor habitat (closed-loop sensorimotor trajectories), sensorimotor coordination (reliable sensorimotor patterns playing a functional role), and sensorimotor strategy (normative organization of sensorimotor coordinations). We make use of a minimal dynamical model of visually guided categorization to test the explanatory value of the different kinds of SMCs. Finally, we discuss the impact of our definitions on the conceptual development and empirical as well as model-based testing of the claims of the sensorimotor approach.
+
+### Cite
+
+Buhrmann, T., Di Paolo, E. A., & Barandiaran, X. E. (2013). A dynamical systems account of sensorimotor contingencies. *Frontiers in Cognition*, *4*, 285. https://doi.org/10.3389/fpsyg.2013.00285
+
+---
+
 ## Informe para el diseño de políticas e infra- estructura para publicaciones académicas y colaboración científica
 
 - **Authors:** Xabier E. Barandiaran
