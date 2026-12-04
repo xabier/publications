@@ -5,7 +5,7 @@ import re, html, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SLUG = "2026-organizational-accounts-of-malfunction-the-dual"
-TXT = os.path.join(HERE, "txt", "barandiaran-2026-organizational-accounts-malfunction.txt")
+TXT = os.path.join(HERE, "txt", "2026-organizational-accounts-of-malfunction-the-dual.txt")
 OUT_DIR = os.path.join(HERE, "html")
 os.makedirs(OUT_DIR, exist_ok=True)
 OUT = os.path.join(OUT_DIR, SLUG + ".html")
