@@ -34,17 +34,30 @@
  "doi": "10.1016/j.biosystems.2007.07.001",
  "url": "http://www.sciencedirect.com/science/article/B6T2K-4P6M66B-2/2/506c315bd1c4497b91b36279efa348e0",
  "language": "en",
- "abstract": "",
+ "abstract": "Introduction to a special issue of BioSystems on modelling autonomy, which grew out of a workshop at the ALife X conference (2006) and a follow-up meeting in Donostia-San Sebastián (2007). More than thirty years after the autopoietic tessellation model, Gánti's chemoton and Rosen's M-R systems, it argues for the timeliness of a new generation of research on autonomous systems and presents the contributions under three headings: measuring and conceptualising autonomy; the origins of biological autonomy and minimal agency; and autonomous cognitive and behavioural dynamics.",
+ "abstract_source": "site",
  "keywords": [],
  "subjects": [
   {
    "id": "autonomy",
    "label": "Autonomy",
    "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "agency",
+   "label": "Agency",
+   "url": "https://publications.barandiaran.net/?topic=agency"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
   }
  ],
  "topics": [
-  "Autonomy"
+  "Autonomy",
+  "Agency",
+  "Artificial life & robotics"
  ],
  "rights": "",
  "license": "",

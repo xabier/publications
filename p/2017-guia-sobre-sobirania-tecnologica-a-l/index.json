@@ -66,17 +66,24 @@
  "doi": "",
  "url": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf",
  "language": "ca",
- "abstract": "",
+ "abstract": "A guide of Barcelona City Council's digital programme (Barcelona Ciutat Digital) that accompanies the city's Code of Technological Practices. It explains how to put technological sovereignty into practice at the Municipal Institute of Informatics (IMI): the use of free software and open technologies in municipal services, public procurement of free software and licences for software released by the administration, interoperability, open formats and open standards. It sets out policy principles and guidelines for implementation, with a glossary and references.",
+ "abstract_source": "site",
  "keywords": [],
  "subjects": [
   {
    "id": "technopolitics-democracy",
    "label": "Technopolitics & democracy",
    "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  },
+  {
+   "id": "free-knowledge-commons",
+   "label": "Free knowledge & commons",
+   "url": "https://publications.barandiaran.net/?topic=free-knowledge-commons"
   }
  ],
  "topics": [
-  "Technopolitics & democracy"
+  "Technopolitics & democracy",
+  "Free knowledge & commons"
  ],
  "rights": "",
  "license": "",

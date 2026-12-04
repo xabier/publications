@@ -93,7 +93,8 @@ def build_feed(records, owner, limit=40):
         names = r["authors"] or r["editors"]
         who = "".join("<author><name>" + x((f"{a['given']} {a['family']}".strip()) if "family" in a else a["literal"])
                       + "</name></author>" for a in names)
-        summary = r["abstract"] or r["citation_apa"]
+        summary = (("[Summary by the site, not by the authors] " if r.get("abstract_source") == "site" else "")
+                   + r["abstract"]) if r["abstract"] else r["citation_apa"]
         if len(summary) > 600:
             summary = summary[:600].rsplit(" ", 1)[0] + "…"
         L += ["  <entry>",
@@ -143,6 +144,10 @@ ITEM_SCHEMA = {
         "url": {**_S, "description": "Publisher or repository address."},
         "language": {**_S, "description": "ISO 639-1 code of the publication's language."},
         "abstract": _S,
+        "abstract_source": {"enum": ["authors", "site", ""],
+                            "description": "'authors': the publication's own abstract. 'site': the publication has "
+                                           "none; `abstract` then holds a short summary written for this site with AI "
+                                           "assistance, not to be cited as the authors' abstract."},
         "keywords": {"type": "array", "items": _S, "description": "The authors' own keywords."},
         "subjects": {"type": "array", "description": "Topics of the site's own ten-topic taxonomy.",
                      "items": {"type": "object", "properties": {"id": _S, "label": _S, "url": _S}}},

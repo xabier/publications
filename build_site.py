@@ -197,6 +197,13 @@ def override_abstract(key):
     return open(p, encoding="utf-8").read().strip() if os.path.exists(p) else ""
 
 
+def site_summary(key):
+    """data/site-summaries/{ZoteroKey}.txt: summary written for the site, used only when the
+    publication has no abstract; always labelled as not being the authors'."""
+    p = os.path.join(DATA, "site-summaries", f"{key}.txt")
+    return re.sub(r"\s+", " ", open(p, encoding="utf-8").read()).strip() if os.path.exists(p) else ""
+
+
 def load_presentation(slug):
     """data/presentations/{slug}.html: the author's presentation of a book (its blog post).
     First line: <!-- source: URL | title: ... | date: YYYY-MM-DD | lang: en -->"""
@@ -276,7 +283,8 @@ def entry_html(r, e):
     acts.append(f'<a class="pub-action pub-page-link" href="p/{slug}/">Details ›</a>')
     # Abstract and summary load on demand from p/{slug}/index.json (script.js); without
     # JS the panel links to the landing page, which carries the full text.
-    for field, label, extra in (("abstract", "Abstract", ""), ("summary", "Summary", " summary-panel")):
+    for field, label, extra in (("abstract", "Abstract" if e["abstract_source"] != "site" else "Short summary", ""),
+                                ("summary", "Summary", " summary-panel")):
         if (field == "abstract" and e["abstract"]) or (field == "summary" and e["summary_html"]):
             acts.append(f'<details class="pub-details pub-lazy" data-src="p/{slug}/index.json" data-field="{field}">'
                         f'<summary class="pub-action-btn">{label}</summary>'
@@ -507,6 +515,9 @@ def main():
         with open(os.path.join(ROOT, "citations", f"{slug}.ris"), "w", encoding="utf-8") as fh:
             fh.write(citelib.build_ris(crow, f"{BASE}/{links['pdf']}" if "pdf" in links else ""))
         abstract = override_abstract(k) or r["Abstract Note"].strip()
+        abstract_source = "authors" if abstract else ""
+        if not abstract and site_summary(k):
+            abstract, abstract_source = site_summary(k), "site"
         hay = " ".join([r["Title"], " ".join(kws + lexicon), abstract]).lower()
         by_hand = site.get("subjects", {}).get(k, [])   # data/site.json: {ZoteroKey: [topic ids]}
         subjects = [{"id": topic_id(t["label"]), "label": t["label"]} for t in site.get("topics", [])
@@ -526,7 +537,7 @@ def main():
             "citation_html": apa_html(r, slug).replace(f'href="p/{slug}/"', f'href="{BASE}/p/{slug}/"'),
             "keywords": kws, "topics": topics,
             "keywords_note": (kwdb.get(k) or {}).get("note", ""),
-            "abstract": abstract,
+            "abstract": abstract, "abstract_source": abstract_source,
             "abstract_html": "",
             "summary_html": open(sp, encoding="utf-8").read().strip() if os.path.exists(sp) else "",
             "talks": talks.get(k, []),

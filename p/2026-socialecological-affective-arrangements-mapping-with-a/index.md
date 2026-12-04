@@ -10,7 +10,7 @@
 - **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-socialecological-affective-arrangements-mapping-with-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-socialecological-affective-arrangements-mapping-with-a.html) · [Markdown](https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Cabello2026_SocialecologicalAffectiveArrangements.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-socialecological-affective-arrangements-mapping-with-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-socialecological-affective-arrangements-mapping-with-a.html) · [Markdown](https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-socialecological-affective-arrangements-mapping-with-a.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-socialecological-affective-arrangements-mapping-with-a.m4b)
 
 ## Abstract

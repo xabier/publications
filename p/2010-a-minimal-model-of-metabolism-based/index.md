@@ -6,6 +6,7 @@
 - **Published in:** PLoS Comput Biol, 6(12), e1001004
 - **DOI:** [10.1371/journal.pcbi.1001004](https://doi.org/10.1371/journal.pcbi.1001004)
 - **Language:** English
+- **Topics (this site’s classification):** Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2010-a-minimal-model-of-metabolism-based/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-a-minimal-model-of-metabolism-based.pdf)
 

@@ -6,9 +6,15 @@
 - **Publisher:** Ajuntament de Barcelona
 - **URL:** https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf
 - **Language:** Catalan
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2017-guia-sobre-sobirania-tecnologica-a-l/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-sobre-sobirania-tecnologica-a-l.pdf)
+
+## Short summary (not by the authors)
+
+A guide of Barcelona City Council's digital programme (Barcelona Ciutat Digital) that accompanies the city's Code of Technological Practices. It explains how to put technological sovereignty into practice at the Municipal Institute of Informatics (IMI): the use of free software and open technologies in municipal services, public procurement of free software and licences for software released by the administration, interoperability, open formats and open standards. It sets out policy principles and guidelines for implementation, with a glossary and references.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ## Cite
 

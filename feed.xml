@@ -182,10 +182,11 @@ This chapter calls for an “organismic” approach to teleosemantics, integrati
     <updated>2026-12-04T00:00:00Z</updated>
     <author><name>Xabier E. Barandiaran</name></author><author><name>David Vila-Viñas</name></author>
     <category term="Journal Article"/>
+    <category term="Technopolitics &amp; democracy"/>
     <category term="Free knowledge &amp; commons"/>
     <summary>Barandiaran, X. E., &amp; Vila-Viñas, D. (2015). The FLOK doctrine. Journal of Peer Production, 7. http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/
 
-</summary>
+[Summary by the site, not by the authors] FLOK stands for Free/Libre Open Knowledge. The article presents the outlook of Buen Conocer / FLOK Society, a collaborative research and participatory policy-design project started in Ecuador to contribute to the change of the country's productive matrix. It describes the FLOK society as something that already exists, in a fragmented way, as a precarious but resilient network of projects, infrastructures, communities and resources, reviews its layers with free software as its flagship, and argues that together they draw the landscape of a social…</summary>
   </entry>
   <entry>
     <title>The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement</title>
@@ -231,7 +232,7 @@ The concept of autonomy, as the capacity of a system to govern itself according 
     <category term="Technopolitics &amp; democracy"/>
     <summary>Barandiaran, X. E. (2003). Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social.
 
-</summary>
+[Summary by the site, not by the authors] An essay on hacklabs (hacker laboratories), written from within one of them (Metabolik BioHacklab, Leioa). It opens as a mock manual for creating a hacklab and presents hacklabs as collective assemblies of the social, the technological and the political: spaces in which technologies are freed and experimented with in an open and participatory process, where social conflict and technical difficulty become occasions for self-construction. It ends with a list of hacklabs and kindred collectives in Spain, Italy, Mexico and other countries.</summary>
   </entry>
   <entry>
     <title>Sensorimotor Norms and Social Norms: A Pluralistic Proposal</title>
@@ -467,7 +468,7 @@ A growing body of work has demonstrated the importance of ongoing oscillatory ne
     <category term="Technopolitics &amp; democracy"/>
     <summary>Barandiaran, X. E. (2020). Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo. In Decidim (Ed.), DecidimFest20: Democracia y tecnología en tiempos de emergencia. Ajuntament de Barcelona. https://xabier.barandiaran.net/wp-content/uploads/2025/10/barandiaran.pdf
 
-</summary>
+[Summary by the site, not by the authors] An essay written for DecidimFest 2020. It follows the concept of autonomy, the capacity to govern oneself, from biology (a system is alive in so far as it produces and repairs the conditions of its own existence) through the neuroscience and psychology of agents able to modify the rules of their own behaviour, to ethics and politics. It then defines technopolitics as the way political power is articulated through technology in the digital era, and presents Decidim, the free-software platform for participatory democracy whose development the author…</summary>
   </entry>
   <entry>
     <title>Measuring Autonomy for Life-Like AI</title>
@@ -555,10 +556,12 @@ There has been a revival of the notion of habit in the embodied and situated cog
     <updated>2026-12-04T00:00:00Z</updated>
     <author><name>Xabier E. Barandiaran</name></author>
     <category term="Book Chapter"/>
+    <category term="Autonomy"/>
+    <category term="AI &amp; LLMs"/>
     <category term="Technopolitics &amp; democracy"/>
     <summary>Barandiaran, X. E. (2019). Tecnopolítica, municipalismo y radicalización democrática. In L. Roth, A. Monterde, &amp; A. Calleja-López (Eds.), Ciudades Democráticas. La revuelta municipalista en el ciclo post-15M (pp. 173-207). Icaria. http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf
 
-</summary>
+[Summary by the site, not by the authors] A chapter of the book Ciudades Democráticas (Icaria, 2019). It argues that technopolitics, the dimension of politics concerned with the technical exercise of power and its technological infrastructure, is a central and often neglected battlefield of the municipalist movement that entered Spanish city governments after 2015. Against a technocracy of conservative administration and outsourced services, it presents the democratic radicalisation of technopolitics, with Decidim as its main wager, as a way to address the problem of organisation, collective…</summary>
   </entry>
   <entry>
     <title>Decidim: political and technopolitical networks for participatory democracy. White Paper</title>
@@ -627,9 +630,11 @@ Este documento detalla el futuro desarrollo de la plataforma digital de particip
     <updated>2026-12-04T00:00:00Z</updated>
     <author><name>Xabier E. Barandiaran</name></author><author><name>Michael Beaton</name></author><author><name>Thomas Buhrmann</name></author><author><name>Ezequiel A. Di Paolo</name></author>
     <category term="Report"/>
+    <category term="Agency"/>
     <category term="Sensorimotor &amp; habits"/>
+    <category term="Neurodynamics"/>
     <summary>Barandiaran, X. E., Beaton, M., Buhrmann, T., &amp; Di Paolo, E. A. (2013). eSMCs and Embodied Cognition (Deliverable for EU project "Extending Sensorimotor Contingencies to Cognition" FP7-ICT-2009-6 Grant Agreement No. 270212, D1.2). UPV/EHU, University of the Basque Country. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&amp;rep=rep1&amp;type=pdf
 
-</summary>
+[Summary by the site, not by the authors] Deliverable D1.2 of the European project eSMCs (Extending Sensorimotor Contingencies to Cognition). It summarises work aimed at closing the gap between a sensorimotor contingency theory of perception and one of cognition: the place of sensorimotor approaches within embodied cognitive science; operational definitions of sensorimotor contingencies in dynamical and probabilistic frameworks; a critical examination of whether sensorimotor knowledge implies internal modelling or simulation; the empirical and conceptual challenges to a constitutive role of…</summary>
   </entry>
 </feed>

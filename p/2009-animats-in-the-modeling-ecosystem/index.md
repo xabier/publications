@@ -6,9 +6,15 @@
 - **Published in:** Adaptive Behavior, 17(4), 287-292
 - **DOI:** [10.1177/1059712309340847](https://doi.org/10.1177/1059712309340847)
 - **Language:** English
-- **Topics (this site’s classification):** Artificial life & robotics
+- **Topics (this site’s classification):** Normativity & function, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2009-animats-in-the-modeling-ecosystem/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-animats-in-the-modeling-ecosystem.pdf)
+
+## Short summary (not by the authors)
+
+A commentary on a target article by Barbara Webb. Against the view that models in the behavioural sciences should target real animals, the authors defend the diversity of kinds of model (mechanistic, functional, generic and conceptual) and of their uses. Taking Beer's minimally cognitive animat as an example, they argue that conceptual models built from theories, with no particular target organism, are valid and valuable guides to discovery, and that this diversity should be preserved in the modelling ecosystem: we should not be forced to choose between animats and animals.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ## Cite
 

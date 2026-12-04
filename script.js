@@ -284,6 +284,12 @@
         var p = document.createElement("p");
         p.textContent = rec.abstract;
         d._panel.appendChild(p);
+        if (rec.abstract_source === "site") {   // no abstract in the publication: say whose words these are
+          var n = document.createElement("p");
+          n.className = "kw-note";
+          n.textContent = "Short summary written for this site with AI assistance, from the full text; not by the authors.";
+          d._panel.appendChild(n);
+        }
       } else if (field === "summary" && rec.summary_html) {
         d._panel.innerHTML = rec.summary_html;   // the site's own generated HTML
         addQuoteButtons(d._panel);

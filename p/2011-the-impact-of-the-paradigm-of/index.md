@@ -6,6 +6,7 @@
 - **Published in:** Handbook of the Philosophy of Science, Philosophy of Complex Systems, 311-333
 - **Publisher:** Elsevier
 - **Language:** English
+- **Topics (this site’s classification):** Autonomy, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2011-the-impact-of-the-paradigm-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-the-impact-of-the-paradigm-of.pdf)
 

@@ -7,9 +7,15 @@
 - **Publisher:** Icaria, Barcelona
 - **URL:** http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf
 - **Language:** Spanish
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Autonomy, AI & LLMs, Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2019-tecnopolitica-municipalismo-y-radicalizacion-democratica/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2019-tecnopolitica-municipalismo-y-radicalizacion-democratica.pdf)
+
+## Short summary (not by the authors)
+
+A chapter of the book Ciudades Democráticas (Icaria, 2019). It argues that technopolitics, the dimension of politics concerned with the technical exercise of power and its technological infrastructure, is a central and often neglected battlefield of the municipalist movement that entered Spanish city governments after 2015. Against a technocracy of conservative administration and outsourced services, it presents the democratic radicalisation of technopolitics, with Decidim as its main wager, as a way to address the problem of organisation, collective intelligence and the autonomy of the social with respect to capital. It closes with open challenges such as decentralised digital identity, local digital currencies and the democratisation of urban data and artificial intelligence.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ## Cite
 

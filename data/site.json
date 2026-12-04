@@ -3,8 +3,7 @@
  "zotero_collection": "4TC5W55M",
  "exclude": {
   "GVY8D4AE": "Preprint of Sensorimotor teleology, superseded by the published article TD3JANT8",
-  "EET6PTMA": "Not mine: added to MY_PUBLICATIONS by mistake (Social and Enactive Perspectives on Pretending, 2019)",
-  "YL9HDWUL": "Duplicate of 3F5W5D5B (same preprint, same DOI) added to MY_PUBLICATIONS on 2026-12-04 with title, authors and DOI only; excluded until it is removed from Zotero"
+  "EET6PTMA": "Not mine: added to MY_PUBLICATIONS by mistake (Social and Enactive Perspectives on Pretending, 2019)"
  },
  "featured": [
   "TD3JANT8",
@@ -114,28 +113,28 @@
  },
  "media": {
   "8WR9REIJ": {
-   "txt": "txt/barandiaran-2026-organizational-accounts-malfunction.txt",
+   "txt": "txt/2026-organizational-accounts-of-malfunction-the-dual.txt",
    "audio": "audio/2026-organizational-accounts-of-malfunction-the-dual.m4b",
-   "podcast": "podcasts/barandiaran-organizational-account-malfunction.m4a"
+   "podcast": "podcasts/2026-organizational-accounts-of-malfunction-the-dual.m4a"
   },
   "62DGAE77": {
    "postprint": "pdfs/2025-emergence-and-autonomous-agency-postprint.pdf"
   },
   "3F5W5D5B": {
-   "txt": "txt/Barandiaran2026_IntentionEconomy.txt",
+   "txt": "txt/2026-a-critique-of-the-new-technopolitical.txt",
    "audio": "audio/2026-a-critique-of-the-new-technopolitical.m4b",
    "podcast": "podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a"
   },
   "TD3JANT8": {
-   "txt": "txt/Barandiaran2026_SensorimotorTeleology.txt",
+   "txt": "txt/2026-sensorimotor-teleology-and-goal-directedness-an.txt",
    "audio": "audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b"
   },
   "VFEQ7ET5": {
-   "txt": "txt/Cabello2026_SocialecologicalAffectiveArrangements.txt",
+   "txt": "txt/2026-socialecological-affective-arrangements-mapping-with-a.txt",
    "audio": "audio/2026-socialecological-affective-arrangements-mapping-with-a.m4b"
   },
   "R5WQRJST": {
-   "txt": "txt/Cuffari2026_IncorporatingMachineOthers.txt",
+   "txt": "txt/2026-incorporating-machine-others-an-enactive-exploration.txt",
    "audio": "audio/2026-incorporating-machine-others-an-enactive-exploration.m4b"
   }
  },
@@ -371,7 +370,7 @@
     "title": "A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI",
     "date": "2026-11-07",
     "host": "reFIA 2026, Santiago de Compostela",
-    "path": "slides/2026-11-critique-of-the-new-intention-economy-refia.pdf"
+    "path": "slides/2026-a-critique-of-the-new-technopolitical-slides-2026-11-refia.pdf"
    },
    {
     "kind": "slides",
@@ -379,7 +378,7 @@
     "date": "2026-12-03",
     "host": "Seminario de Filosofía, EHU",
     "lang": "ES",
-    "path": "slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf"
+    "path": "slides/2026-a-critique-of-the-new-technopolitical-slides-2026-12-seminario-ehu.pdf"
    }
   ],
   "8WR9REIJ": [
@@ -388,7 +387,7 @@
     "label": "Video summary",
     "note": "AI-generated with NotebookLM",
     "title": "Video summary of the paper (AI-generated with NotebookLM)",
-    "path": "videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4"
+    "path": "videos/2026-organizational-accounts-of-malfunction-the-dual-notebooklm.mp4"
    }
   ]
  },
@@ -420,6 +419,21 @@
   ],
   "D27YWCSD": [
    "technopolitics-democracy"
+  ],
+  "UEZIFQS3": [
+   "autonomy",
+   "neurodynamics",
+   "artificial-life-robotics"
+  ],
+  "SEEMR2H8": [
+   "artificial-life-robotics"
+  ],
+  "R3HMVDTB": [
+   "agency",
+   "normativity-function",
+   "neurodynamics",
+   "artificial-life-robotics"
   ]
- }
+ },
+ "_site_summaries_about": "data/site-summaries/{ZoteroKey}.txt: a short summary shown where a publication has no abstract. Written for the site (with AI assistance, from the full text), labelled as such on every page and in every format, and never exported as the publication's abstract (not in BibTeX, RIS, CSL or the PDF)."
 }

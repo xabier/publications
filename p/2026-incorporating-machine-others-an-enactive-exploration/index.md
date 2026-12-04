@@ -9,7 +9,7 @@
 - **Keywords:** Susceptive sense-making, Incorporation, Incarnation, Excorporation, Excarnation, Autonomy, Linguistic bodies, LLMs
 - **Topics (this site’s classification):** Autonomy, Enactivism, AI & LLMs
 - **Landing page:** https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [Markdown](https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Cuffari2026_IncorporatingMachineOthers.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [Markdown](https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-incorporating-machine-others-an-enactive-exploration.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-incorporating-machine-others-an-enactive-exploration.m4b)
 
 ## Abstract

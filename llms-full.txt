@@ -15,12 +15,12 @@
 - **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [Markdown](https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [Markdown](https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-a-critique-of-the-new-technopolitical.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
 - **Translations:** [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf)
 - **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4)
 - **Other audio:** [Cómo la IA monetiza nuestras intenciones: pódcast en español (generado con NotebookLM, unos 20 minutos)](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm-es.m4a)
-- **Slides:** [A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI](https://publications.barandiaran.net/slides/2026-11-critique-of-the-new-intention-economy-refia.pdf) (2026-11-07) · [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional](https://publications.barandiaran.net/slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf) (2026-12-03)
+- **Slides:** [A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI](https://publications.barandiaran.net/slides/2026-a-critique-of-the-new-technopolitical-slides-2026-11-refia.pdf) (2026-11-07) · [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional](https://publications.barandiaran.net/slides/2026-a-critique-of-the-new-technopolitical-slides-2026-12-seminario-ehu.pdf) (2026-12-03)
 
 ### Abstract
 
@@ -144,7 +144,7 @@ Barandiaran, X. E., de la Torre, P. G., & Pérez-Verdugo, M. (2026). *A Critique
 - **Keywords:** Susceptive sense-making, Incorporation, Incarnation, Excorporation, Excarnation, Autonomy, Linguistic bodies, LLMs
 - **Topics (this site’s classification):** Autonomy, Enactivism, AI & LLMs
 - **Landing page:** https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [Markdown](https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Cuffari2026_IncorporatingMachineOthers.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [Markdown](https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-incorporating-machine-others-an-enactive-exploration.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-incorporating-machine-others-an-enactive-exploration.m4b)
 
 ### Abstract
@@ -243,7 +243,7 @@ Cuffari, E. C., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). *Incorporating 
 - **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-sensorimotor-teleology-and-goal-directedness-an.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b)
 
 ### Abstract
@@ -350,9 +350,9 @@ Barandiaran, X. E., & Rama, T. (2026). Sensorimotor teleology and goal-directedn
 - **Topics (this site’s classification):** Autonomy, Normativity & function, Neurodynamics
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
-- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/barandiaran-organizational-account-malfunction.m4a)
-- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-organizational-accounts-of-malfunction-the-dual.txt)
+- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-organizational-accounts-of-malfunction-the-dual.m4a)
+- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-notebooklm.mp4)
 
 ### Abstract
 
@@ -826,7 +826,7 @@ Calleja-López, A., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). Autonomy an
 - **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-socialecological-affective-arrangements-mapping-with-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-socialecological-affective-arrangements-mapping-with-a.html) · [Markdown](https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Cabello2026_SocialecologicalAffectiveArrangements.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-socialecological-affective-arrangements-mapping-with-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-socialecological-affective-arrangements-mapping-with-a.html) · [Markdown](https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-socialecological-affective-arrangements-mapping-with-a.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-socialecological-affective-arrangements-mapping-with-a.m4b)
 
 ### Abstract
@@ -1789,6 +1789,12 @@ Barandiaran, X. E., Calleja-López, A., & Cozzo, E. (2020). Defining Collective 
 - **Landing page:** https://publications.barandiaran.net/p/2020-autonomia-tecnopolitica-que-significa-y-porque/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2020-autonomia-tecnopolitica-que-significa-y-porque.pdf)
 
+### Short summary (not by the authors)
+
+An essay written for DecidimFest 2020. It follows the concept of autonomy, the capacity to govern oneself, from biology (a system is alive in so far as it produces and repairs the conditions of its own existence) through the neuroscience and psychology of agents able to modify the rules of their own behaviour, to ethics and politics. It then defines technopolitics as the way political power is articulated through technology in the digital era, and presents Decidim, the free-software platform for participatory democracy whose development the author coordinated, as an example of technopolitical autonomy.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
+
 ### Cite
 
 Barandiaran, X. E. (2020). Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo. In Decidim (Ed.), *DecidimFest20: Democracia y tecnología en tiempos de emergencia*. Ajuntament de Barcelona. https://xabier.barandiaran.net/wp-content/uploads/2025/10/barandiaran.pdf
@@ -1849,9 +1855,15 @@ Bedia, M. G., Heras-Escribano, M., Cajal, D., Aguilera, M., & Barandiaran, X. E.
 - **Publisher:** Icaria, Barcelona
 - **URL:** http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf
 - **Language:** Spanish
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Autonomy, AI & LLMs, Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2019-tecnopolitica-municipalismo-y-radicalizacion-democratica/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2019-tecnopolitica-municipalismo-y-radicalizacion-democratica.pdf)
+
+### Short summary (not by the authors)
+
+A chapter of the book Ciudades Democráticas (Icaria, 2019). It argues that technopolitics, the dimension of politics concerned with the technical exercise of power and its technological infrastructure, is a central and often neglected battlefield of the municipalist movement that entered Spanish city governments after 2015. Against a technocracy of conservative administration and outsourced services, it presents the democratic radicalisation of technopolitics, with Decidim as its main wager, as a way to address the problem of organisation, collective intelligence and the autonomy of the social with respect to capital. It closes with open challenges such as decentralised digital identity, local digital currencies and the democratisation of urban data and artificial intelligence.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -1993,7 +2005,7 @@ Di Paolo, E. A., Buhrmann, T., & Barandiaran, X. E. (2017). *Sensorimotor Life: 
 - **Type:** Book Chapter
 - **Published in:** Sensorimotor Life: An Enactive Proposal, 141-181
 - **Publisher:** Oxford University Press
-- **URL:** https://doi.org/10.1093/acprof:oso/9780198786849.001.0001
+- **DOI:** [10.1093/acprof:oso/9780198786849.001.0001](https://doi.org/10.1093/acprof:oso/9780198786849.001.0001)
 - **Language:** English
 - **Topics (this site’s classification):** Agency, Enactivism, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2017-sensorimotor-agency/
@@ -2016,7 +2028,7 @@ Di Paolo, E. A., Buhrmann, T., & Barandiaran, X. E. (2017). Sensorimotor Agency.
 - **Type:** Book Chapter
 - **Published in:** Sensorimotor Life: An Enactive Proposal
 - **Publisher:** Oxford University Press
-- **URL:** https://doi.org/10.1093/acprof:oso/9780198786849.001.0001
+- **DOI:** [10.1093/acprof:oso/9780198786849.001.0001](https://doi.org/10.1093/acprof:oso/9780198786849.001.0001)
 - **Language:** English
 - **Topics (this site’s classification):** Agency, Enactivism, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2017-virtual-actions-and-abstract-attitudes-chapter/
@@ -2106,9 +2118,15 @@ Barandiaran, X. E., Calleja, A., Monterde, A., Aragón, P., Linares, J., Romero,
 - **Publisher:** Ajuntament de Barcelona
 - **URL:** https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf
 - **Language:** Catalan
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2017-guia-sobre-sobirania-tecnologica-a-l/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-sobre-sobirania-tecnologica-a-l.pdf)
+
+### Short summary (not by the authors)
+
+A guide of Barcelona City Council's digital programme (Barcelona Ciutat Digital) that accompanies the city's Code of Technological Practices. It explains how to put technological sovereignty into practice at the Municipal Institute of Informatics (IMI): the use of free software and open technologies in municipal services, public procurement of free software and licences for software released by the administration, interoperability, open formats and open standards. It sets out policy principles and guidelines for implementation, with a glossary and references.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2127,6 +2145,12 @@ Ruiz, J., Barandiaran, X. E., Boada Pla, M., Bastida Vila, A., de Treball, À., 
 - **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2017-guia-de-compra-publica-de-tic/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-de-compra-publica-de-tic.pdf)
+
+### Short summary (not by the authors)
+
+A guide of Barcelona City Council (Barcelona Ciutat Digital) that gives an overview of the municipal strategy for buying technology and technology services, as part of the city's transition towards technological sovereignty. Addressed to municipal managers and technical staff, ICT suppliers and citizens, it explains the strategic measures and contract clauses for ICT procurement and for procurement of innovation: a new model of relation with the market (preliminary consultations, opening of the market, transparency), the management of data (security, ethics, open data) and agile development methodologies.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2256,9 +2280,15 @@ Aguilera, M., Barandiaran, X. E., Bedia, M. G., & Seron, F. (2015). Self-Organiz
 - **Published in:** Tecnopolítica y 15M. La potencia de las multitudes conectadas, 163-211
 - **Publisher:** Editorial UOC, Barcelona
 - **Language:** Spanish
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Normativity & function, Neurodynamics, Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2015-neurociencia-y-tecnopolitica-hacia-un-marco/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-neurociencia-y-tecnopolitica-hacia-un-marco.pdf)
+
+### Short summary (not by the authors)
+
+A chapter of the book Tecnopolítica y 15M. It proposes systems neuroscience and the science of complex systems as an analogical domain for thinking about the Spanish 15M movement as a collective mind. The structural and functional anatomy of the brain is compared with the techno-communicative infrastructure of the movement, and neurodynamic accounts of consciousness with its manifest and latent identity, up to a deliberately risky hypothesis of 15M as a dissociative identity disorder. The authors mark where the analogy breaks (a brain constitutes a mind, whereas 15M is a mind of minds) and conclude that the neurodynamics of consciousness offers a model for rethinking (techno)political organisation: large-scale socio-political identity that needs neither hierarchical structures nor central committees.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2360,9 +2390,15 @@ Barandiaran, X. E., Araya, D., & Vila-Viñas, D. (2015). Ciencia: Investigación
 - **Published in:** Journal of Peer Production, 7
 - **URL:** http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/
 - **Language:** English
-- **Topics (this site’s classification):** Free knowledge & commons
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2015-the-flok-doctrine/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-the-flok-doctrine.pdf)
+
+### Short summary (not by the authors)
+
+FLOK stands for Free/Libre Open Knowledge. The article presents the outlook of Buen Conocer / FLOK Society, a collaborative research and participatory policy-design project started in Ecuador to contribute to the change of the country's productive matrix. It describes the FLOK society as something that already exists, in a fragmented way, as a precarious but resilient network of projects, infrastructures, communities and resources, reviews its layers with free software as its flagship, and argues that together they draw the landscape of a social economy of open and common knowledge based on reciprocity, mutuality and the common good.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2560,9 +2596,15 @@ Barandiaran, X. E., & Vázquez, D. (2013). *Sumak Yachay - Devenir Sociedad del 
 - **Publisher:** UPV/EHU, University of the Basque Country
 - **URL:** http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
 - **Language:** English
-- **Topics (this site’s classification):** Sensorimotor & habits
+- **Topics (this site’s classification):** Agency, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2013-esmcs-and-embodied-cognition/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-esmcs-and-embodied-cognition.pdf)
+
+### Short summary (not by the authors)
+
+Deliverable D1.2 of the European project eSMCs (Extending Sensorimotor Contingencies to Cognition). It summarises work aimed at closing the gap between a sensorimotor contingency theory of perception and one of cognition: the place of sensorimotor approaches within embodied cognitive science; operational definitions of sensorimotor contingencies in dynamical and probabilistic frameworks; a critical examination of whether sensorimotor knowledge implies internal modelling or simulation; the empirical and conceptual challenges to a constitutive role of sensorimotor contingencies in perception and cognition; and extensions of the framework towards agency, habits, skills, plasticity and temporality.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2715,6 +2757,7 @@ Santos, B. A., Barandiaran, X. E., Husbands, P., Aguilera, M., & Bedia, M. G. (2
 - **Published in:** Handbook of the Philosophy of Science, Philosophy of Complex Systems, 311-333
 - **Publisher:** Elsevier
 - **Language:** English
+- **Topics (this site’s classification):** Autonomy, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2011-the-impact-of-the-paradigm-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-the-impact-of-the-paradigm-of.pdf)
 
@@ -2803,6 +2846,7 @@ Egbert, M. D., & Barandiaran, X. E. (2011). Quantifying Normative Behaviour and 
 - **Published in:** PLoS Comput Biol, 6(12), e1001004
 - **DOI:** [10.1371/journal.pcbi.1001004](https://doi.org/10.1371/journal.pcbi.1001004)
 - **Language:** English
+- **Topics (this site’s classification):** Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2010-a-minimal-model-of-metabolism-based/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-a-minimal-model-of-metabolism-based.pdf)
 
@@ -2885,9 +2929,15 @@ Barandiaran, X. E., Di Paolo, E. A., & Rohde, M. (2009). Defining Agency: Indivi
 - **Published in:** Adaptive Behavior, 17(4), 287-292
 - **DOI:** [10.1177/1059712309340847](https://doi.org/10.1177/1059712309340847)
 - **Language:** English
-- **Topics (this site’s classification):** Artificial life & robotics
+- **Topics (this site’s classification):** Normativity & function, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2009-animats-in-the-modeling-ecosystem/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-animats-in-the-modeling-ecosystem.pdf)
+
+### Short summary (not by the authors)
+
+A commentary on a target article by Barbara Webb. Against the view that models in the behavioural sciences should target real animals, the authors defend the diversity of kinds of model (mechanistic, functional, generic and conceptual) and of their uses. Taking Beer's minimally cognitive animat as an example, they argue that conceptual models built from theories, with no particular target organism, are valid and valuable guides to discovery, and that this diversity should be preserved in the modelling ecosystem: we should not be forced to choose between animats and animals.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -2948,9 +2998,15 @@ Barandiaran, X. E., & Moreno, A. (2008). Adaptivity: From Metabolism to Behavior
 - **Published in:** Biosystems, 91(2), 295-304
 - **DOI:** [10.1016/j.biosystems.2007.07.001](https://doi.org/10.1016/j.biosystems.2007.07.001)
 - **Language:** English
-- **Topics (this site’s classification):** Autonomy
+- **Topics (this site’s classification):** Autonomy, Agency, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2008-modelling-autonomy-simulating-the-essence-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2008-modelling-autonomy-simulating-the-essence-of.pdf)
+
+### Short summary (not by the authors)
+
+Introduction to a special issue of BioSystems on modelling autonomy, which grew out of a workshop at the ALife X conference (2006) and a follow-up meeting in Donostia-San Sebastián (2007). More than thirty years after the autopoietic tessellation model, Gánti's chemoton and Rosen's M-R systems, it argues for the timeliness of a new generation of research on autonomous systems and presents the contributions under three headings: measuring and conceptualising autonomy; the origins of biological autonomy and minimal agency; and autonomous cognitive and behavioural dynamics.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -3056,8 +3112,15 @@ Barandiaran, X. E. (2008). *Mental Life: a naturalized approach to the autonomy 
 - **Published in:** The World, the Mind and the Body: Psychology after cognitivism, 49-90
 - **Publisher:** Imprint Academic, Exeter, UK
 - **Language:** English
+- **Topics (this site’s classification):** Agency, Normativity & function, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2007-mental-life-conceptual-models-and-synthetic/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2007-mental-life-conceptual-models-and-synthetic.pdf)
+
+### Short summary (not by the authors)
+
+The chapter asks what foundations a post-cognitivist psychology could have. It proposes conceptual modelling under principles of naturalism, universalism and minimalism, draws lessons from synthetic protocell biology about living organisation, and takes the simulation of neurodynamic agents in situated and evolutionary robotics as an experimental framework for theoretical psychology, discussing its limits. On this basis it characterises Mental Life through five features (emergent self, situated openness, normativity, agency and embodiment) as a form of neurodynamic organisation rooted in brain-body-environment dynamics.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -3207,6 +3270,12 @@ Barandiaran, X. E. (2003). Activismo digital y telemático. Poder y contrapoder 
 - **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica.pdf)
+
+### Short summary (not by the authors)
+
+An essay on hacklabs (hacker laboratories), written from within one of them (Metabolik BioHacklab, Leioa). It opens as a mock manual for creating a hacklab and presents hacklabs as collective assemblies of the social, the technological and the political: spaces in which technologies are freed and experimented with in an open and participatory process, where social conflict and technical difficulty become occasions for self-construction. It ends with a list of hacklabs and kindred collectives in Spain, Italy, Mexico and other countries.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 

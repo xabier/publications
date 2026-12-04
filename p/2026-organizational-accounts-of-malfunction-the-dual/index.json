@@ -31,6 +31,7 @@
  "url": "https://doi.org/10.1007/s13752-025-00500-z",
  "language": "en",
  "abstract": "The notion of malfunction is critical to biological explanation. It provides a test bed for the normative character of functional attribution. Theories of biological functioning must permit traits to operate but, at the same time, be judged as malfunctioning (in some naturalized, nonarbitrary sense). Whereas malfunctioning has attracted the most attention and discussion in evolutionary etiological approaches, in systemic and organizational theories it has been less discussed. The most influential of the organizational approaches (by Saborido, Moreno, and Mossio) takes a dual-order approach to malfunctions, as a set of functions that fit first-order constitutive norms but fail to obey second-order regulatory ones. We argue that this conception is unnecessarily complicated (malfunctions do not need to arise as a result of two conflicting orders of norms) and too narrow (it excludes canonical cases of malfunctioning). We provide an alternative organizational account grounded on viability theory. The dynamics of the traits that constitute an organism define the normative field of its viability space: sugar must be replaced at a certain rate, blood must be pumped at a certain pace, and so on. A trait operates normatively when its effects on the viability space correlate positively with the normative field. Three senses of dysfunctionality might be distinguished: subfunctional operations are those that positively correlate with the normative field but quantitatively fail to match the required speed; malfunctional operations are those that do not positively correlate with the normative field; and nonfunctional traits either don’t operate at all or operate with null effect on the normative field.",
+ "abstract_source": "authors",
  "keywords": [
   "Autonomous organization",
   "Dysfunction",
@@ -69,7 +70,7 @@
    "label": "Video summary",
    "note": "AI-generated with NotebookLM",
    "title": "Video summary of the paper (AI-generated with NotebookLM)",
-   "url": "https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4"
+   "url": "https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-notebooklm.mp4"
   }
  ],
  "has_summary": true,
@@ -83,9 +84,9 @@
   "json": "https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/index.json",
   "pdf": "https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf",
   "html": "https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html",
-  "txt": "https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt",
+  "txt": "https://publications.barandiaran.net/txt/2026-organizational-accounts-of-malfunction-the-dual.txt",
   "audio": "https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b",
-  "podcast": "https://publications.barandiaran.net/podcasts/barandiaran-organizational-account-malfunction.m4a",
+  "podcast": "https://publications.barandiaran.net/podcasts/2026-organizational-accounts-of-malfunction-the-dual.m4a",
   "bibtex": "https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.bib",
   "ris": "https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.ris",
   "publisher": "https://doi.org/10.1007/s13752-025-00500-z",

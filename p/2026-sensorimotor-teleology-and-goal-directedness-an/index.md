@@ -11,7 +11,7 @@
 - **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-sensorimotor-teleology-and-goal-directedness-an.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b)
 
 ## Abstract

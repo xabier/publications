@@ -63,6 +63,10 @@ def check():
             add("Links", f"{s}: old http address, likely to break ({i['url']})")
     dois = collections.Counter(i["doi"].lower() for i in items if i["doi"])
     for d, n in dois.items():
+        same = [i for i in items if i["doi"].lower() == d]
+        books = {i["slug"] for i in same if i["type"] == "book"}
+        if n > 1 and len(books) == 1 and all(i["slug"] in books or i.get("part_of") in books for i in same):
+            continue   # chapters without a DOI of their own carry their book's
         if n > 1:
             add("Zotero", f"DOI {d} is used by {n} records: "
                           + ", ".join(i["slug"] for i in items if i["doi"].lower() == d))
@@ -83,7 +87,12 @@ def check():
         add("Content", f"{n_abs} records have no abstract: " + ", ".join(i["slug"] for i in items if not i["abstract"]))
     n_lic = sum(1 for i in items if "pdf" in i["links"] and not i.get("license") and not i.get("rights"))
     if n_lic:
-        add("Content", f"{n_lic} records with a PDF state no rights or licence (Zotero field Rights)")
+        add("Content", f"{n_lic} records with a PDF state no rights or licence: to review "
+                       f"(python3 validate_site.py --rights lists them; fill Rights in Zotero)")
+    n_sum = sum(1 for i in items if i.get("abstract_source") == "site")
+    if n_sum:
+        add("Content", f"{n_sum} records show a summary written for the site in place of an abstract "
+                       f"(data/site-summaries/): replace with the authors' abstract in Zotero when there is one")
 
     # ---- every format carries the same records
     def count(name, pattern):
@@ -170,5 +179,18 @@ def report(strict=False):
     return 1 if strict else 0
 
 
+def rights_to_review():
+    """Publications offered as PDF whose record states no rights or licence."""
+    items = _load("publications.json")["items"]
+    todo = [i for i in items if "pdf" in i["links"] and not i.get("license") and not i.get("rights")]
+    for i in todo:
+        print(f"{i['year']}  {i['type_label']:16}  {(i['venue'] or i['publisher'])[:38]:38}  {i['slug']}")
+    print(f"{len(todo)} publications with a PDF and no rights statement. Fill the Rights field in Zotero "
+          f"(for an open licence: 'CC BY 4.0', 'CC BY-SA 4.0'… or its creativecommons.org address).")
+
+
 if __name__ == "__main__":
+    if "--rights" in sys.argv:
+        rights_to_review()
+        sys.exit(0)
     sys.exit(report(strict="--strict" in sys.argv))

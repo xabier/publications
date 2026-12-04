@@ -10,9 +10,9 @@
 - **Topics (this site’s classification):** Autonomy, Normativity & function, Neurodynamics
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
-- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/barandiaran-organizational-account-malfunction.m4a)
-- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/2026-organizational-accounts-of-malfunction-the-dual.txt)
+- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-organizational-accounts-of-malfunction-the-dual.m4a)
+- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-notebooklm.mp4)
 
 ## Abstract
 

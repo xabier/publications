@@ -2,6 +2,29 @@
 
 > Newest first. Generated 2026-12-04. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-5.txt.
 
+## Virtual actions and abstract attitudes (Chapter 7)
+
+- **Authors:** Ezequiel A. Di Paolo, Thomas Buhrmann, Xabier E. Barandiaran
+- **Year:** 2017
+- **Type:** Book Chapter
+- **Published in:** Sensorimotor Life: An Enactive Proposal
+- **Publisher:** Oxford University Press
+- **DOI:** [10.1093/acprof:oso/9780198786849.001.0001](https://doi.org/10.1093/acprof:oso/9780198786849.001.0001)
+- **Language:** English
+- **Topics (this site’s classification):** Agency, Enactivism, Sensorimotor & habits
+- **Landing page:** https://publications.barandiaran.net/p/2017-virtual-actions-and-abstract-attitudes-chapter/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-virtual-actions-and-abstract-attitudes-chapter.pdf)
+
+### Abstract
+
+How accurate is the picture of the human mind that has emerged from studies in neuroscience, psychology, and cognitive science? Anybody with an interest in how minds work - how we learn about the world and how we remember people and events - may feel dissatisfied with the answers contemporary science has to offer. Sensorimotor Life draws on current theoretical developments in the enactive approach to life and mind. It examines and expands the premises of the sciences of the human mind, while developing an alternative picture closer to people's daily experiences. Enactive ideas are applied and extended, providing a theoretically rich, naturalistic account of meaning and agency. The book includes a dynamical systems description of different types of sensorimotor regularities or sensorimotor contingencies; a dynamical interpretation of Piaget's theory of equilibration to ground the concept of sensorimotor mastery; and a theory of agency as organized networks of sensorimotor schemes, as well as its implicatons for embodied subjectivity. Written for students and researchers of cognitive science, the authors offer a fuller view of the mind, a view better attuned to the experiences of people who live, work, love, struggle, and age, thrown into a world of meaningful relations they help create. Additionally, the book is of interest to neuroscientists, psychiatrists, and philosophers of science.
+
+### Cite
+
+Di Paolo, E. A., Buhrmann, T., & Barandiaran, X. E. (2017). Virtual actions and abstract attitudes (Chapter 7). In *Sensorimotor Life: An Enactive Proposal*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780198786849.001.0001
+
+---
+
 ## Funcionalidades y características de Decidim
 
 - **Authors:** Xabier E. Barandiaran, Carol Romero
@@ -76,9 +99,15 @@ Barandiaran, X. E., Calleja, A., Monterde, A., Aragón, P., Linares, J., Romero,
 - **Publisher:** Ajuntament de Barcelona
 - **URL:** https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf
 - **Language:** Catalan
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2017-guia-sobre-sobirania-tecnologica-a-l/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-sobre-sobirania-tecnologica-a-l.pdf)
+
+### Short summary (not by the authors)
+
+A guide of Barcelona City Council's digital programme (Barcelona Ciutat Digital) that accompanies the city's Code of Technological Practices. It explains how to put technological sovereignty into practice at the Municipal Institute of Informatics (IMI): the use of free software and open technologies in municipal services, public procurement of free software and licences for software released by the administration, interoperability, open formats and open standards. It sets out policy principles and guidelines for implementation, with a glossary and references.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -97,6 +126,12 @@ Ruiz, J., Barandiaran, X. E., Boada Pla, M., Bastida Vila, A., de Treball, À., 
 - **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2017-guia-de-compra-publica-de-tic/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-de-compra-publica-de-tic.pdf)
+
+### Short summary (not by the authors)
+
+A guide of Barcelona City Council (Barcelona Ciutat Digital) that gives an overview of the municipal strategy for buying technology and technology services, as part of the city's transition towards technological sovereignty. Addressed to municipal managers and technical staff, ICT suppliers and citizens, it explains the strategic measures and contract clauses for ICT procurement and for procurement of innovation: a new model of relation with the market (preliminary consultations, opening of the market, transparency), the management of data (security, ethics, open data) and agile development methodologies.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -226,9 +261,15 @@ Aguilera, M., Barandiaran, X. E., Bedia, M. G., & Seron, F. (2015). Self-Organiz
 - **Published in:** Tecnopolítica y 15M. La potencia de las multitudes conectadas, 163-211
 - **Publisher:** Editorial UOC, Barcelona
 - **Language:** Spanish
-- **Topics (this site’s classification):** Technopolitics & democracy
+- **Topics (this site’s classification):** Normativity & function, Neurodynamics, Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2015-neurociencia-y-tecnopolitica-hacia-un-marco/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-neurociencia-y-tecnopolitica-hacia-un-marco.pdf)
+
+### Short summary (not by the authors)
+
+A chapter of the book Tecnopolítica y 15M. It proposes systems neuroscience and the science of complex systems as an analogical domain for thinking about the Spanish 15M movement as a collective mind. The structural and functional anatomy of the brain is compared with the techno-communicative infrastructure of the movement, and neurodynamic accounts of consciousness with its manifest and latent identity, up to a deliberately risky hypothesis of 15M as a dissociative identity disorder. The authors mark where the analogy breaks (a brain constitutes a mind, whereas 15M is a mind of minds) and conclude that the neurodynamics of consciousness offers a model for rethinking (techno)political organisation: large-scale socio-political identity that needs neither hierarchical structures nor central committees.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -330,9 +371,15 @@ Barandiaran, X. E., Araya, D., & Vila-Viñas, D. (2015). Ciencia: Investigación
 - **Published in:** Journal of Peer Production, 7
 - **URL:** http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/
 - **Language:** English
-- **Topics (this site’s classification):** Free knowledge & commons
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2015-the-flok-doctrine/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-the-flok-doctrine.pdf)
+
+### Short summary (not by the authors)
+
+FLOK stands for Free/Libre Open Knowledge. The article presents the outlook of Buen Conocer / FLOK Society, a collaborative research and participatory policy-design project started in Ecuador to contribute to the change of the country's productive matrix. It describes the FLOK society as something that already exists, in a fragmented way, as a precarious but resilient network of projects, infrastructures, communities and resources, reviews its layers with free software as its flagship, and argues that together they draw the landscape of a social economy of open and common knowledge based on reciprocity, mutuality and the common good.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -530,9 +577,15 @@ Barandiaran, X. E., & Vázquez, D. (2013). *Sumak Yachay - Devenir Sociedad del 
 - **Publisher:** UPV/EHU, University of the Basque Country
 - **URL:** http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
 - **Language:** English
-- **Topics (this site’s classification):** Sensorimotor & habits
+- **Topics (this site’s classification):** Agency, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2013-esmcs-and-embodied-cognition/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-esmcs-and-embodied-cognition.pdf)
+
+### Short summary (not by the authors)
+
+Deliverable D1.2 of the European project eSMCs (Extending Sensorimotor Contingencies to Cognition). It summarises work aimed at closing the gap between a sensorimotor contingency theory of perception and one of cognition: the place of sensorimotor approaches within embodied cognitive science; operational definitions of sensorimotor contingencies in dynamical and probabilistic frameworks; a critical examination of whether sensorimotor knowledge implies internal modelling or simulation; the empirical and conceptual challenges to a constitutive role of sensorimotor contingencies in perception and cognition; and extensions of the framework towards agency, habits, skills, plasticity and temporality.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -685,6 +738,7 @@ Santos, B. A., Barandiaran, X. E., Husbands, P., Aguilera, M., & Bedia, M. G. (2
 - **Published in:** Handbook of the Philosophy of Science, Philosophy of Complex Systems, 311-333
 - **Publisher:** Elsevier
 - **Language:** English
+- **Topics (this site’s classification):** Autonomy, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2011-the-impact-of-the-paradigm-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-the-impact-of-the-paradigm-of.pdf)
 
@@ -718,87 +772,5 @@ The last two decades have witnessed an increasing focus on oscillatory brain dyn
 ### Cite
 
 Santos, B. A., Barandiaran, X. E., & Husbands, P. (2011). Metastable dynamical regimes in an oscillatory network modulated by an agent's sensorimotor loop. In *2011 IEEE Symposium on Artificial Life (ALIFE)* (pp. 124-131). IEEE. https://doi.org/10.1109/ALIFE.2011.5954659
-
----
-
-## Neurodynamic regimes of phase relation and behavior in robotic models
-
-- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands
-- **Year:** 2011
-- **Type:** Journal Article
-- **Published in:** BMC Neuroscience, 12(Suppl 1), P155
-- **URL:** http://www.biomedcentral.com/1471-2202/12/S1/P155
-- **Language:** English
-- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
-- **Landing page:** https://publications.barandiaran.net/p/2011-neurodynamic-regimes-of-phase-relation-and/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-neurodynamic-regimes-of-phase-relation-and.pdf)
-
-### Abstract
-
-Both oscillatory phenomena and the dynamics of integration and segregation in the brain are fields of intense study in current computational neuroscience. It is often suggested that moments of phase-locking (as moments of integration) between functionally distinct neuronal groups represent meaningful functional brain states; and moments of phase-scattering (as moments of segregation) represent transitions between such states. The main evidences for such claim come from investigations on the well-known visual binding problem [1]. Despite the evidences supporting a functionally privileged status for phase locking integration (as a neural signature of cognitive brain activity) an adequate balance between integration and segregation has also been considered essential [2]. We explore how, rather than mere phaselocking, the global regime of phase relation might become necessary to generate functional behaviour, i.e. the whole phase dynamic which might include moments of integration (by phase-locking) and segregation (by phase scattering). Our proposal to investigate the whole phase relation dynamics is motivated by the phenomenon of relative coordination observed in the movements of fish fins described by von Holst [3] and latter developments of Haken and Kelso’s approach to coordination dynamics [4]. In dynamical system terms, by “relative coordination” von Holst means the situation when the phase relation among components is constantly moving in a transient dynamics where some regions of the phase space have low potential energy (moments of phase-locking) and others high potential energy (moments of phase-scattering). Using a genetic algorithm we optimized the parameter of two robotic models performing phototaxis. In one model the agent is controlled by the extended-HKB equation [4] (Fig. 1A, 1B) and in the other one by a network of five coupled Kuramoto oscillators [5] (Fig. 1C, 1D). Both types of controllers where chosen as paradigmatic of oscillatory modeling in computational neuroscience. Due to the simplicity of the model we were able to analyze the whole phase dynamic and found different dynamical regimes of phase relation (expressed in terms of phase density) and their behavioral correlates. Despite the strong simplifying assumptions involved, the theoretical results shown here suggest a “different/new” approach to analyze empirical data in neuroscience where regimes of phase relation might be as relevant as phase locking events for how brain-environment dynamics give rise to behaviour. We conclude with some expansions of phase density and phase coherence measurements for bigger oscillatory networks in sensorimotor systems.
-
-### Cite
-
-Santos, B. A., Barandiaran, X. E., & Husbands, P. (2011). Neurodynamic regimes of phase relation and behavior in robotic models. *BMC Neuroscience*, *12*(Suppl 1), P155. http://www.biomedcentral.com/1471-2202/12/S1/P155
-
----
-
-## Quantifying Normative Behaviour and Precariousness in Adaptive Agency
-
-- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran
-- **Year:** 2011
-- **Type:** Conference Paper
-- **Published in:** Proceedings of the 11th European Conference on Artificial Life, 210-218
-- **Publisher:** MIT Press
-- **Language:** English
-- **Topics (this site’s classification):** Autonomy, Agency, Normativity & function
-- **Landing page:** https://publications.barandiaran.net/p/2011-quantifying-normative-behaviour-and-precariousness-in/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-quantifying-normative-behaviour-and-precariousness-in.pdf)
-
-### Abstract
-
-An essential feature of autonomous adaptive agency is that a system behaves according to an intrinsic norm. In this paper, we illustrate and clarify this notion of “behavior according to an intrinsic norm” with a minimalistic model of agency. We present a minimal metabolic system whose auto-catalytic dynamics define a viability region for different concentrations of available resource or ‘food’ molecules. We initially consider the availability of food as a control parameter for metabolic dynamics. A bifurcation diagram shows that for fixed values of available food, there exists a viability region. This region has an non-zero stable equilibrium and a lower boundary that takes the form of an unstable equilibrium—below which, the tendency of the system is towards “death”, a stable equilibrium with a zero concentration of metabolites. We define the viability region as that in which the system tends toward the “living” stable-equilibrium. Outside of this region, in the precarious region, the system may live for some time but will eventually die if the food concentration does not change. With a precise definition of system-determined death, living, precarious and viable regions we move on to reconsider the available concentration of resources ([F]), not as a free parameter of the system but as modulated by organismic behaviour. By coupling the metabolism to a behavioural mechanism, we simulate a stochastic, up-resource gradient climbing behaviour. As a result, the effect of behaviour on the viability space can be mapped and quantified. This lets us move closer to defining adaptive action more precisely as that course of behaviour whose effect is in accordance with an intrinsic normative field.
-
-### Cite
-
-Egbert, M. D., & Barandiaran, X. E. (2011). Quantifying Normative Behaviour and Precariousness in Adaptive Agency. In *Proceedings of the 11th European Conference on Artificial Life* (pp. 210-218). MIT Press.
-
----
-
-## A Minimal Model of Metabolism-Based Chemotaxis
-
-- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran, Ezequiel A. Di Paolo
-- **Year:** 2010
-- **Type:** Journal Article
-- **Published in:** PLoS Comput Biol, 6(12), e1001004
-- **DOI:** [10.1371/journal.pcbi.1001004](https://doi.org/10.1371/journal.pcbi.1001004)
-- **Language:** English
-- **Landing page:** https://publications.barandiaran.net/p/2010-a-minimal-model-of-metabolism-based/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-a-minimal-model-of-metabolism-based.pdf)
-
-### Abstract
-
-Traditionally, bacterial chemotaxis has been treated as metabolism-independent. Under this assumption, dedicated chemotaxis signalling pathways operate independently of metabolic processes. There is however, in various strains of bacteria, growing evidence of metabolism-dependent chemotaxis where metabolism modulates behavior. In this vein, we present the first model of metabolism-based chemotaxis that accomplishes chemotaxis without transmembrane receptors or signal transduction proteins, through the direct modulation of flagellar rotation by metabolite concentrations. The minimal model recreates chemotactic patterns found in bacteria, including: 1) chemotaxis towards metabolic resources and 2) away from metabolic inhibitors, 3) inhibition of chemotaxis in the presence of abundant resources, 4) cessation of chemotaxis to a resource due to inhibition of the metabolism of that resource, 5) sensitivity to metabolic and behavioral history and 6) integration of simultaneous complex environmental “stimuli”. The model demonstrates the substantial adaptability provided by the simple metabolism-based mechanism in the form of an ongoing, contextualized and integrative evaluation of the environment. Fumarate is identified as possibly playing a role in metabolism-based chemotaxis in bacteria, and some consequences of relaxing the metabolism-independent assumption are considered, causing us to reconsider the categorization of environmental compounds into “attractants” or “repellents” based solely on their binding properties.
-
-### Cite
-
-Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2010). A Minimal Model of Metabolism-Based Chemotaxis. *PLoS Comput Biol*, *6*(12), e1001004. https://doi.org/10.1371/journal.pcbi.1001004
-
----
-
-## Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation
-
-- **Authors:** Xabier E. Barandiaran, Ezequiel A. Di Paolo
-- **Year:** 2010
-- **Type:** Conference Paper
-- **Published in:** Proceedings of CogSys2010
-- **URL:** http://cogsys2010.ethz.ch/proceedings.html
-- **Language:** English
-- **Topics (this site’s classification):** Sensorimotor & habits, Artificial life & robotics
-- **Landing page:** https://publications.barandiaran.net/p/2010-homeostatic-plasticity-in-robots-from-development/
-
-### Cite
-
-Barandiaran, X. E., & Di Paolo, E. A. (2010). Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation. In *Proceedings of CogSys2010*. http://cogsys2010.ethz.ch/proceedings.html
 
 ---

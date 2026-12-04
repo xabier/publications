@@ -43,9 +43,20 @@
  "doi": "",
  "url": "http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf",
  "language": "es",
- "abstract": "",
+ "abstract": "A chapter of the book Ciudades Democráticas (Icaria, 2019). It argues that technopolitics, the dimension of politics concerned with the technical exercise of power and its technological infrastructure, is a central and often neglected battlefield of the municipalist movement that entered Spanish city governments after 2015. Against a technocracy of conservative administration and outsourced services, it presents the democratic radicalisation of technopolitics, with Decidim as its main wager, as a way to address the problem of organisation, collective intelligence and the autonomy of the social with respect to capital. It closes with open challenges such as decentralised digital identity, local digital currencies and the democratisation of urban data and artificial intelligence.",
+ "abstract_source": "site",
  "keywords": [],
  "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "ai-llms",
+   "label": "AI & LLMs",
+   "url": "https://publications.barandiaran.net/?topic=ai-llms"
+  },
   {
    "id": "technopolitics-democracy",
    "label": "Technopolitics & democracy",
@@ -53,6 +64,8 @@
   }
  ],
  "topics": [
+  "Autonomy",
+  "AI & LLMs",
   "Technopolitics & democracy"
  ],
  "rights": "",

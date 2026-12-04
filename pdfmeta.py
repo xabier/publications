@@ -63,7 +63,7 @@ def write(pdf, item):
     with pdf.open_metadata(set_pikepdf_as_editor=False) as meta:
         meta["dc:title"] = item["title"]
         meta["dc:creator"] = who
-        if item["abstract"]:
+        if item["abstract"] and item.get("abstract_source") != "site":
             meta["dc:description"] = item["abstract"]
         if item["keywords"]:
             meta["dc:subject"] = item["keywords"]

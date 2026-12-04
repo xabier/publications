@@ -39,9 +39,20 @@
  "doi": "",
  "url": "",
  "language": "es",
- "abstract": "",
+ "abstract": "A chapter of the book Tecnopolítica y 15M. It proposes systems neuroscience and the science of complex systems as an analogical domain for thinking about the Spanish 15M movement as a collective mind. The structural and functional anatomy of the brain is compared with the techno-communicative infrastructure of the movement, and neurodynamic accounts of consciousness with its manifest and latent identity, up to a deliberately risky hypothesis of 15M as a dissociative identity disorder. The authors mark where the analogy breaks (a brain constitutes a mind, whereas 15M is a mind of minds) and conclude that the neurodynamics of consciousness offers a model for rethinking (techno)political organisation: large-scale socio-political identity that needs neither hierarchical structures nor central committees.",
+ "abstract_source": "site",
  "keywords": [],
  "subjects": [
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  },
   {
    "id": "technopolitics-democracy",
    "label": "Technopolitics & democracy",
@@ -49,6 +60,8 @@
   }
  ],
  "topics": [
+  "Normativity & function",
+  "Neurodynamics",
   "Technopolitics & democracy"
  ],
  "rights": "",

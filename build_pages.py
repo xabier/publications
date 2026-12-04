@@ -73,6 +73,8 @@ CSL_TYPE = {
     "conferencePaper": "paper-conference", "report": "report", "thesis": "thesis",
     "preprint": "article", "document": "document",
 }
+SITE_SUMMARY_NOTE = ("This publication has no abstract. This short summary was written for this site with AI "
+                     "assistance (Claude), from the full text; it is not by the authors.")
 TOPICS = []     # the site's topic taxonomy [{"id", "label"}], set by build_site.py
 
 
@@ -252,6 +254,7 @@ def build_record(e, rec, node):
         "url": url,
         "language": lang,
         "abstract": abstract,
+        "abstract_source": e.get("abstract_source", "authors" if abstract else ""),
         "keywords": e["keywords"],
         "subjects": subjects,
         "topics": e["topics"],
@@ -307,10 +310,12 @@ def csl(r):
     for k, ck in (("venue", "container-title"), ("volume", "volume"), ("issue", "issue"),
                   ("pages", "page"), ("publisher", "publisher"), ("place", "publisher-place"),
                   ("isbn", "ISBN"), ("issn", "ISSN"), ("doi", "DOI"), ("url", "URL"),
-                  ("abstract", "abstract"), ("language", "language"),
+                  ("language", "language"),
                   ("series", "collection-title"), ("note", "note")):
         if r[k]:
             item[ck] = r[k]
+    if r["abstract"] and r.get("abstract_source") != "site":
+        item["abstract"] = r["abstract"]
     if r["keywords"]:
         item["keyword"] = ", ".join(r["keywords"])
     return item
@@ -342,7 +347,9 @@ def jsonld(r):
     if r.get("subjects"):
         node["about"] = [{"@type": "DefinedTerm", "name": sj["label"], "termCode": sj["id"],
                           "inDefinedTermSet": f"{BASE}/#topics", "url": sj["url"]} for sj in r["subjects"]]
-    if r["abstract"]:
+    if r["abstract"] and r.get("abstract_source") == "site":
+        node["description"] = r["abstract"]     # the site's summary, not the authors' abstract
+    elif r["abstract"]:
         node["abstract"] = r["abstract"]
         node["description"] = shorten(r["abstract"], 300)
     if r["keywords"]:
@@ -736,7 +743,7 @@ def resource_index(r):
                         '<span class="res-note">See the publisher’s page</span></span>')
     toc = []
     if r["abstract"]:
-        toc.append(("abstract", "Abstract"))
+        toc.append(("abstract", "Abstract" if r.get("abstract_source") != "site" else "Short summary"))
     if r["keywords"] or r["subjects"]:
         toc.append(("keywords", "Keywords" if r["keywords"] else "Topics"))
     if audio_tracks(r):
@@ -822,7 +829,11 @@ def render_page(r, newer, older, bibtex):
     sections = []
     if r["abstract"]:
         body = r["_abstract_html"] or f"<p{abs_lang}>{esc(r['abstract'])}</p>"
-        sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
+        if r.get("abstract_source") == "site":
+            sections.append(f'<section id="abstract" class="pub-section">\n<h2>Short summary</h2>\n{body}\n'
+                            f'<p class="kw-note">{SITE_SUMMARY_NOTE}</p>\n</section>')
+        else:
+            sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
     sep = ' <span class="kw-sep">·</span> '
     kws = sep.join(
         f'<a class="pub-kw" href="../../?q={esc(urllib.parse.quote(k))}" title="All publications on “{esc(k)}”">{esc(k)}</a>'
@@ -1066,7 +1077,9 @@ def render_md(r, bibtex=None, full=True, heading="#"):
                 f"[{m['title']}]({m['url']})" + (f" ({m['date']})" if m.get("date") else "") for m in ms))
     L.append("")
     sub = heading + "#"
-    if r["abstract"]:
+    if r["abstract"] and r.get("abstract_source") == "site":
+        L += [f"{sub} Short summary (not by the authors)", "", r["abstract"], "", f"*{SITE_SUMMARY_NOTE}*", ""]
+    elif r["abstract"]:
         L += [f"{sub} Abstract", "", r["abstract"], ""]
     if r["_figures_html"]:
         L += [f"{sub} Figures and tables", ""] + figures_md(r["_figures_html"])

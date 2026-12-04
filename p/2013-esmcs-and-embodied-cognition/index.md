@@ -6,9 +6,15 @@
 - **Publisher:** UPV/EHU, University of the Basque Country
 - **URL:** http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
 - **Language:** English
-- **Topics (this site’s classification):** Sensorimotor & habits
+- **Topics (this site’s classification):** Agency, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2013-esmcs-and-embodied-cognition/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-esmcs-and-embodied-cognition.pdf)
+
+## Short summary (not by the authors)
+
+Deliverable D1.2 of the European project eSMCs (Extending Sensorimotor Contingencies to Cognition). It summarises work aimed at closing the gap between a sensorimotor contingency theory of perception and one of cognition: the place of sensorimotor approaches within embodied cognitive science; operational definitions of sensorimotor contingencies in dynamical and probabilistic frameworks; a critical examination of whether sensorimotor knowledge implies internal modelling or simulation; the empirical and conceptual challenges to a constitutive role of sensorimotor contingencies in perception and cognition; and extensions of the framework towards agency, habits, skills, plasticity and temporality.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ## Cite
 

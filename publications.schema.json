@@ -191,6 +191,14 @@
     "abstract": {
      "type": "string"
     },
+    "abstract_source": {
+     "enum": [
+      "authors",
+      "site",
+      ""
+     ],
+     "description": "'authors': the publication's own abstract. 'site': the publication has none; `abstract` then holds a short summary written for this site with AI assistance, not to be cited as the authors' abstract."
+    },
     "keywords": {
      "type": "array",
      "items": {

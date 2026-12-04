@@ -47,12 +47,36 @@
  "doi": "",
  "url": "",
  "language": "en",
- "abstract": "",
+ "abstract": "The chapter asks what foundations a post-cognitivist psychology could have. It proposes conceptual modelling under principles of naturalism, universalism and minimalism, draws lessons from synthetic protocell biology about living organisation, and takes the simulation of neurodynamic agents in situated and evolutionary robotics as an experimental framework for theoretical psychology, discussing its limits. On this basis it characterises Mental Life through five features (emergent self, situated openness, normativity, agency and embodiment) as a form of neurodynamic organisation rooted in brain-body-environment dynamics.",
+ "abstract_source": "site",
  "keywords": [],
- "subjects": [],
+ "subjects": [
+  {
+   "id": "agency",
+   "label": "Agency",
+   "url": "https://publications.barandiaran.net/?topic=agency"
+  },
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
+ ],
  "topics": [
-  "Cognition",
-  "Mental life"
+  "Agency",
+  "Normativity & function",
+  "Neurodynamics",
+  "Artificial life & robotics"
  ],
  "rights": "",
  "license": "",

@@ -2,6 +2,89 @@
 
 > Newest first. Generated 2026-12-04. Index of all publications: https://publications.barandiaran.net/llms.txt. This is the last part.
 
+## Neurodynamic regimes of phase relation and behavior in robotic models
+
+- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands
+- **Year:** 2011
+- **Type:** Journal Article
+- **Published in:** BMC Neuroscience, 12(Suppl 1), P155
+- **URL:** http://www.biomedcentral.com/1471-2202/12/S1/P155
+- **Language:** English
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
+- **Landing page:** https://publications.barandiaran.net/p/2011-neurodynamic-regimes-of-phase-relation-and/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-neurodynamic-regimes-of-phase-relation-and.pdf)
+
+### Abstract
+
+Both oscillatory phenomena and the dynamics of integration and segregation in the brain are fields of intense study in current computational neuroscience. It is often suggested that moments of phase-locking (as moments of integration) between functionally distinct neuronal groups represent meaningful functional brain states; and moments of phase-scattering (as moments of segregation) represent transitions between such states. The main evidences for such claim come from investigations on the well-known visual binding problem [1]. Despite the evidences supporting a functionally privileged status for phase locking integration (as a neural signature of cognitive brain activity) an adequate balance between integration and segregation has also been considered essential [2]. We explore how, rather than mere phaselocking, the global regime of phase relation might become necessary to generate functional behaviour, i.e. the whole phase dynamic which might include moments of integration (by phase-locking) and segregation (by phase scattering). Our proposal to investigate the whole phase relation dynamics is motivated by the phenomenon of relative coordination observed in the movements of fish fins described by von Holst [3] and latter developments of Haken and Kelso’s approach to coordination dynamics [4]. In dynamical system terms, by “relative coordination” von Holst means the situation when the phase relation among components is constantly moving in a transient dynamics where some regions of the phase space have low potential energy (moments of phase-locking) and others high potential energy (moments of phase-scattering). Using a genetic algorithm we optimized the parameter of two robotic models performing phototaxis. In one model the agent is controlled by the extended-HKB equation [4] (Fig. 1A, 1B) and in the other one by a network of five coupled Kuramoto oscillators [5] (Fig. 1C, 1D). Both types of controllers where chosen as paradigmatic of oscillatory modeling in computational neuroscience. Due to the simplicity of the model we were able to analyze the whole phase dynamic and found different dynamical regimes of phase relation (expressed in terms of phase density) and their behavioral correlates. Despite the strong simplifying assumptions involved, the theoretical results shown here suggest a “different/new” approach to analyze empirical data in neuroscience where regimes of phase relation might be as relevant as phase locking events for how brain-environment dynamics give rise to behaviour. We conclude with some expansions of phase density and phase coherence measurements for bigger oscillatory networks in sensorimotor systems.
+
+### Cite
+
+Santos, B. A., Barandiaran, X. E., & Husbands, P. (2011). Neurodynamic regimes of phase relation and behavior in robotic models. *BMC Neuroscience*, *12*(Suppl 1), P155. http://www.biomedcentral.com/1471-2202/12/S1/P155
+
+---
+
+## Quantifying Normative Behaviour and Precariousness in Adaptive Agency
+
+- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran
+- **Year:** 2011
+- **Type:** Conference Paper
+- **Published in:** Proceedings of the 11th European Conference on Artificial Life, 210-218
+- **Publisher:** MIT Press
+- **Language:** English
+- **Topics (this site’s classification):** Autonomy, Agency, Normativity & function
+- **Landing page:** https://publications.barandiaran.net/p/2011-quantifying-normative-behaviour-and-precariousness-in/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-quantifying-normative-behaviour-and-precariousness-in.pdf)
+
+### Abstract
+
+An essential feature of autonomous adaptive agency is that a system behaves according to an intrinsic norm. In this paper, we illustrate and clarify this notion of “behavior according to an intrinsic norm” with a minimalistic model of agency. We present a minimal metabolic system whose auto-catalytic dynamics define a viability region for different concentrations of available resource or ‘food’ molecules. We initially consider the availability of food as a control parameter for metabolic dynamics. A bifurcation diagram shows that for fixed values of available food, there exists a viability region. This region has an non-zero stable equilibrium and a lower boundary that takes the form of an unstable equilibrium—below which, the tendency of the system is towards “death”, a stable equilibrium with a zero concentration of metabolites. We define the viability region as that in which the system tends toward the “living” stable-equilibrium. Outside of this region, in the precarious region, the system may live for some time but will eventually die if the food concentration does not change. With a precise definition of system-determined death, living, precarious and viable regions we move on to reconsider the available concentration of resources ([F]), not as a free parameter of the system but as modulated by organismic behaviour. By coupling the metabolism to a behavioural mechanism, we simulate a stochastic, up-resource gradient climbing behaviour. As a result, the effect of behaviour on the viability space can be mapped and quantified. This lets us move closer to defining adaptive action more precisely as that course of behaviour whose effect is in accordance with an intrinsic normative field.
+
+### Cite
+
+Egbert, M. D., & Barandiaran, X. E. (2011). Quantifying Normative Behaviour and Precariousness in Adaptive Agency. In *Proceedings of the 11th European Conference on Artificial Life* (pp. 210-218). MIT Press.
+
+---
+
+## A Minimal Model of Metabolism-Based Chemotaxis
+
+- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran, Ezequiel A. Di Paolo
+- **Year:** 2010
+- **Type:** Journal Article
+- **Published in:** PLoS Comput Biol, 6(12), e1001004
+- **DOI:** [10.1371/journal.pcbi.1001004](https://doi.org/10.1371/journal.pcbi.1001004)
+- **Language:** English
+- **Topics (this site’s classification):** Artificial life & robotics
+- **Landing page:** https://publications.barandiaran.net/p/2010-a-minimal-model-of-metabolism-based/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-a-minimal-model-of-metabolism-based.pdf)
+
+### Abstract
+
+Traditionally, bacterial chemotaxis has been treated as metabolism-independent. Under this assumption, dedicated chemotaxis signalling pathways operate independently of metabolic processes. There is however, in various strains of bacteria, growing evidence of metabolism-dependent chemotaxis where metabolism modulates behavior. In this vein, we present the first model of metabolism-based chemotaxis that accomplishes chemotaxis without transmembrane receptors or signal transduction proteins, through the direct modulation of flagellar rotation by metabolite concentrations. The minimal model recreates chemotactic patterns found in bacteria, including: 1) chemotaxis towards metabolic resources and 2) away from metabolic inhibitors, 3) inhibition of chemotaxis in the presence of abundant resources, 4) cessation of chemotaxis to a resource due to inhibition of the metabolism of that resource, 5) sensitivity to metabolic and behavioral history and 6) integration of simultaneous complex environmental “stimuli”. The model demonstrates the substantial adaptability provided by the simple metabolism-based mechanism in the form of an ongoing, contextualized and integrative evaluation of the environment. Fumarate is identified as possibly playing a role in metabolism-based chemotaxis in bacteria, and some consequences of relaxing the metabolism-independent assumption are considered, causing us to reconsider the categorization of environmental compounds into “attractants” or “repellents” based solely on their binding properties.
+
+### Cite
+
+Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2010). A Minimal Model of Metabolism-Based Chemotaxis. *PLoS Comput Biol*, *6*(12), e1001004. https://doi.org/10.1371/journal.pcbi.1001004
+
+---
+
+## Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation
+
+- **Authors:** Xabier E. Barandiaran, Ezequiel A. Di Paolo
+- **Year:** 2010
+- **Type:** Conference Paper
+- **Published in:** Proceedings of CogSys2010
+- **URL:** http://cogsys2010.ethz.ch/proceedings.html
+- **Language:** English
+- **Topics (this site’s classification):** Sensorimotor & habits, Artificial life & robotics
+- **Landing page:** https://publications.barandiaran.net/p/2010-homeostatic-plasticity-in-robots-from-development/
+
+### Cite
+
+Barandiaran, X. E., & Di Paolo, E. A. (2010). Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation. In *Proceedings of CogSys2010*. http://cogsys2010.ethz.ch/proceedings.html
+
+---
+
 ## Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution
 
 - **Authors:** Matthew D. Egbert, Xabier E. Barandiaran, Ezequiel A. Di Paolo
@@ -54,9 +137,15 @@ Barandiaran, X. E., Di Paolo, E. A., & Rohde, M. (2009). Defining Agency: Indivi
 - **Published in:** Adaptive Behavior, 17(4), 287-292
 - **DOI:** [10.1177/1059712309340847](https://doi.org/10.1177/1059712309340847)
 - **Language:** English
-- **Topics (this site’s classification):** Artificial life & robotics
+- **Topics (this site’s classification):** Normativity & function, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2009-animats-in-the-modeling-ecosystem/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-animats-in-the-modeling-ecosystem.pdf)
+
+### Short summary (not by the authors)
+
+A commentary on a target article by Barbara Webb. Against the view that models in the behavioural sciences should target real animals, the authors defend the diversity of kinds of model (mechanistic, functional, generic and conceptual) and of their uses. Taking Beer's minimally cognitive animat as an example, they argue that conceptual models built from theories, with no particular target organism, are valid and valuable guides to discovery, and that this diversity should be preserved in the modelling ecosystem: we should not be forced to choose between animats and animals.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -117,9 +206,15 @@ Barandiaran, X. E., & Moreno, A. (2008). Adaptivity: From Metabolism to Behavior
 - **Published in:** Biosystems, 91(2), 295-304
 - **DOI:** [10.1016/j.biosystems.2007.07.001](https://doi.org/10.1016/j.biosystems.2007.07.001)
 - **Language:** English
-- **Topics (this site’s classification):** Autonomy
+- **Topics (this site’s classification):** Autonomy, Agency, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2008-modelling-autonomy-simulating-the-essence-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2008-modelling-autonomy-simulating-the-essence-of.pdf)
+
+### Short summary (not by the authors)
+
+Introduction to a special issue of BioSystems on modelling autonomy, which grew out of a workshop at the ALife X conference (2006) and a follow-up meeting in Donostia-San Sebastián (2007). More than thirty years after the autopoietic tessellation model, Gánti's chemoton and Rosen's M-R systems, it argues for the timeliness of a new generation of research on autonomous systems and presents the contributions under three headings: measuring and conceptualising autonomy; the origins of biological autonomy and minimal agency; and autonomous cognitive and behavioural dynamics.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -225,8 +320,15 @@ Barandiaran, X. E. (2008). *Mental Life: a naturalized approach to the autonomy 
 - **Published in:** The World, the Mind and the Body: Psychology after cognitivism, 49-90
 - **Publisher:** Imprint Academic, Exeter, UK
 - **Language:** English
+- **Topics (this site’s classification):** Agency, Normativity & function, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2007-mental-life-conceptual-models-and-synthetic/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2007-mental-life-conceptual-models-and-synthetic.pdf)
+
+### Short summary (not by the authors)
+
+The chapter asks what foundations a post-cognitivist psychology could have. It proposes conceptual modelling under principles of naturalism, universalism and minimalism, draws lessons from synthetic protocell biology about living organisation, and takes the simulation of neurodynamic agents in situated and evolutionary robotics as an experimental framework for theoretical psychology, discussing its limits. On this basis it characterises Mental Life through five features (emergent self, situated openness, normativity, agency and embodiment) as a form of neurodynamic organisation rooted in brain-body-environment dynamics.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 
@@ -376,6 +478,12 @@ Barandiaran, X. E. (2003). Activismo digital y telemático. Poder y contrapoder 
 - **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica.pdf)
+
+### Short summary (not by the authors)
+
+An essay on hacklabs (hacker laboratories), written from within one of them (Metabolik BioHacklab, Leioa). It opens as a mock manual for creating a hacklab and presents hacklabs as collective assemblies of the social, the technological and the political: spaces in which technologies are freed and experimented with in an open and participatory process, where social conflict and technical difficulty become occasions for self-construction. It ends with a list of hacklabs and kindred collectives in Spain, Italy, Mexico and other countries.
+
+*This publication has no abstract. This short summary was written for this site with AI assistance (Claude), from the full text; it is not by the authors.*
 
 ### Cite
 

@@ -34,9 +34,15 @@
  "doi": "",
  "url": "http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/",
  "language": "en",
- "abstract": "",
+ "abstract": "FLOK stands for Free/Libre Open Knowledge. The article presents the outlook of Buen Conocer / FLOK Society, a collaborative research and participatory policy-design project started in Ecuador to contribute to the change of the country's productive matrix. It describes the FLOK society as something that already exists, in a fragmented way, as a precarious but resilient network of projects, infrastructures, communities and resources, reviews its layers with free software as its flagship, and argues that together they draw the landscape of a social economy of open and common knowledge based on reciprocity, mutuality and the common good.",
+ "abstract_source": "site",
  "keywords": [],
  "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  },
   {
    "id": "free-knowledge-commons",
    "label": "Free knowledge & commons",
@@ -44,6 +50,7 @@
   }
  ],
  "topics": [
+  "Technopolitics & democracy",
   "Free knowledge & commons"
  ],
  "rights": "",
