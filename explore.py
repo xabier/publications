@@ -345,7 +345,7 @@ def _thumbnail(order, concepts, where, groups, edges, bins):
         if a in show and b in show:
             L.append(f'<line x1="{where[a]["x"]:.0f}" y1="{where[a]["y"]:.0f}" x2="{where[b]["x"]:.0f}" '
                      f'y2="{where[b]["y"]:.0f}" stroke="#cfc6c6" stroke-width="2"/>')
-    for c in sorted(show, key=lambda c: -concepts[c]["n"]):
+    for c in sorted(show, key=lambda c: (-concepts[c]["n"], c)):      # a fixed order: the file must not change between builds
         r = (4 + 2.0 * math.sqrt(concepts[c]["n"])) * 1.45
         L.append(f'<circle cx="{where[c]["x"]:.0f}" cy="{where[c]["y"]:.0f}" r="{r:.1f}" fill="{RAMP[bins[c]]}" '
                  f'stroke="#fff" stroke-width="3"/>')
