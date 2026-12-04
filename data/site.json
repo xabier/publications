@@ -437,7 +437,7 @@
  },
  "_site_summaries_about": "data/site-summaries/{ZoteroKey}.txt: a short summary shown where a publication has no abstract. Written for the site (with AI assistance, from the full text), labelled as such on every page and in every format, and never exported as the publication's abstract (not in BibTeX, RIS, CSL or the PDF).",
  "explore": {
-  "announce": "New",
+  "announce": "",
   "groups": [
    {
     "anchor": "Autonomy",

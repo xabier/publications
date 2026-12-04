@@ -363,7 +363,7 @@ def teaser_html():
             '<span class="explore-teaser-text">'
             f'<span class="explore-teaser-kicker">{html.escape(kicker + " · " if kicker else "")}Concept map</span> '
             f'<span class="explore-teaser-line">{STATS["concepts"]} concepts across {STATS["publications"]} publications, '
-            f'in {STATS["groups_words"]} groups</span> '
+            f'in {STATS["groups_words"]} themes</span> '
             '<span class="explore-teaser-go">Explore the map&nbsp;&rarr;</span></span></a>')
 
 
