@@ -19,6 +19,25 @@
   var countDefault = countEl ? countEl.innerHTML : "";
 
   var state = { q: "", topic: "", type: "all", featured: false, sort: "newest" };
+  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var SMOOTH = calm ? "auto" : "smooth";
+
+  // the filters live in the address, so a filtered list can be bookmarked, shared and
+  // found again with the back button: ?q= &topic= &type= &sort= &highlighted=1
+  var ready = false;
+  function syncUrl() {
+    if (!ready || !window.history || !history.replaceState || !window.URLSearchParams) return;
+    try {
+      var p = new URLSearchParams();
+      if (state.q && searchInput) p.set("q", searchInput.value.trim());
+      if (state.topic) p.set("topic", state.topic);
+      if (state.type !== "all") p.set("type", state.type);
+      if (state.sort !== "newest") p.set("sort", state.sort);
+      if (state.featured) p.set("highlighted", "1");
+      var qs = p.toString();
+      history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+    } catch (e) {}
+  }
 
   // remember each entry's home (its year list) and original position
   items.forEach(function (item, i) {
@@ -110,6 +129,7 @@
     if (clearBtn) clearBtn.hidden = !(searchInput && searchInput.value);
     if (sortNote) sortNote.hidden = state.sort !== "cited";
     featuredBtns.forEach(function (b) { b.setAttribute("aria-pressed", state.featured ? "true" : "false"); });
+    syncUrl();
   }
 
   // ---- controls ----
@@ -140,7 +160,7 @@
     b.addEventListener("click", function () {
       state.featured = !state.featured;
       apply();
-      if (state.featured && countEl) countEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (state.featured && countEl) countEl.scrollIntoView({ behavior: SMOOTH, block: "start" });
     });
   });
   document.addEventListener("click", function (e) {
@@ -165,7 +185,7 @@
   // live citation counts arrive later (scholar-citations.js)
   document.addEventListener("citations:updated", function () { if (state.sort === "cited") apply(); });
 
-  // deep links: ?q=term (keyword links on landing pages) and ?topic=id
+  // deep links: ?q=term (keyword links on landing pages), ?topic=id, ?type=, ?sort=, ?highlighted=1
   try {
     var params = new URLSearchParams(window.location.search);
     if (params.get("q") && searchInput) {
@@ -174,7 +194,11 @@
       loadSearchIndex();
     }
     if (params.get("topic") && topicSelect) { topicSelect.value = params.get("topic"); state.topic = topicSelect.value; }
+    if (params.get("type") && typeSelect) { typeSelect.value = params.get("type"); state.type = typeSelect.value || "all"; }
+    if (params.get("sort") && sortSelect) { sortSelect.value = params.get("sort"); state.sort = sortSelect.value || "newest"; }
+    if (params.get("highlighted") === "1") state.featured = true;
   } catch (e) {}
+  ready = true;
   apply();
 
   // ---- highlighted carousel: arrows, "1–3 of 6" counter ----
@@ -201,8 +225,8 @@
       next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
       nav.hidden = track.scrollWidth <= track.clientWidth + 2;
     }
-    prev.addEventListener("click", function () { track.scrollBy({ left: -step() * Math.max(1, Math.floor(track.clientWidth / step())), behavior: "smooth" }); });
-    next.addEventListener("click", function () { track.scrollBy({ left: step() * Math.max(1, Math.floor(track.clientWidth / step())), behavior: "smooth" }); });
+    prev.addEventListener("click", function () { track.scrollBy({ left: -step() * Math.max(1, Math.floor(track.clientWidth / step())), behavior: SMOOTH }); });
+    next.addEventListener("click", function () { track.scrollBy({ left: step() * Math.max(1, Math.floor(track.clientWidth / step())), behavior: SMOOTH }); });
     track.addEventListener("scroll", function () { window.requestAnimationFrame(update); });
     window.addEventListener("resize", update);
     update();

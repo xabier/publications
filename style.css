@@ -1,6 +1,10 @@
 /* publications.barandiaran.net — matches xabier.barandiaran.net (WordPress "Libre" theme) */
 
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+/* Libre Baskerville (SIL OFL, fonts/OFL.txt), served from this site: no third-party request */
+@font-face{ font-family: 'Libre Baskerville'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/LibreBaskerville-wght.woff2') format('woff2'); }
+@font-face{ font-family: 'Libre Baskerville'; font-style: italic; font-weight: 400 700; font-display: swap;
+  src: url('fonts/LibreBaskerville-Italic-wght.woff2') format('woff2'); }
 
 :root{
   --text: #404040;
@@ -249,7 +253,7 @@ details.pub-details > summary::-webkit-details-marker{ display:none; }
 .summary-quote cite{ display:block; margin-top: .4em; font-style: normal; font-size: .8rem; color: var(--text-light); }
 .copy-quote{
   position: absolute; top: .45em; right: .45em;
-  font-family: var(--serif); font-size: .7rem; line-height: 1.3;
+  font-family: var(--serif); font-size: .75rem; line-height: 1.3;
   color: var(--text-light); background: #fff;
   border: 1px solid var(--border); border-radius: 3px;
   padding: .12em .5em; cursor: pointer; opacity: .7; transition: .15s;
@@ -260,7 +264,7 @@ details.pub-details > summary::-webkit-details-marker{ display:none; }
 /* keywords — compact inline metadata line, prefixed with a KEYWORDS: label */
 .pub-keywords{ margin: .1em 0 .7em; font-size: .8125rem; color: var(--text-light); line-height: 1.5; }
 .pub-kw-label{
-  font-size: .7rem; letter-spacing: .06em; text-transform: uppercase;
+  font-size: .75rem; letter-spacing: .06em; text-transform: uppercase;
   font-weight: bold; color: var(--text-light); margin-right: .35em; cursor: help;
 }
 /* dotted underline signals the terms are clickable filters */
@@ -407,7 +411,7 @@ pre.bibtex{
   transition: border-color .15s, background .15s;
 }
 a.res:hover, a.res:focus{ border-color: var(--accent); background: var(--accent-light); }
-.res-kind{ font-size: .6875rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-light); }
+.res-kind{ font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-light); }
 .res-name{ font-weight: 700; font-size: 1rem; color: #222; line-height: 1.35; }
 a.res:hover .res-name{ color: var(--accent); }
 .res-note{ font-size: .8125rem; color: var(--text-light); line-height: 1.4; }
@@ -470,7 +474,7 @@ a.res:hover .res-name{ color: var(--accent); }
 .site-header > .site-profiles{ grid-column: 2; grid-row: 1 / span 4; align-self: start; }
 .site-profiles{ font-size: .8125rem; line-height: 1.55; color: var(--text-light);
   border-left: 1px solid var(--border); padding-left: 1.25em; }
-.profiles-title{ margin: 0 0 .3em; font-size: .6875rem; text-transform: uppercase; letter-spacing: .08em; }
+.profiles-title{ margin: 0 0 .3em; font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
 .site-profiles ul{ list-style: none; margin: 0; padding: 0; }
 .site-profiles li{ white-space: nowrap; }
 .site-profiles a{ color: var(--text); }
@@ -531,7 +535,7 @@ a.res:hover .res-name{ color: var(--accent); }
 .feat-card{ display: flex; flex-direction: column; gap: .45em; padding: 1.1em 1.2em; border: 1px solid var(--border);
   border-radius: 6px; color: var(--text); transition: border-color .15s, background .15s; }
 .feat-card:hover, .feat-card:focus{ border-color: var(--accent); background: var(--accent-light); }
-.feat-meta{ font-size: .6875rem; letter-spacing: .07em; text-transform: uppercase; color: var(--text-light); }
+.feat-meta{ font-size: .75rem; letter-spacing: .07em; text-transform: uppercase; color: var(--text-light); }
 .feat-title{ font-weight: 700; color: #222; font-size: 1rem; line-height: 1.4; }
 .feat-card:hover .feat-title{ color: var(--accent); }
 .feat-venue{ font-size: .8125rem; font-style: italic; color: var(--text-light); line-height: 1.4; }
@@ -570,15 +574,15 @@ a.res:hover .res-name{ color: var(--accent); }
 .pub-byline{ margin: .2em 0 .45em; font-size: .875rem; line-height: 1.55; color: #555; }
 .pub-byline .pub-year{ color: var(--text-light); }
 .pub-years .pub-actions{ gap: .3em 1em; align-items: center; font-size: .8125rem; }
-.pub-years .pub-type{ border: none; padding: 0; font-size: .6875rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-light); }
-.pub-years .pub-featured{ font-size: .6875rem; }
+.pub-years .pub-type{ border: none; padding: 0; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--text-light); }
+.pub-years .pub-featured{ font-size: .75rem; }
 .pub-years .pub-action, .pub-years .pub-action-btn{ border: none; background: none; padding: .15em 0; color: var(--accent);
   font-size: .8125rem; min-height: 0; }
 .pub-years .pub-action:hover, .pub-years .pub-action-btn:hover{ background: none; text-decoration: underline; }
 .pub-years .pub-action.pub-page-link{ font-weight: 700; border: none; }
 .pub-years .pub-action.pub-page-link:hover{ background: none; color: var(--accent); }
 .pub-years details.pub-details[open] > summary.pub-action-btn{ background: none; color: #2b2b2b; text-decoration: underline; }
-.pub-years .pub-cited{ font-size: .6875rem; }
+.pub-years .pub-cited{ font-size: .75rem; }
 .pub-years .pub-panels .pub-panel{ margin-top: .6em; }
 @media (max-width: 600px){
   .year-head{ flex-basis: 100%; display: flex; align-items: baseline; gap: .6em; }
@@ -602,7 +606,7 @@ a.res:hover .res-name{ color: var(--accent); }
 /* highlighted carousel (2026-11-19): all highlighted works in one scrolling row,
    the next card peeks in at the edge; arrows + "1–3 of 6" on the right */
 .featured-head h2 .feat-count{ display: inline-block; margin-left: .35em; padding: 0 .45em; border-radius: 9px;
-  background: var(--accent); color: #fff; font-size: .6875rem; letter-spacing: 0; line-height: 1.6; vertical-align: 1px; }
+  background: var(--accent); color: #fff; font-size: .75rem; letter-spacing: 0; line-height: 1.6; vertical-align: 1px; }
 .feat-nav{ display: flex; align-items: center; gap: .4em; }
 .feat-nav[hidden]{ display: none; }
 .feat-pos{ font-size: .8125rem; color: var(--text-light); margin-right: .3em; }
@@ -627,7 +631,7 @@ a.res:hover .res-name{ color: var(--accent); }
   padding: .9em 1.1em 1em; margin: 0 -1.1em 1.2em; background: #fff;
   border: 1px solid var(--accent); border-radius: 6px; box-shadow: 0 4px 14px rgba(128, 0, 0, .10); }
 .pub-years .pub-item[data-featured="true"]:last-child{ margin-bottom: 0; border-bottom: 1px solid var(--accent); }
-.pub-hl-label{ margin: 0 0 .25em; font-size: .6875rem; font-weight: 700; letter-spacing: .1em;
+.pub-hl-label{ margin: 0 0 .25em; font-size: .75rem; font-weight: 700; letter-spacing: .1em;
   text-transform: uppercase; color: var(--accent); }
 .pub-years .pub-item[data-featured="true"] .pub-head{ font-size: 1.125rem; line-height: 1.4; }
 @media (max-width: 600px){
@@ -683,3 +687,36 @@ a.res:hover .res-name{ color: var(--accent); }
 .pub-figures th{ text-align: left; border-bottom: 2px solid var(--text); padding: .4em .5em; vertical-align: bottom; }
 .pub-figures td{ border-bottom: 1px solid var(--border); padding: .45em .5em; vertical-align: top; }
 .pub-figures .fig-page{ white-space: nowrap; }
+
+/* ================= 2026-12-04: accessibility and machine-readability pass ================= */
+/* visible keyboard focus everywhere (earlier rules removed the outline on some controls) */
+:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
+.ctl select:focus-visible, .sort-select select:focus-visible, .clear-search:focus-visible,
+.copy-quote:focus-visible, .controls input[type="search"]:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
+a:focus-visible{ border-radius: 2px; }
+/* larger pointer targets for the small text links (vertical padding on an inline box
+   enlarges the clickable area without moving anything) */
+.pub-years .pub-action, .pub-years .pub-action-btn, .pub-kw, .pub-toc a, .site-profiles a, .year-jump a,
+.site-machine-foot a, .pub-machine a, .talk-list a, .clear-all, .to-top{ padding-block: .32em; }
+.pub-years .pub-actions{ row-gap: .2em; }
+@media (pointer: coarse){
+  .pub-years .pub-action, .pub-years .pub-action-btn, .pub-kw, .pub-toc a, .site-profiles a, .year-jump a{ padding-block: .5em; }
+  .pub-years .pub-actions{ row-gap: .45em; column-gap: 1.1em; }
+  .pub-keywords{ line-height: 2; }
+}
+/* motion only for those who have not asked for less */
+@media (prefers-reduced-motion: reduce){
+  html, .feat-track{ scroll-behavior: auto; }
+  *, *::before, *::after{ transition: none !important; animation: none !important; }
+}
+/* BibTeX shown on the page (Cite section) */
+.cite-bibtex{ margin: .2em 0 .8em; }
+.cite-bibtex > summary{ cursor: pointer; font-size: .875rem; color: var(--accent); padding-block: .3em; width: fit-content; }
+.bibtex{ margin: .5em 0; padding: .8em 1em; background: #faf8f8; border: 1px solid var(--border); border-radius: 4px;
+  font-family: ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace; font-size: .75rem; line-height: 1.5;
+  white-space: pre-wrap; overflow-wrap: anywhere; max-height: 22em; overflow: auto; }
+/* topics of the site's own classification, next to the authors' keywords */
+.pub-subjects{ margin-top: -.3em; }
+.kw-label{ font-style: italic; margin-right: .3em; }
+.pub-section .pub-subjects{ font-size: .9rem; }
+@media print{ .cite-bibtex > summary{ display: none; } }

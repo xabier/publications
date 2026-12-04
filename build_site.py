@@ -29,6 +29,7 @@ import sys
 import unicodedata
 
 import citelib
+import sitemeta
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -266,7 +267,8 @@ def entry_html(r, e):
         L.append(f'        <span id="{esc(old)}" class="old-anchor"></span>')
     if e["featured"]:   # framed card: label above the title (style in style.css)
         L.append(f'        <p class="pub-hl-label">★ Highlighted · {esc(e["type_label"])}</p>')
-    L.append(f'        <h3 class="pub-head"><a class="pub-title-link" href="p/{slug}/" '
+    tl = f' lang="{e["language"]}"' if e["language"] not in ("", "en") else ""
+    L.append(f'        <h3 class="pub-head"{tl}><a class="pub-title-link" href="p/{slug}/" '
              f'title="This publication’s page: abstract, files, talks, citation">{esc(e["title"])}</a></h3>')
     L.append(f'        <p class="pub-byline">{who}' + (f' · <span class="pub-venue">{details}</span>' if details else "")
              + f' <span class="pub-year">({esc(e["year"])})</span></p>')
@@ -331,12 +333,13 @@ def card_html(r, e):
         bits.append("1 talk" if len(e["talks"]) == 1 else f"{len(e['talks'])} talks")
     kinds = [m["kind"] for m in e.get("materials", [])]
     bits += [lab for k, lab in (("translation", "Translation"), ("slides", "Slides"), ("video", "Video"), ("audio", "Podcast")) if k in kinds]
+    bits = list(dict.fromkeys(bits))
     venue = r["Publication Title"] or r["Publisher"]
     cover = cover_of(e["slug"])
     img = f'<img class="feat-cover" src="{cover}" alt="" width="54" loading="lazy">' if cover else ""
     return (f'<a class="feat-card{" has-cover" if cover else ""}" href="p/{e["slug"]}/">{img}'
             f'<span class="feat-meta">{esc(e["type_label"])} · {esc(e["year"])}</span>'
-            f'<span class="feat-title">{esc(e["title"])}</span>'
+            f'<span class="feat-title"{(" lang=" + chr(34) + e["language"] + chr(34)) if e["language"] not in ("", "en") else ""}>{esc(e["title"])}</span>'
             + (f'<span class="feat-venue">{esc(venue)}</span>' if venue else "")
             + (f'<span class="feat-extras">{" · ".join(bits)}</span>' if bits else "") + "</a>")
 
@@ -444,6 +447,13 @@ def main():
     kwdb = load("keywords.json", {})
     exclude = set(site.get("exclude", {}))
     zot = [r for r in zot if r["Key"] not in exclude]
+    for r in zot:
+        r["DOI"] = sitemeta.clean_doi(r["DOI"])   # a DOI left in the URL field is reported by validate_site.py
+        r["Title"] = re.sub(r"\s+", " ", r["Title"]).strip()
+        r["Publication Title"] = re.sub(r"\s+", " ", r["Publication Title"]).strip()
+        r["Abstract Note"] = sitemeta.clean_abstract(r["Abstract Note"])
+        if r["DOI"] and re.match(r"(?i)https?://(dx\.)?doi\.org/", r["Url"] or ""):
+            r["Url"] = f"https://doi.org/{r['DOI']}"
     slugs = site.setdefault("slugs", {})
     featured = set(site.get("featured", []))
     media = site.get("media", {})
@@ -478,7 +488,7 @@ def main():
     for r in zot:
         k, slug = r["Key"], slugs[r["Key"]]
         kws = (kwdb.get(k) or {}).get("keywords", [])
-        topics = [] if kws else citelib.compute_keywords(r)
+        lexicon = [] if kws else citelib.compute_keywords(r)   # matching aid only, not shown
         links = {}
         for kind, path in (("pdf", f"pdfs/{slug}.pdf"), ("html", f"html/{slug}.html")):
             if os.path.exists(os.path.join(ROOT, path)):
@@ -495,16 +505,28 @@ def main():
         with open(os.path.join(ROOT, "citations", f"{slug}.bib"), "w", encoding="utf-8") as fh:
             fh.write(bib)
         with open(os.path.join(ROOT, "citations", f"{slug}.ris"), "w", encoding="utf-8") as fh:
-            fh.write(citelib.build_ris(crow))
+            fh.write(citelib.build_ris(crow, f"{BASE}/{links['pdf']}" if "pdf" in links else ""))
+        abstract = override_abstract(k) or r["Abstract Note"].strip()
+        hay = " ".join([r["Title"], " ".join(kws + lexicon), abstract]).lower()
+        by_hand = site.get("subjects", {}).get(k, [])   # data/site.json: {ZoteroKey: [topic ids]}
+        subjects = [{"id": topic_id(t["label"]), "label": t["label"]} for t in site.get("topics", [])
+                    if any(term in hay for term in t["terms"]) or topic_id(t["label"]) in by_hand]
+        # shown as "Topics" when there are no author keywords: the site's own topics, or,
+        # when none applies, the terms of the domain vocabulary found in title and abstract
+        topics = [] if kws else ([s["label"] for s in subjects] or citelib.lexicon_terms(r))
+        language = sitemeta.lang_code(r["Language"])
+        rights = (r.get("Rights") or "").strip()
         e = {
             "slug": slug, "key": k, "type": r["Item Type"],
             "type_label": TYPE_LABEL.get(r["Item Type"], "Document"),
             "year": r["Publication Year"], "featured": k in featured,
-            "doi": r["DOI"], "title": r["Title"].strip(),
+            "doi": r["DOI"], "title": r["Title"].strip(), "language": language,
+            "subjects": subjects, "rights": rights, "citekey": re.match(r"@\w+\{([^,]+),", bib).group(1),
+            "date_added": (r.get("Date Added") or "")[:10], "date_modified": (r.get("Date Modified") or "")[:10],
             "citation_html": apa_html(r, slug).replace(f'href="p/{slug}/"', f'href="{BASE}/p/{slug}/"'),
             "keywords": kws, "topics": topics,
             "keywords_note": (kwdb.get(k) or {}).get("note", ""),
-            "abstract": override_abstract(k) or r["Abstract Note"].strip(),
+            "abstract": abstract,
             "abstract_html": "",
             "summary_html": open(sp, encoding="utf-8").read().strip() if os.path.exists(sp) else "",
             "talks": talks.get(k, []),
@@ -519,39 +541,57 @@ def main():
             "coins": citelib.build_coins(crow, slug),
             "old_slugs": old_by_new.get(slug, []),
         }
-        hay = " ".join([e["title"], " ".join(kws + topics), e["abstract"]]).lower()
-        e["topic_ids"] = [topic_id(t["label"]) for t in site.get("topics", [])
-                          if any(term in hay for term in t["terms"])]
+        e["topic_ids"] = [s["id"] for s in subjects]
         entries.append((e, r))
         li.append(e["slug"])
+
+    keep = {e["slug"] for e, _ in entries}
+    for fn in os.listdir(os.path.join(ROOT, "citations")):
+        if fn.rsplit(".", 1)[0] not in keep and fn.endswith((".bib", ".ris")):
+            try:
+                os.remove(os.path.join(ROOT, "citations", fn))
+                print(f"Removed stale citations/{fn}")
+            except OSError:
+                print(f"  ! stale citations/{fn} could not be removed: delete it by hand")
 
     doc = open(INDEX, encoding="utf-8").read()
     # 1. everything inside <main>: highlighted cards, toolbar, year-grouped list
     doc = re.sub(r'(<main id="content">)(.*?)(</main>)',
                  lambda mo: mo.group(1) + "\n    " + main_html(entries, site) + "\n  " + mo.group(3),
                  doc, count=1, flags=re.S)
-    # 2. compact head JSON-LD (full records live on the landing pages)
-    graph = []
-    for e, r in entries:
+    # 2. head JSON-LD: the site, its author, and the list of works. Each work is named by
+    #    the same @id as on its landing page, where the full record lives.
+    owner, profiles = site.get("owner", {}), site.get("profiles", [])
+    items = []
+    for i, (e, r) in enumerate(sorted(entries, key=lambda x: sort_key(x[1]), reverse=True), 1):
         node = {"@type": "Book" if r["Item Type"] == "book" else
                 "Chapter" if r["Item Type"] == "bookSection" else
                 "ScholarlyArticle" if r["Item Type"] in ("journalArticle", "conferencePaper", "preprint")
+                else "Report" if r["Item Type"] == "report" else "Thesis" if r["Item Type"] == "thesis"
                 else "CreativeWork",
-                "@id": f"{BASE}/#{e['slug']}", "name": e["title"],
-                "author": "; ".join(apa_name(p) for p in r["creators"] if p["type"] == "author")
-                or "; ".join(apa_name(p) for p in r["creators"]),
-                "datePublished": r["Date"] or r["Publication Year"],
-                "mainEntityOfPage": f"{BASE}/p/{e['slug']}/"}
+                "@id": f"{BASE}/p/{e['slug']}/", "url": f"{BASE}/p/{e['slug']}/", "name": e["title"],
+                "datePublished": r["Date"] or r["Publication Year"]}
+        if e["language"]:
+            node["inLanguage"] = e["language"]
         if r["DOI"] or r["Url"]:
             node["sameAs"] = f"https://doi.org/{r['DOI']}" if r["DOI"] else r["Url"]
-        graph.append(node)
-    owner, profiles = site.get("owner", {}), site.get("profiles", [])
+        items.append({"@type": "ListItem", "position": i, "item": node})
+    graph = [{"@type": "WebSite", "@id": f"{BASE}/#website", "url": f"{BASE}/",
+              "name": f"{owner.get('name', '')} — Publications", "inLanguage": "en",
+              "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+              **({"author": {"@id": f"{BASE}/#author"}} if owner else {}),
+              "potentialAction": {"@type": "SearchAction", "target": f"{BASE}/?q={{search_term_string}}",
+                                  "query-input": "required name=search_term_string"}}]
     if owner:
-        person = {"@type": "Person", "@id": f"{BASE}/#author", "name": owner.get("name", ""),
-                  "url": owner.get("url", ""), "sameAs": [p["url"] for p in profiles]}
-        person["identifier"] = [{"@type": "PropertyValue", "propertyID": p["name"], "value": p["id"]}
-                                for p in profiles]
-        graph.insert(0, person)
+        graph.append({"@type": "Person", "@id": f"{BASE}/#author", "name": owner.get("name", ""),
+                      "url": owner.get("url", ""), "sameAs": [p["url"] for p in profiles],
+                      "identifier": [{"@type": "PropertyValue", "propertyID": p["name"], "value": p["id"]}
+                                     for p in profiles]})
+    graph.append({"@type": "CollectionPage", "@id": f"{BASE}/", "url": f"{BASE}/",
+                  "name": f"Publications of {owner.get('name', '')}", "isPartOf": {"@id": f"{BASE}/#website"},
+                  **({"about": {"@id": f"{BASE}/#author"}} if owner else {}),
+                  "dateModified": datetime.date.today().isoformat(),
+                  "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}})
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
     doc = re.sub(r'(<script type="application/ld\+json">\s*).*?(\s*</script>)',
                  lambda mo: mo.group(1) + ld + mo.group(2), doc, count=1, flags=re.S)
@@ -600,7 +640,11 @@ def main():
     build_pages.ANALYTICS = site.get("goatcounter", "")
     build_pages.OWNER_ID = {"family": site.get("owner", {}).get("family", ""),
                             "sameAs": [p["url"] for p in site.get("profiles", [])]}
+    build_pages.TOPICS = [{"id": topic_id(t["label"]), "label": t["label"]} for t in site.get("topics", [])]
     build_pages.run(entries)
+
+    import validate_site
+    validate_site.report()
 
 
 if __name__ == "__main__":

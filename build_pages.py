@@ -36,10 +36,14 @@ import os
 import re
 import shutil
 import sys
+import urllib.parse
 from xml.sax.saxutils import escape as xml_escape
 
 import audiometa
+import fulltext
+import machine
 import og_card
+import sitemeta
 
 BASE = "https://publications.barandiaran.net"
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -51,7 +55,7 @@ LICENSES = [
     ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"),
     ("GNU FDL 1.3", "https://www.gnu.org/licenses/fdl-1.3.html"),
 ]
-LOGO = "https://xabier.barandiaran.net/wp-content/uploads/2020/03/cropped-logo-rojo.png"
+# logo and icons are served from this site (img/, favicon.ico)
 
 TYPE_LABEL = {
     "journalArticle": "Journal Article", "book": "Book",
@@ -69,9 +73,7 @@ CSL_TYPE = {
     "conferencePaper": "paper-conference", "report": "report", "thesis": "thesis",
     "preprint": "article", "document": "document",
 }
-LANG = {"en": "en", "english": "en", "eng": "en", "spanish, español": "es",
-        "es": "es", "español": "es", "spanish": "es", "italiano": "it",
-        "italian": "it", "it": "it"}
+TOPICS = []     # the site's topic taxonomy [{"id", "label"}], set by build_site.py
 
 
 # =================================================================== helpers
@@ -204,7 +206,14 @@ def build_record(e, rec, node):
     abstract = e.get("abstract") or squash(strip_tags(e["abstract_html"])) or f(rec, "Abstract Note") \
         or node.get("description", "")
     date = f(rec, "Date") or e["year"]
-    lang = LANG.get(f(rec, "Language").lower(), "")
+    lang = e.get("language") or sitemeta.lang_code(f(rec, "Language"))
+    rights = e.get("rights", "")
+    lic_label, lic_url = sitemeta.license_of(rights)
+    if not lic_url:   # the web full text states the licence of the published text
+        lic_label, lic_url = fulltext.text_licence(slug)
+        if lic_url and not rights:
+            rights = lic_label
+    subjects = [dict(sj, url=f"{BASE}/?topic={sj['id']}") for sj in e.get("subjects", [])]
     cit_plain, cit_md = citation_text(e["citation_html"])
     links = {"landing": page, "markdown": page + "index.md", "json": page + "index.json"}
     for k in ("pdf", "postprint", "html", "txt", "audio", "podcast"):
@@ -218,6 +227,7 @@ def build_record(e, rec, node):
     return {
         "slug": slug,
         "id": page,
+        "citekey": e.get("citekey", ""),
         "type": e["type"],
         "type_label": e["type_label"],
         "title": e["title"] or f(rec, "Title"),
@@ -226,6 +236,8 @@ def build_record(e, rec, node):
         "editors": editors,
         "year": e["year"] or f(rec, "Publication Year"),
         "date": date,
+        "date_added": e.get("date_added", ""),
+        "date_modified": e.get("date_modified", ""),
         "venue": f(rec, "Publication Title"),
         "series": f(rec, "Series"),
         "volume": f(rec, "Volume"),
@@ -241,7 +253,11 @@ def build_record(e, rec, node):
         "language": lang,
         "abstract": abstract,
         "keywords": e["keywords"],
+        "subjects": subjects,
         "topics": e["topics"],
+        "rights": rights,
+        "license": lic_url,
+        "license_label": lic_label,
         "keywords_note": e.get("keywords_note", ""),
         "featured": e["featured"],
         "talks": [{"url": t["url"], "title": t["title"],
@@ -277,9 +293,11 @@ def public(r):
 def csl(r):
     item = {"id": r["slug"], "type": CSL_TYPE.get(r["type"], "document"),
             "title": r["title"]}
+    if r.get("citekey"):
+        item["citation-key"] = r["citekey"]
     if r["authors"]:
         item["author"] = r["authors"]
-    if r["editors"] and r["type"] in ("bookSection", "book", "conferencePaper"):
+    if r["editors"]:
         item["editor"] = r["editors"]
     parts = [int(x) for x in re.findall(r"\d+", r["date"])[:3]] if r["date"] else []
     if parts and parts[0] > 999:
@@ -311,9 +329,19 @@ def jsonld(r):
                            **({"@id": f"{BASE}/#author", "sameAs": OWNER_ID["sameAs"]}
                               if OWNER_ID.get("family") and a.get("family") == OWNER_ID["family"] else {})}
                           for a in r["authors"]]
-    if r["editors"] and r["type"] in ("book", "bookSection"):
-        node["editor"] = [{"@type": "Person", "name": person_name(a)} for a in r["editors"]]
+    if r["editors"]:
+        node["editor"] = [{"@type": "Person", "name": person_name(a),
+                           **({"@id": f"{BASE}/#author"}
+                              if OWNER_ID.get("family") and a.get("family") == OWNER_ID["family"] else {})}
+                          for a in r["editors"]]
     node["datePublished"] = r["date"] or r["year"]
+    if r.get("date_modified"):
+        node["dateModified"] = r["date_modified"]
+    if r.get("license"):
+        node["license"] = r["license"]
+    if r.get("subjects"):
+        node["about"] = [{"@type": "DefinedTerm", "name": sj["label"], "termCode": sj["id"],
+                          "inDefinedTermSet": f"{BASE}/#topics", "url": sj["url"]} for sj in r["subjects"]]
     if r["abstract"]:
         node["abstract"] = r["abstract"]
         node["description"] = shorten(r["abstract"], 300)
@@ -323,15 +351,22 @@ def jsonld(r):
         node["inLanguage"] = r["language"]
     if r["venue"]:
         if r["type"] == "journalArticle":
-            node["isPartOf"] = {"@type": "Periodical", "name": r["venue"],
-                                **({"issn": r["issn"]} if r["issn"] else {})}
+            part = {"@type": "Periodical", "name": r["venue"], **({"issn": r["issn"]} if r["issn"] else {})}
+            if r["volume"]:
+                part = {"@type": "PublicationVolume", "volumeNumber": r["volume"], "isPartOf": part}
+            if r["issue"]:
+                part = {"@type": "PublicationIssue", "issueNumber": r["issue"], "isPartOf": part}
+            node["isPartOf"] = part
         elif r["type"] == "bookSection":
             node["isPartOf"] = {"@type": "Book", "name": r["venue"],
+                                **({"@id": f"{BASE}/p/{r['part_of']}/"} if r.get("part_of") else {}),
                                 **({"isbn": r["isbn"]} if r["isbn"] else {})}
         else:
             node["isPartOf"] = {"@type": "CreativeWork", "name": r["venue"]}
-    if r["type"] == "book" and r["isbn"]:
+    if r["isbn"] and not (r["type"] == "bookSection" and r["venue"]):
         node["isbn"] = r["isbn"]
+    if r.get("has_parts"):
+        node["hasPart"] = [{"@id": f"{BASE}/p/{sl}/"} for sl in r["has_parts"]]
     if r["pages"]:
         node["pagination"] = r["pages"]
     if r["publisher"]:
@@ -342,7 +377,8 @@ def jsonld(r):
     elif r["url"]:
         node["sameAs"] = r["url"]
     media = []
-    for k, fmt in (("pdf", "application/pdf"), ("postprint", "application/pdf"), ("html", "text/html"), ("txt", "text/plain")):
+    for k, fmt in (("pdf", "application/pdf"), ("postprint", "application/pdf"), ("html", "text/html"),
+                   ("fulltext_markdown", "text/markdown"), ("txt", "text/plain")):
         if k in r["links"]:
             media.append({"@type": "MediaObject", "contentUrl": r["links"][k], "encodingFormat": fmt})
     for t in audio_tracks(r):
@@ -368,6 +404,8 @@ def jsonld(r):
         node["isAccessibleForFree"] = True
     if cover_path(r["slug"]):
         node["image"] = f"{BASE}/{cover_path(r['slug'])}"
+    elif og_card.path(r["slug"]):
+        node["image"] = f"{BASE}/{og_card.path(r['slug'])}"
     if r["reviews"]:
         node["review"] = [{"@type": "Review", "name": v["title"], "datePublished": v["date"] or v["year"],
                            "author": [{"@type": "Person", "name": person_name(a)} for a in v["authors"]],
@@ -384,7 +422,7 @@ def jsonld(r):
 
 def highwire(r):
     tags = [("citation_title", r["title"])]
-    for a in r["authors"]:
+    for a in r["authors"] or r["editors"]:
         tags.append(("citation_author", person_inverted(a)))
     d = r["date"] or r["year"]
     m = re.match(r"(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?", d or "")
@@ -460,13 +498,18 @@ def details_rows(r):
                    ("place", "Place"), ("date", "Date"), ("isbn", "ISBN"),
                    ("issn", "ISSN"), ("language", "Language"), ("note", "Status")):
         if r[k]:
-            v = {"en": "English", "es": "Spanish", "it": "Italian"}.get(r[k], r[k]) \
-                if k == "language" else r[k]
+            v = sitemeta.LANG_NAME.get(r[k], r[k]) if k == "language" else r[k]
             rows.append((lab, esc(v)))
     if r["doi"]:
         rows.append(("DOI", f'<a href="https://doi.org/{esc(r["doi"])}">{esc(r["doi"])}</a>'))
     elif r["url"]:
         rows.append(("URL", f'<a href="{esc(r["url"])}">{esc(r["url"])}</a>'))
+    if r.get("license"):
+        rows.append(("Licence", f'<a rel="license" href="{esc(r["license"])}">{esc(r["license_label"])}</a>'
+                                + (f' ({esc(r["rights"])})' if r["rights"] and r["rights"] != r["license_label"]
+                                   and not sitemeta.license_of(r["rights"])[1] else "")))
+    elif r.get("rights"):
+        rows.append(("Rights", esc(r["rights"])))
     return "\n".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
 
 
@@ -642,7 +685,7 @@ def resource_index(r):
     if "html" in L:
         tiles.append(("Read", "Web version", "Full text as a web page", "../../" + L["html"], True))
     if "txt" in L:
-        tiles.append(("Read", "Plain text", "For screen readers and text-to-speech", "../../" + L["txt"], True))
+        tiles.append(("Read", "Read-aloud text", "Script for text-to-speech; references omitted", "../../" + L["txt"], True))
     for t in audio_tracks(r):   # opens the player on this page (section "Listen")
         tiles.append(("Listen", t["name"], " · ".join(x for x in (t["note"], t["length"], t["size"]) if x),
                       "#" + t["id"], False))
@@ -694,7 +737,7 @@ def resource_index(r):
     toc = []
     if r["abstract"]:
         toc.append(("abstract", "Abstract"))
-    if r["keywords"] or r["topics"]:
+    if r["keywords"] or r["subjects"]:
         toc.append(("keywords", "Keywords" if r["keywords"] else "Topics"))
     if audio_tracks(r):
         toc.append(("listen", "Listen"))
@@ -769,20 +812,38 @@ def render_page(r, newer, older, bibtex):
     if r["featured"]:
         meta.append('<span class="pub-featured" title="Highlighted publication">★ Highlighted</span>')
 
+    # the page is in English; a title, abstract or keyword list in another language says so
+    # (screen readers pick the right voice, search engines the right language)
+    lang_attr = r["language"] if r["language"] not in ("", "en") else ""
+    title_lang = f' lang="{lang_attr}"' if lang_attr else ""
+    abs_lang = sitemeta.guess_lang(r["abstract"], r["language"] or "en")
+    abs_lang = f' lang="{abs_lang}"' if abs_lang != "en" else ""
+    kw_lang = title_lang if abs_lang else ""
     sections = []
     if r["abstract"]:
-        body = r["_abstract_html"] or f"<p>{esc(r['abstract'])}</p>"
+        body = r["_abstract_html"] or f"<p{abs_lang}>{esc(r['abstract'])}</p>"
         sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
-    kwl, head = (r["keywords"], "Keywords") if r["keywords"] else (r["topics"], "Topics")
-    if kwl:
-        kws = ' <span class="kw-sep">·</span> '.join(
-            f'<a class="pub-kw" href="../../?q={esc(k)}" title="All publications on “{esc(k)}”">{esc(k)}</a>'
-            for k in kwl)
-        note = r["keywords_note"] or ("" if r["keywords"] else
-                                      "This publication has no author keywords; these topics were assigned by this site.")
-        sections.append(f'<section id="keywords" class="pub-section">\n<h2>{head}</h2>\n'
-                        f'<p class="pub-keywords">{kws}</p>\n'
-                        + (f'<p class="kw-note">{esc(note)}</p>\n' if note else "") + '</section>')
+    sep = ' <span class="kw-sep">·</span> '
+    kws = sep.join(
+        f'<a class="pub-kw" href="../../?q={esc(urllib.parse.quote(k))}" title="All publications on “{esc(k)}”">{esc(k)}</a>'
+        for k in r["keywords"])
+    subj = sep.join(
+        f'<a class="pub-kw pub-subject" href="../../?topic={esc(sj["id"])}" '
+        f'title="All publications on the topic “{esc(sj["label"])}”">{esc(sj["label"])}</a>' for sj in r["subjects"])
+    if kws or subj:
+        body = ""
+        if kws:
+            body += f'<p class="pub-keywords"{kw_lang}>{kws}</p>\n'
+            if r["keywords_note"]:
+                body += f'<p class="kw-note">{esc(r["keywords_note"])}</p>\n'
+            if subj:
+                body += f'<p class="pub-keywords pub-subjects"><span class="kw-label">Topics:</span> {subj}</p>\n'
+        else:
+            body += (f'<p class="pub-keywords pub-subjects">{subj}</p>\n'
+                     '<p class="kw-note">This publication has no author keywords; these are the topics '
+                     'of this site’s own classification.</p>\n')
+        sections.append(f'<section id="keywords" class="pub-section">\n<h2>{"Keywords" if kws else "Topics"}</h2>\n'
+                        + body + '</section>')
     listen = listen_section(r, cover or card)
     if listen:
         sections.append(listen)
@@ -841,6 +902,11 @@ def render_page(r, newer, older, bibtex):
     if "ris" in r["links"]:
         cite[-1] += f'<a class="pub-action" href="../../citations/{slug}.ris" download>RIS</a>'
     cite[-1] += "</p>"
+    if bibtex:
+        cite.append('<details class="cite-bibtex"><summary>BibTeX</summary>\n'
+                    f'<pre id="bibtex" class="bibtex" tabindex="0">{esc(bibtex.strip())}</pre>\n'
+                    '<p class="cite-buttons"><button type="button" class="pub-action copy-btn" '
+                    'data-copy="#bibtex">Copy BibTeX</button></p></details>')
     cite.append('<p class="cite-note">With the Zotero or Mendeley browser connector this page is '
                 'detected automatically: one click saves the reference, and the PDF when available.</p>\n</section>')
     sections.append("\n".join(cite))
@@ -849,7 +915,8 @@ def render_page(r, newer, older, bibtex):
     sections.append(
         '<section id="machine" class="pub-section pub-machine">\n<h2>Machine-readable</h2>\n<p>'
         f'<a href="index.md" type="text/markdown">Markdown</a> · '
-        f'<a href="index.json" type="application/json">JSON</a>'
+        + ('<a href="fulltext.md" type="text/markdown">Full text (Markdown)</a> · ' if "fulltext_markdown" in r["links"] else "")
+        + f'<a href="index.json" type="application/json">JSON</a>'
         + (f' · <a href="../../citations/{slug}.bib">BibTeX</a>' if "bibtex" in r["links"] else "")
         + (f' · <a href="../../citations/{slug}.ris">RIS</a>' if "ris" in r["links"] else "")
         + ' · <a href="../../llms.txt">llms.txt</a> (index of all publications)</p>\n</section>')
@@ -868,7 +935,7 @@ def render_page(r, newer, older, bibtex):
     ld = json.dumps(jsonld(r), ensure_ascii=False, indent=1).replace("</", "<\\/")
 
     return f"""<!DOCTYPE html>
-<html lang="{esc(r['language'] or 'en')}">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -880,8 +947,9 @@ def render_page(r, newer, older, bibtex):
 <link rel="alternate" type="application/json" href="index.json" title="JSON record">
 <link rel="license" href="{LICENSES[0][1]}">
 <link rel="license" href="{LICENSES[1][1]}">
-<link rel="icon" href="{LOGO}?w=32" sizes="32x32">
-<link rel="apple-touch-icon" href="{LOGO}?w=180">
+<link rel="icon" href="../../img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" href="../../feed.xml" title="New publications (Atom feed)">
 <link rel="stylesheet" href="../../style.css">
 {'<link rel="stylesheet" href="../../player.css">' + chr(10) if listen else ''}<meta property="og:type" content="article">
 <meta property="og:site_name" content="{esc(SITE_NAME)}">
@@ -901,7 +969,7 @@ def render_page(r, newer, older, bibtex):
 
   <header class="site-header site-header-compact">
     <div class="site-branding">
-      <img class="site-logo" src="{LOGO}?w=192" alt="" width="48" height="48">
+      <img class="site-logo" src="../../img/logo.png" alt="" width="48" height="48">
       <div>
         <p class="site-title"><a href="../../">Xabier E. Barandiaran</a></p>
         <p class="site-description">Publications &#8212; philosophy, autonomy, mind, life, machines, politics</p>
@@ -918,7 +986,7 @@ def render_page(r, newer, older, bibtex):
       <div class="pub-meta">
         {' '.join(meta)}
       </div>
-      <h1 class="pub-page-title">{title}</h1>
+      <h1 class="pub-page-title"{title_lang}>{title}</h1>
       <p class="pub-authors">{by}{f' ({esc(r["year"])})' if r["year"] else ""}</p>
       {f'<p class="pub-venue">{venue_line(r)}</p>' if venue_line(r) else ''}
         </div>
@@ -968,15 +1036,22 @@ def render_md(r, bibtex=None, full=True, heading="#"):
         L.append(f"- **DOI:** [{r['doi']}](https://doi.org/{r['doi']})")
     elif r["url"]:
         L.append(f"- **URL:** {r['url']}")
+    if r["language"]:
+        L.append(f"- **Language:** {sitemeta.LANG_NAME.get(r['language'], r['language'])}")
     if r["keywords"]:
         L.append(f"- **Keywords:** {', '.join(r['keywords'])}")
-    elif r["topics"]:
-        L.append(f"- **Topics (assigned by the site; no author keywords):** {', '.join(r['topics'])}")
+    if r["subjects"]:
+        L.append(f"- **Topics (this site’s classification):** {', '.join(sj['label'] for sj in r['subjects'])}")
+    if r.get("license"):
+        L.append(f"- **Licence of the publication:** [{r['license_label']}]({r['license']})")
+    elif r.get("rights"):
+        L.append(f"- **Rights:** {r['rights']}")
     if r["featured"]:
         L.append("- **Highlighted:** yes (one of the author’s featured publications)")
     L.append(f"- **Landing page:** {r['id']}")
     ft = [f"[{lab}]({r['links'][k]})" for k, lab in
-          (("pdf", "PDF"), ("postprint", "improved postprint (PDF)"), ("html", "HTML"), ("txt", "plain text"))
+          (("pdf", "PDF"), ("postprint", "improved postprint (PDF)"), ("html", "HTML"),
+           ("fulltext_markdown", "Markdown"), ("txt", "script for text-to-speech (references omitted)"))
           if k in r["links"]]
     if ft:
         L.append(f"- **Open full text:** {' · '.join(ft)}")
@@ -1015,8 +1090,10 @@ def render_md(r, bibtex=None, full=True, heading="#"):
               for t in r["talks"]]
         L.append("")
     L += [f"{sub} Cite", "", r["_citation_md"], ""]
+    if full and bibtex and heading == "#":
+        L += ["```bibtex", bibtex.strip(), "```", ""]
     if full and "bibtex" in r["links"] and heading == "#":
-        L += [f"BibTeX: {r['links']['bibtex']}" + (f" · RIS: {r['links']['ris']}" if "ris" in r["links"] else ""), ""]
+        L += [f"BibTeX file: {r['links']['bibtex']}" + (f" · RIS: {r['links']['ris']}" if "ris" in r["links"] else ""), ""]
     return "\n".join(L)
 
 
@@ -1041,10 +1118,20 @@ How to read this site (for AI agents and crawlers):
 - All records with abstracts in one file: [llms-full.txt]({BASE}/llms-full.txt)
   (~{{FULL_K}}K characters), or the same split into parts small enough for a
   single fetch each: {{PARTS}}.
-- Structured data: [publications.json]({BASE}/publications.json),
-  [CSL-JSON]({BASE}/publications.csl.json), [BibTeX]({BASE}/all.bib), [RIS]({BASE}/all.ris).
+- Structured data: [publications.json]({BASE}/publications.json) (fields described in
+  [publications.schema.json]({BASE}/publications.schema.json)), [CSL-JSON]({BASE}/publications.csl.json),
+  [BibTeX]({BASE}/all.bib) (the same as plain text: [all.bib.txt]({BASE}/all.bib.txt)), [RIS]({BASE}/all.ris).
+- Full texts as Markdown, with notes and references, where a web version exists: see "Full texts" below.
+  Files named "script for text-to-speech" are read-aloud versions without references: do not cite from them.
+- New and changed records: [Atom feed]({BASE}/feed.xml).
+- Topics: every record carries `subjects` from a fixed list of {{NTOPICS}} topics
+  ({{TOPICS}}); `{BASE}/?topic={{id}}` lists a topic.
+- Licences: this metadata is free content (CC BY-SA 4.0 / GNU FDL 1.3). A publication's own licence,
+  when known, is in its record (`license`); when it is absent the PDF keeps its publisher's terms.
 - The homepage ({BASE}/) is a long human-oriented list; prefer the files above.
 """
+    head = head.replace("{NTOPICS}", str(len(TOPICS))).replace("{TOPICS}", ", ".join(
+        f"{t['label']} `{t['id']}`" for t in TOPICS)).replace("{id}", "{id}")
     head = head.replace("{FULL_K}", str(FULL_CHARS // 1000)).replace(
         "{PARTS}", " · ".join(f"[part {i}]({BASE}/{fn})" for i, fn in enumerate(parts, 1)) or "n/a")
     L = [head]
@@ -1055,11 +1142,20 @@ How to read this site (for AI agents and crawlers):
                      f"{short_authors(r)} ({r['year']}). {r['type_label']}"
                      + (f", {r['venue']}" if r["venue"] else "") + ".")
         L.append("")
+    ft = [r for r in sorted(records, key=lambda x: x["_order"]) if "fulltext_markdown" in r["links"]]
+    if ft:
+        L.append("## Full texts (Markdown)\n")
+        for r in ft:
+            L.append(f"- [{r['title']}]({r['links']['fulltext_markdown']}): {short_authors(r)} ({r['year']}). "
+                     "Complete text with notes and references.")
+        L.append("")
     L.append("## All publications (newest first)\n")
     for r in sorted(records, key=lambda x: x["_order"]):
         extra = []
         if "pdf" in r["links"]:
             extra.append("open PDF")
+        if "fulltext_markdown" in r["links"]:
+            extra.append("full text in Markdown")
         if r["has_summary"]:
             extra.append("extended summary")
         if r["_presentation_html"]:
@@ -1074,12 +1170,13 @@ How to read this site (for AI agents and crawlers):
         L.append(f"- [{r['title']}]({r['links']['markdown']}): "
                  f"{short_authors(r)} ({r['year']}). {r['type_label']}"
                  + (f", {r['venue']}" if r["venue"] else "") + "."
-                 + (f" Keywords: {', '.join(r['keywords'])}." if r["keywords"]
-                    else f" Topics: {', '.join(r['topics'])}." if r["topics"] else "")
+                 + (f" Keywords: {', '.join(r['keywords'])}." if r["keywords"] else "")
+                 + (f" Topics: {', '.join(sj['label'] for sj in r['subjects'])}." if r["subjects"] else "")
                  + (f" [{', '.join(extra)}]" if extra else ""))
     L += ["", "## Optional", "",
           f"- [Homepage]({BASE}/): the full human-oriented list (large HTML page with filters)",
           f"- [Sitemap]({BASE}/sitemap.xml)",
+          f"- [Atom feed]({BASE}/feed.xml): new and updated records",
           f"- [Author’s website](https://xabier.barandiaran.net/)", ""]
     return "\n".join(L)
 
@@ -1134,58 +1231,12 @@ def build_llms_parts(records, today, limit=85000):
     return out
 
 
-# =================================================================== sitemap
-
-def mtime_iso(path):
-    ts = os.path.getmtime(path)
-    return datetime.datetime.fromtimestamp(ts, tz=datetime.timezone.utc).strftime("%Y-%m-%d")
-
-
-def build_sitemap(records):
-    urls = [("/", mtime_iso(INDEX), "1.0")]
-    for r in records:
-        urls.append((f"/p/{r['slug']}/", mtime_iso(os.path.join(PAGES_DIR, r["slug"], "index.html")), "0.9"))
-    extra = sorted(f for f in os.listdir(ROOT) if re.match(r"llms-full-\d+\.txt$", f))
-    for fn, prio in [("llms.txt", "0.6"), ("llms-full.txt", "0.6")] + [(f, "0.6") for f in extra] + \
-                    [("publications.json", "0.5"), ("all.bib", "0.4")]:
-        if os.path.exists(os.path.join(ROOT, fn)):
-            urls.append((f"/{fn}", mtime_iso(os.path.join(ROOT, fn)), prio))
-    for folder, prio in (("html", "0.8"), ("pdfs", "0.7"), ("txt", "0.5"), ("citations", "0.3")):
-        d = os.path.join(ROOT, folder)
-        if not os.path.isdir(d):
-            continue
-        for fn in sorted(os.listdir(d)):
-            p = os.path.join(d, fn)
-            if os.path.isfile(p):
-                urls.append((f"/{folder}/{fn}", mtime_iso(p), prio))
-    L = ['<?xml version="1.0" encoding="UTF-8"?>',
-         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for loc, lastmod, prio in urls:
-        L.append(f"  <url><loc>{BASE}{xml_escape(loc)}</loc><lastmod>{lastmod}</lastmod>"
-                 f"<priority>{prio}</priority></url>")
-    L.append("</urlset>")
-    write(os.path.join(ROOT, "sitemap.xml"), "\n".join(L) + "\n")
-    return len(urls)
-
-
 # =================================================================== slim index.html
 
 def slim_index(doc, records):
     bysl = {r["slug"]: r for r in records}
     # 1. drop the duplicated search text (script.js now builds it from the DOM)
     doc = re.sub(r'\s+data-search="[^"]*"', "", doc)
-    # 2. head JSON-LD -> compact index; full records are on the landing pages.
-    #    Key order is kept (@type, @id, name, ...) because build_citations.py and
-    #    inject_titles.py read @id/name/url from this block.
-    m = re.search(r'(<script type="application/ld\+json">\s*)(\{.*?\})(\s*</script>)', doc, re.S)
-    if m:
-        data = json.loads(m.group(2))
-        for node in data.get("@graph", []):
-            node.pop("description", None)
-            slug = node.get("@id", "").split("#", 1)[-1]
-            if slug in bysl:
-                node["mainEntityOfPage"] = bysl[slug]["id"]
-        doc = doc[:m.start(2)] + json.dumps(data, ensure_ascii=False, indent=1) + doc[m.end(2):]
     # 3. (old "Details" buttons: the title in each reference now links to the landing page)
     doc = re.sub(r"<!--PAGE-START-->.*?<!--PAGE-END-->\s*", "", doc, flags=re.S)
     # 4. machine-readable links in <head> and in the header (top of the HTML,
@@ -1198,6 +1249,8 @@ def slim_index(doc, records):
         '\n<link rel="alternate" type="text/markdown" href="llms-full.txt" title="All records with abstracts (Markdown)">'
         '\n<link rel="alternate" type="application/json" href="publications.json" title="All publications (JSON)">'
         '\n<link rel="alternate" type="application/x-bibtex" href="all.bib" title="All publications (BibTeX)">'
+        '\n<link rel="alternate" type="application/atom+xml" href="feed.xml" title="New publications (Atom feed)">'
+        '\n<link rel="describedby" type="application/schema+json" href="publications.schema.json" title="Schema of publications.json">'
         "\n<!--MACHINE-HEAD-END-->")
     doc = doc.replace('<link rel="stylesheet" href="style.css">',
                       '<link rel="stylesheet" href="style.css">' + head_links, 1)
@@ -1220,7 +1273,7 @@ def slim_index(doc, records):
         '<footer class="site-footer">\n    <!--MACHINE-FOOT-START--><p class="site-machine-foot">For machines and AI agents: '
         '<a href="llms.txt">llms.txt</a> &middot; <a href="llms-full-1.txt">full records</a> &middot; '
         '<a href="publications.json">JSON</a> &middot; <a href="all.bib">BibTeX</a> &middot; '
-        '<a href="all.ris">RIS</a></p><!--MACHINE-FOOT-END-->', 1)
+        '<a href="all.ris">RIS</a> &middot; <a href="feed.xml">Feed</a></p><!--MACHINE-FOOT-END-->', 1)
     # 7. one site-wide Zotero tip in the footer (no longer repeated in every Cite panel)
     doc = re.sub(r"\s*<!--ZTIP-START-->.*?<!--ZTIP-END-->", "", doc, flags=re.S)
     doc = doc.replace(
@@ -1261,6 +1314,17 @@ def run(entries):
     for i, r in enumerate(chron):
         r["_order"] = i
     doimap = {norm_doi(r["doi"]): r["slug"] for r in records if r["doi"]}
+    # chapters of a book that is itself in the list
+    books = {norm(r["title"]): r for r in records if r["type"] == "book"}
+    for r in records:
+        if r["type"] == "bookSection" and norm(r["venue"]) in books:
+            b = books[norm(r["venue"])]
+            r["part_of"] = b["slug"]
+            b.setdefault("has_parts", []).append(r["slug"])
+    # Markdown full texts (p/{slug}/fulltext.md), before the pages that link to them
+    for sl in fulltext.build_markdown(records):
+        r = next(x for x in records if x["slug"] == sl)
+        r["links"]["fulltext_markdown"] = f"{BASE}/p/{sl}/fulltext.md"
     for r in records:
         if r["_presentation_html"]:
             r["_presentation_html"] = link_internal(r["_presentation_html"], doimap)
@@ -1298,6 +1362,13 @@ def run(entries):
                   f'<meta http-equiv="refresh" content="0; url=../{r["slug"]}/">'
                   f'<meta name="robots" content="noindex"></head><body>'
                   f'<p>This page moved to <a href="../{r["slug"]}/">{esc(r["title"])}</a>.</p></body></html>\n')
+            # the Markdown and JSON twins of the old address point to the new one (no stale copy)
+            write(os.path.join(PAGES_DIR, old, "index.md"),
+                  f"# Moved\n\nThis record is now at {r['links']['markdown']}\n\n"
+                  f"- **Title:** {r['title']}\n- **Landing page:** {r['id']}\n")
+            write(os.path.join(PAGES_DIR, old, "index.json"),
+                  json.dumps({"moved_to": r["id"], "slug": r["slug"], "links": r["links"]},
+                             ensure_ascii=False, indent=1) + "\n")
             live.add(old)
     # remove pages of publications that no longer exist (renamed slugs etc.)
     stale = []
@@ -1312,9 +1383,12 @@ def run(entries):
 
     # ---- machine-readable indexes
     today = datetime.date.today().isoformat()
-    out = {"title": f"Publications of {OWNER}", "homepage": BASE + "/",
+    out = {"schema_version": machine.SCHEMA_VERSION, "schema": f"{BASE}/publications.schema.json",
+           "title": f"Publications of {OWNER}", "homepage": BASE + "/",
            "generated": today, "license": [u for _, u in LICENSES],
+           "subjects": [dict(t, url=f"{BASE}/?topic={t['id']}") for t in TOPICS],
            "count": len(chron), "items": [public(r) for r in chron]}
+    machine.write_schema()
     write(os.path.join(ROOT, "publications.json"), json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     write(os.path.join(ROOT, "publications.csl.json"),
           json.dumps([csl(r) for r in chron], ensure_ascii=False, indent=1) + "\n")
@@ -1326,6 +1400,9 @@ def run(entries):
                 parts.append(read(p).strip())
         sep = "\n\n" if ext == "bib" else "\n"
         write(os.path.join(ROOT, f"all.{ext}"), sep.join(parts) + "\n")
+    machine.copy_bib_txt()
+    n_feed = machine.build_feed(chron, OWNER)
+    n_heads = fulltext.sync_heads(chron, highwire, og_card.path)
     global FULL_CHARS
     full = build_llms_full(chron, today)
     FULL_CHARS = len(full)
@@ -1344,7 +1421,7 @@ def run(entries):
 
     # ---- slim + link index.html, then sitemap (needs final mtimes)
     write(INDEX, slim_index(doc, chron))
-    n_urls = build_sitemap(chron)
+    n_urls = machine.build_sitemap(chron)
 
     size = lambda fn: os.path.getsize(os.path.join(ROOT, fn)) // 1024
     print(f"Landing pages: {len(live)} in p/  (stale removed: {stale or 'none'})")
@@ -1353,7 +1430,9 @@ def run(entries):
           f"llms-full.txt {size('llms-full.txt')} KB · publications.json {size('publications.json')} KB")
     print(f"llms-full.txt split into {len(parts)} parts: "
           + ", ".join(f"{fn} {len(t) // 1000}K chars" for fn, t in parts))
-    print(f"sitemap.xml: {n_urls} URLs")
+    print(f"sitemap.xml: {n_urls} URLs · feed.xml: {n_feed} entries · "
+          f"Markdown full texts: {sum(1 for r in chron if 'fulltext_markdown' in r['links'])} · "
+          f"web full-text heads rewritten: {n_heads}")
 
 
 if __name__ == "__main__":

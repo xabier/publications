@@ -1,0 +1,5 @@
+/* Libre Baskerville (SIL OFL, fonts/OFL.txt). Linked by the web full texts in html/. */
+@font-face{ font-family: 'Libre Baskerville'; font-style: normal; font-weight: 400 700; font-display: swap;
+  src: url('fonts/LibreBaskerville-wght.woff2') format('woff2'); }
+@font-face{ font-family: 'Libre Baskerville'; font-style: italic; font-weight: 400 700; font-display: swap;
+  src: url('fonts/LibreBaskerville-Italic-wght.woff2') format('woff2'); }

@@ -17,6 +17,7 @@ published article). Override the Zotero folder with ZOTERO_DIR.
 """
 import json
 import os
+import re
 import shutil
 import sqlite3
 import sys
@@ -143,7 +144,9 @@ def main():
                 if path.startswith("storage:"):
                     atts.append(f"storage/{akey}/{path[len('storage:'):]}")
                 else:
-                    atts.append(path)  # linked file (absolute path)
+                    # linked file: kept relative to the home folder ("~/…"), so the published
+                    # data file does not carry the local user name
+                    atts.append(re.sub(r"^/(?:home|Users)/[^/]+/", "~/", path))
 
             def people(kind):
                 return "; ".join(

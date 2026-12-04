@@ -73,7 +73,9 @@ def main():
         pdfs = []
         if k in slugs:
             pdfs.append(os.path.join(ROOT, "pdfs", slugs[k] + ".pdf"))
-        pdfs += [a if os.path.isabs(a) else os.path.join(zdir, a) for a in r.get("pdf_attachments", [])]
+        for a in r.get("pdf_attachments", []):
+            a = os.path.expanduser(a)
+            pdfs.append(a if os.path.isabs(a) else os.path.join(zdir, a))
         found = None
         for p in pdfs:
             if not os.path.exists(p):

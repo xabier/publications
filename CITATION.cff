@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "To cite this publication list or its metadata, please use the reference below. To cite a publication, use its own reference (on its page, in all.bib or publications.csl.json)."
+title: "Publications of Xabier E. Barandiaran: a self-hosted, machine-readable publication list"
+type: dataset
+authors:
+  - family-names: Barandiaran
+    given-names: "Xabier E."
+    orcid: "https://orcid.org/0000-0002-4763-6845"
+url: "https://publications.barandiaran.net/"
+repository-code: "https://github.com/xabier/publications"
+license: CC-BY-SA-4.0
+keywords:
+  - publication list
+  - bibliography
+  - open access
+  - machine-readable metadata

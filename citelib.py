@@ -6,6 +6,8 @@ build_citations.py, now in _legacy/.)
 """
 import re, html, urllib.parse
 
+import sitemeta
+
 
 def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
@@ -37,7 +39,7 @@ def authors_list(r):
 def field(r, k):
     return (r.get(k) or "").strip()
 
-def build_ris(r):
+def build_ris(r, pdf_url=""):
     ty = RIS_TY.get(field(r, "Item Type"), "GEN")
     lines = [f"TY  - {ty}"]
     for au in authors_list(r):
@@ -67,6 +69,8 @@ def build_ris(r):
     if field(r, "DOI"): lines.append(f"DO  - {field(r,'DOI')}")
     url = field(r, "Url") or (f"https://doi.org/{field(r,'DOI')}" if field(r,'DOI') else "")
     if url: lines.append(f"UR  - {url}")
+    if pdf_url: lines.append(f"L1  - {pdf_url}")
+    if sitemeta.lang_code(field(r, "Language")): lines.append(f"LA  - {sitemeta.lang_code(field(r, 'Language'))}")
     if field(r, "Abstract Note"):
         lines.append(f"AB  - {field(r,'Abstract Note')}")
     tags = []
@@ -135,13 +139,20 @@ def build_bib(r, slug):
     if field(r, "DOI"): fields.append(("doi", field(r, "DOI")))
     url = field(r, "Url") or (f"https://doi.org/{field(r,'DOI')}" if field(r,'DOI') else "")
     if url: fields.append(("url", url))
+    if field(r, "Item Type") == "preprint":
+        m = re.match(r"(?i)10\.48550/arxiv\.(.+)$", field(r, "DOI"))
+        if m:
+            fields += [("eprint", m.group(1)), ("archiveprefix", "arXiv")]
+        fields.append(("howpublished", (field(r, "Publisher") + " preprint").strip() if field(r, "Publisher") else "Preprint"))
+    lang = sitemeta.BABEL.get(sitemeta.lang_code(field(r, "Language")), "")
+    if lang: fields.append(("langid", lang))
     if field(r, "Abstract Note"): fields.append(("abstract", field(r, "Abstract Note")))
     tags = []
     for col in ("Manual Tags", "Automatic Tags"):
         tags += [t.strip() for t in field(r, col).split(";") if t.strip()]
     tags = list(dict.fromkeys(tags))
     if tags: fields.append(("keywords", ", ".join(tags)))
-    body = ",\n".join(f"  {k} = {{{v if k in ('url', 'doi') else bib_escape(v)}}}" for k, v in fields)
+    body = ",\n".join(f"  {k} = {{{v if k in ('url', 'doi', 'eprint') else bib_escape(v)}}}" for k, v in fields)
     return f"@{bt}{{{key},\n{body}\n}}\n"
 
 def build_coins(r, slug):
@@ -291,6 +302,12 @@ def title_terms(title, k=2):
         if len(out) >= k:
             break
     return out
+
+def lexicon_terms(rec, cap=6):
+    """Terms of the domain vocabulary found in title and abstract (no tags, no title words)."""
+    text = f"{field(rec, 'Title')} {field(rec, 'Abstract Note')}"
+    return [disp for disp, pats in LEX_COMPILED.items() if any(p.search(text) for p in pats)][:cap]
+
 
 def compute_keywords(rec, cap=6):
     title = field(rec, "Title")
