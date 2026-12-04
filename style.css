@@ -720,3 +720,38 @@ a:focus-visible{ border-radius: 2px; }
 .kw-label{ font-style: italic; margin-right: .3em; }
 .pub-section .pub-subjects{ font-size: .9rem; }
 @media print{ .cite-bibtex > summary{ display: none; } }
+
+/* ================= mobile: the list first (2026-12-04) ================= */
+@media (max-width: 600px){
+  /* compact header: logo beside the name, profiles on one swipeable line */
+  .site-header{ padding: 1.1em 0 .8em; margin-bottom: 1em; }
+  .site-branding{ flex-wrap: nowrap; gap: .75em; align-items: center; }
+  .site-header:not(.site-header-compact) .site-logo{ width: 44px; height: 44px; }
+  .site-header:not(.site-header-compact) .site-title{ font-size: 1.3125rem; line-height: 1.2; }
+  .site-description{ font-size: .8125rem; line-height: 1.45; margin-top: .15em; }
+  .site-backlink{ margin-top: .7em; font-size: .8125rem; }
+  .site-header > .site-profiles{ display: flex; flex-wrap: nowrap; gap: 1.2em; overflow-x: auto; white-space: nowrap;
+    margin: .55em -1.25em 0; padding: 0 1.25em .2em; font-size: .8125rem; scrollbar-width: none; max-width: none;
+    justify-content: flex-start; align-self: stretch; }
+  .feat-pos{ display: none; }
+  .site-header > .site-profiles::-webkit-scrollbar{ display: none; }
+  /* search and filters first, highlighted work after them */
+  body:not(.pub-page-body) main#content{ display: flex; flex-direction: column; }
+  body:not(.pub-page-body) main#content > .controls{ order: 1; margin-bottom: 1.1em; padding-bottom: 1em; }
+  body:not(.pub-page-body) main#content > .featured{ order: 2; margin: 0 0 1.4em; }
+  body:not(.pub-page-body) main#content > .list-meta{ order: 3; }
+  body:not(.pub-page-body) main#content > .no-results{ order: 4; }
+  body:not(.pub-page-body) main#content > #pub-list{ order: 5; }
+  /* toolbar: search on its own row, the three menus side by side */
+  .controls{ gap: .55em .5em; }
+  .controls .search-wrap{ flex: 1 1 100%; }
+  .controls .ctl{ flex: 1 1 0; min-width: 0; flex-direction: column; align-items: stretch; gap: .15em; font-size: .75rem; }
+  .controls .ctl select{ width: 100%; min-width: 0; font-size: .8125rem; padding-left: .45em; }
+  /* highlighted work: smaller cards, two and a bit in view */
+  .feat-track{ grid-auto-columns: 62%; gap: .7em; }
+  .feat-card{ padding: .8em .9em; gap: .3em; }
+  .feat-title{ font-size: .9375rem; line-height: 1.35; display: -webkit-box; -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4; overflow: hidden; }
+  .feat-venue, .feat-extras{ display: none; }
+  .featured-head{ margin-bottom: .5em; }
+}
