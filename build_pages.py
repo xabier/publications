@@ -694,12 +694,12 @@ def resource_index(r):
     toc = []
     if r["abstract"]:
         toc.append(("abstract", "Abstract"))
+    if r["keywords"] or r["topics"]:
+        toc.append(("keywords", "Keywords" if r["keywords"] else "Topics"))
     if audio_tracks(r):
         toc.append(("listen", "Listen"))
     if r["_figures_html"]:
         toc.append(("figures", "Figures and tables"))
-    if r["keywords"] or r["topics"]:
-        toc.append(("keywords", "Keywords" if r["keywords"] else "Topics"))
     if r["_presentation_html"]:
         toc.append(("about", "About the book" if r["type"] == "book" else "Presentation"))
     if r["_summary_html"]:
@@ -773,12 +773,6 @@ def render_page(r, newer, older, bibtex):
     if r["abstract"]:
         body = r["_abstract_html"] or f"<p>{esc(r['abstract'])}</p>"
         sections.append(f'<section id="abstract" class="pub-section">\n<h2>Abstract</h2>\n{body}\n</section>')
-    listen = listen_section(r, cover or card)
-    if listen:
-        sections.append(listen)
-    if r["_figures_html"]:
-        sections.append(f'<section id="figures" class="pub-section pub-figures">\n<h2>Figures and tables</h2>\n'
-                        f'{r["_figures_html"]}\n</section>')
     kwl, head = (r["keywords"], "Keywords") if r["keywords"] else (r["topics"], "Topics")
     if kwl:
         kws = ' <span class="kw-sep">·</span> '.join(
@@ -789,6 +783,12 @@ def render_page(r, newer, older, bibtex):
         sections.append(f'<section id="keywords" class="pub-section">\n<h2>{head}</h2>\n'
                         f'<p class="pub-keywords">{kws}</p>\n'
                         + (f'<p class="kw-note">{esc(note)}</p>\n' if note else "") + '</section>')
+    listen = listen_section(r, cover or card)
+    if listen:
+        sections.append(listen)
+    if r["_figures_html"]:
+        sections.append(f'<section id="figures" class="pub-section pub-figures">\n<h2>Figures and tables</h2>\n'
+                        f'{r["_figures_html"]}\n</section>')
     if r["_presentation_html"]:
         p = r["presentation"]
         src = ""
