@@ -755,3 +755,37 @@ a:focus-visible{ border-radius: 2px; }
   .feat-venue, .feat-extras{ display: none; }
   .featured-head{ margin-bottom: .5em; }
 }
+
+/* ---------------------------------------------------------------
+   Header: concept map announcement (2026-12-04)
+   Wide screens: a card with a picture of the map in the free top-right corner of the header.
+   Narrower: one line under the "back" link, without the picture.
+   The block itself is written by explore.py (EXPLORE-START … EXPLORE-END in index.html).
+   --------------------------------------------------------------- */
+.explore-teaser{ display: flex; align-items: center; gap: 1em; max-width: 26em; padding: .5em 1em .5em .5em;
+  border: 1px solid var(--border); border-radius: 6px; background: #fff; color: var(--text); line-height: 1.4;
+  transition: border-color .15s, background .15s; }
+.explore-teaser:hover, .explore-teaser:focus{ border-color: var(--accent); background: #fdfafa; }
+.explore-teaser img{ display: block; width: 212px; height: auto; flex-shrink: 0; border-radius: 3px; }
+.explore-teaser-text{ display: flex; flex-direction: column; gap: .4em; }
+.explore-teaser-kicker{ font-size: .75rem; font-weight: bold; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.explore-teaser-line{ font-size: .875rem; }
+.explore-teaser-go{ font-size: .8125rem; color: var(--accent); }
+@media (min-width: 1021px){
+  .site-header > .explore-teaser{ grid-column: 2; grid-row: 1; justify-self: end; align-self: center; }
+  .site-header > .site-profiles{ grid-row: 2 / span 2; }
+}
+@media (max-width: 1020px){
+  .explore-teaser{ display: inline-flex; max-width: none; padding: 0; border: 0; background: none; margin-top: .7em;
+    justify-self: start; align-self: flex-start; order: 50; }
+  .explore-teaser:hover, .explore-teaser:focus{ background: none; }
+  .explore-teaser img{ display: none; }
+  .explore-teaser-text{ flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: .1em .7em; }
+  .explore-teaser-line{ font-size: .8125rem; color: var(--text-light); }
+  .site-header > .explore-teaser{ grid-column: 1 / -1; grid-row: 3; }
+  .site-header > .site-profiles{ grid-row: 1 / span 2; }
+}
+@media (max-width: 600px){
+  .explore-teaser{ margin-top: .55em; padding-block: .2em; }
+  .explore-teaser-line{ display: none; }
+}
