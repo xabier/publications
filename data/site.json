@@ -3,7 +3,8 @@
  "zotero_collection": "4TC5W55M",
  "exclude": {
   "GVY8D4AE": "Preprint of Sensorimotor teleology, superseded by the published article TD3JANT8",
-  "EET6PTMA": "Not mine: added to MY_PUBLICATIONS by mistake (Social and Enactive Perspectives on Pretending, 2019)"
+  "EET6PTMA": "Not mine: added to MY_PUBLICATIONS by mistake (Social and Enactive Perspectives on Pretending, 2019)",
+  "YL9HDWUL": "Duplicate of 3F5W5D5B (same preprint, same DOI) added to MY_PUBLICATIONS on 2026-12-04 with title, authors and DOI only; excluded until it is removed from Zotero"
  },
  "featured": [
   "TD3JANT8",
@@ -380,6 +381,15 @@
     "lang": "ES",
     "path": "slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf"
    }
+  ],
+  "8WR9REIJ": [
+   {
+    "kind": "video",
+    "label": "Video summary",
+    "note": "AI-generated with NotebookLM",
+    "title": "Video summary of the paper (AI-generated with NotebookLM)",
+    "path": "videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4"
+   }
   ]
  },
  "_materials_about": "Translations, slides and videos of a publication: {ZoteroKey: [{kind: translation|slides|video, title, path or url, optional label, note, lang, date, host}]}. Shown as tiles and a Slides section on the landing page, and as links on the homepage.",
@@ -399,5 +409,17 @@
   }
  },
  "_media_notes_about": "Optional note shown on a media tile instead of the default: {ZoteroKey: {audio|podcast: note}}.",
- "_figures_about": "data/figures/{slug}.html: figures and tables reproduced from the paper, shown right after the abstract on the landing page (images in html/{slug}-figN.png)."
+ "_figures_about": "data/figures/{slug}.html: figures and tables reproduced from the paper, shown right after the abstract on the landing page (images in html/{slug}-figN.png).",
+ "_subjects_about": "Topics assigned by hand, in addition to those matched by the terms in \"topics\": {ZoteroKey: [topic ids]}. For publications whose title and abstract do not contain the terms.",
+ "subjects": {
+  "IFP9XFLV": [
+   "technopolitics-democracy"
+  ],
+  "HM8CY3V2": [
+   "sensorimotor-habits"
+  ],
+  "D27YWCSD": [
+   "technopolitics-democracy"
+  ]
+ }
 }

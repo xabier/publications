@@ -132,7 +132,7 @@
   "Series": "",
   "Publisher": "University of Sussex",
   "Place": "Brighton, UK.",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "MSc Thesis",
   "Number": "",
@@ -140,7 +140,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-08-11 21:54:34",
-  "Date Modified": "2022-06-08 16:32:58",
+  "Date Modified": "2026-12-04 08:12:32",
   "creators": [
    {
     "type": "author",
@@ -156,7 +156,7 @@
   "Key": "TRPV9YIC",
   "Item Type": "conferencePaper",
   "Publication Year": "2020",
-  "Author": "Vakhrameev, Demyan; Aguilera, Miguel; Barandiaran, Xabier E.; Bedia, Manuel",
+  "Author": "Vakhrameev, Demyan; Aguilera, Miguel; Barandiaran, Xabier E.; Bedia, Manuel G.",
   "Editor": "",
   "Title": "Measuring Autonomy for Life-Like AI",
   "Short Title": "",
@@ -184,7 +184,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2020-09-28 08:52:54",
-  "Date Modified": "2020-09-28 08:52:55",
+  "Date Modified": "2026-12-04 08:13:35",
   "creators": [
    {
     "type": "author",
@@ -204,7 +204,7 @@
    {
     "type": "author",
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "pdf_attachments": [
@@ -227,7 +227,7 @@
   "DOI": "",
   "Url": "https://decidim.org/pdf/features-roadmap-es.pdf",
   "Abstract Note": "",
-  "Date": "2017-09-04",
+  "Date": "2017-04-09",
   "Date Original": "09/04/2017",
   "Pages": "",
   "Issue": "",
@@ -235,7 +235,7 @@
   "Series": "",
   "Publisher": "Decidim.org (Ajuntament de Barcelona)",
   "Place": "",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "Decidim Documentation",
   "Number": "",
@@ -243,7 +243,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2020-09-17 09:26:09",
-  "Date Modified": "2020-09-17 09:26:43",
+  "Date Modified": "2026-12-04 08:13:29",
   "creators": [
    {
     "type": "author",
@@ -266,7 +266,7 @@
   "Publication Year": "2004",
   "Author": "Barandiaran, Xabier E.",
   "Editor": "Pollack, Jordan; Bedau, Mark A.; Husbands, Phil; Ikegami, Takashi; Watson, Richard A.",
-  "Title": "Behavioral Adaptive Autonomy. A milestone on the Alife  route to AI?",
+  "Title": "Behavioral Adaptive Autonomy. A milestone on the Alife route to AI?",
   "Short Title": "",
   "Publication Title": "Artificial life IX: proceedings of the Ninth International Conference on the Simulation and Synthesis of Artificial Life",
   "Conference Name": "",
@@ -284,7 +284,7 @@
   "Series": "",
   "Publisher": "MIT Press",
   "Place": "Cambridge, MA",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -292,7 +292,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2011-03-21 19:07:49",
-  "Date Modified": "2020-01-12 16:55:10",
+  "Date Modified": "2026-12-04 08:13:24",
   "creators": [
    {
     "type": "editor",
@@ -326,15 +326,15 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/Zotero/storage/EBE6TA72/Barandiaran_-_2004_-_Behavioural_Adaptive_Autonomy_-_Alife9.pdf"
+   "~/Zotero/storage/EBE6TA72/Barandiaran_-_2004_-_Behavioural_Adaptive_Autonomy_-_Alife9.pdf"
   ]
  },
  {
   "Key": "PWMD4M6E",
   "Item Type": "conferencePaper",
   "Publication Year": "2008",
-  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel A",
-  "Editor": "Bullock, S.; Noble, J.; Watson, R.; Bedau, M.",
+  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel A.",
+  "Editor": "Bullock, S.; Noble, J.; Watson, Richard A.; Bedau, Mark A.",
   "Title": "Artificial Mental Life",
   "Short Title": "",
   "Publication Title": "Artificial Life XI: Proceedings of the Eleventh International Conference on the Simulation and Synthesis of Living Systems",
@@ -353,7 +353,7 @@
   "Series": "",
   "Publisher": "MIT Press",
   "Place": "Cambridge, MA.",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -361,7 +361,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-08-16 20:44:28",
-  "Date Modified": "2020-01-12 16:53:42",
+  "Date Modified": "2026-12-04 08:13:24",
   "creators": [
    {
     "type": "editor",
@@ -376,12 +376,12 @@
    {
     "type": "editor",
     "family": "Watson",
-    "given": "R."
+    "given": "Richard A."
    },
    {
     "type": "editor",
     "family": "Bedau",
-    "given": "M."
+    "given": "Mark A."
    },
    {
     "type": "author",
@@ -391,11 +391,11 @@
    {
     "type": "author",
     "family": "Di Paolo",
-    "given": "Ezequiel A"
+    "given": "Ezequiel A."
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_DiPaolo_-_2008_-_Artificial_Mental_Life_-_abstract.pdf"
+   "~/research/my_publications/Barandiaran_DiPaolo_-_2008_-_Artificial_Mental_Life_-_abstract.pdf"
   ]
  },
  {
@@ -469,7 +469,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Moreno_Ruiz-Mirazo_Barandiaran_-_2011_-_Complexity_in_Biology_and_CogSci_-_Handbook.pdf"
+   "~/research/my_publications/Moreno_Ruiz-Mirazo_Barandiaran_-_2011_-_Complexity_in_Biology_and_CogSci_-_Handbook.pdf"
   ]
  },
  {
@@ -496,7 +496,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -504,7 +504,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2011-12-29 21:38:03",
-  "Date Modified": "2020-01-12 16:51:18",
+  "Date Modified": "2026-12-04 08:12:33",
   "creators": [
    {
     "type": "author",
@@ -532,9 +532,9 @@
   "Publication Year": "2015",
   "Author": "Barandiaran, Xabier E.; Aguilera, Miguel",
   "Editor": "Toret, Javier",
-  "Title": "Neurociencia y tecnopolítica:  hacia un marco analógico para comprender la mente colectiva del 15M",
+  "Title": "Neurociencia y tecnopolítica: hacia un marco analógico para comprender la mente colectiva del 15M",
   "Short Title": "",
-  "Publication Title": "Tecnopolítica y 15M. La potencia de las multitudes conectadas.",
+  "Publication Title": "Tecnopolítica y 15M. La potencia de las multitudes conectadas",
   "Conference Name": "",
   "Journal Abbreviation": "",
   "ISBN": "",
@@ -550,7 +550,7 @@
   "Series": "",
   "Publisher": "Editorial UOC",
   "Place": "Barcelona",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -558,7 +558,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-07-31 10:34:46",
-  "Date Modified": "2020-01-12 16:49:17",
+  "Date Modified": "2026-12-04 08:13:31",
   "creators": [
    {
     "type": "editor",
@@ -604,7 +604,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -612,7 +612,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2019-07-25 08:25:42",
-  "Date Modified": "2020-01-12 16:40:11",
+  "Date Modified": "2026-12-04 08:12:33",
   "creators": [
    {
     "type": "author",
@@ -699,7 +699,7 @@
   "DOI": "",
   "Url": "https://decidim.org/pdf/features-roadmap-en.pdf",
   "Abstract Note": "",
-  "Date": "2017-09-04",
+  "Date": "2017-04-09",
   "Date Original": "09/04/2017",
   "Pages": "",
   "Issue": "",
@@ -707,7 +707,7 @@
   "Series": "",
   "Publisher": "Decidim.org (Ajuntament de Barcelona)",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "Decidim Documentation",
   "Number": "",
@@ -715,7 +715,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2017-12-29 02:01:08",
-  "Date Modified": "2020-01-12 16:40:07",
+  "Date Modified": "2026-12-04 08:12:34",
   "creators": [
    {
     "type": "author",
@@ -889,7 +889,7 @@
   "Series": "",
   "Publisher": "IAEN-CIESPAL",
   "Place": "Quito, Ecuador",
-  "Language": "",
+  "Language": "es",
   "Rights": "Copyleft",
   "Type": "",
   "Number": "",
@@ -897,7 +897,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2015-05-30 18:08:20",
-  "Date Modified": "2020-01-12 16:40:02",
+  "Date Modified": "2026-12-04 08:13:29",
   "creators": [
    {
     "type": "editor",
@@ -1000,7 +1000,7 @@
   "Series": "",
   "Publisher": "IAEN-CIESPAL",
   "Place": "Quito, Ecuador",
-  "Language": "",
+  "Language": "es",
   "Rights": "Copyleft",
   "Type": "",
   "Number": "",
@@ -1008,7 +1008,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2015-05-30 18:15:22",
-  "Date Modified": "2020-01-12 16:39:57",
+  "Date Modified": "2026-12-04 08:13:29",
   "creators": [
    {
     "type": "editor",
@@ -1064,7 +1064,7 @@
   "Series": "",
   "Publisher": "Curran Associates, Inc.",
   "Place": "Red Hook, NY",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1072,7 +1072,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-09-18 07:46:39",
-  "Date Modified": "2020-01-12 16:39:51",
+  "Date Modified": "2026-12-04 08:12:34",
   "creators": [
    {
     "type": "author",
@@ -1088,7 +1088,7 @@
   "Key": "7QUM462I",
   "Item Type": "journalArticle",
   "Publication Year": "2014",
-  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel Alejandro",
+  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel A.",
   "Editor": "",
   "Title": "A genealogical map of the concept of habit",
   "Short Title": "",
@@ -1108,7 +1108,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1116,7 +1116,7 @@
   "Manual Tags": "",
   "Automatic Tags": "history of psychology; Habit; organicism; associationism; history of philosophy",
   "Date Added": "2014-07-21 16:39:01",
-  "Date Modified": "2020-01-12 16:39:51",
+  "Date Modified": "2026-12-04 08:13:24",
   "creators": [
    {
     "type": "author",
@@ -1126,7 +1126,7 @@
    {
     "type": "author",
     "family": "Di Paolo",
-    "given": "Ezequiel Alejandro"
+    "given": "Ezequiel A."
    }
   ],
   "pdf_attachments": [
@@ -1157,7 +1157,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1165,7 +1165,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Dynamical Systems; sensorimotor contingencies; open-ended learning; Piaget’s theory of equilibration",
   "Date Added": "2014-07-30 14:17:33",
-  "Date Modified": "2020-01-12 16:39:51",
+  "Date Modified": "2026-12-04 08:12:34",
   "creators": [
    {
     "type": "author",
@@ -1217,7 +1217,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1225,7 +1225,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Habits; sensorimotor; mental life; mental-life; meso-scale modeling; meso-scale modelling; self-maintaining patterns of behavior; self-maintaining patterns-of-behavior",
   "Date Added": "2014-10-30 11:02:54",
-  "Date Modified": "2020-01-12 16:39:51",
+  "Date Modified": "2026-12-04 08:12:35",
   "creators": [
    {
     "type": "author",
@@ -1246,7 +1246,7 @@
   "Key": "HM8CY3V2",
   "Item Type": "report",
   "Publication Year": "2013",
-  "Author": "Barandiaran, Xabier E.; Beaton, Michael JS; Buhrmann, Thomas; Di Paolo, Ezequiel A.",
+  "Author": "Barandiaran, Xabier E.; Beaton, Michael; Buhrmann, Thomas; Di Paolo, Ezequiel A.",
   "Editor": "",
   "Title": "eSMCs and Embodied Cognition",
   "Short Title": "",
@@ -1258,7 +1258,7 @@
   "DOI": "",
   "Url": "http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf",
   "Abstract Note": "",
-  "Date": "2013-03-07",
+  "Date": "2013-07-03",
   "Date Original": "03/07/2013",
   "Pages": "",
   "Issue": "",
@@ -1266,7 +1266,7 @@
   "Series": "",
   "Publisher": "UPV/EHU, University of the Basque Country",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "Deliverable for EU project \"Extending Sensorimotor Contingencies to Cognition\" FP7-ICT-2009-6 Grant Agreement No. 270212",
   "Number": "D1.2",
@@ -1274,7 +1274,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2018-01-03 11:18:34",
-  "Date Modified": "2020-01-12 16:39:26",
+  "Date Modified": "2026-12-04 08:13:25",
   "creators": [
    {
     "type": "author",
@@ -1284,7 +1284,7 @@
    {
     "type": "author",
     "family": "Beaton",
-    "given": "Michael JS"
+    "given": "Michael"
    },
    {
     "type": "author",
@@ -1325,7 +1325,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1333,7 +1333,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Dynamical Systems; sensorimotor contingencies; Embodied Cognition; Minimal Cognition; sensorimotor approach to perception",
   "Date Added": "2013-05-27 18:18:34",
-  "Date Modified": "2026-11-16 11:32:50",
+  "Date Modified": "2026-12-04 08:12:35",
   "creators": [
    {
     "type": "author",
@@ -1379,7 +1379,7 @@
   "Series": "",
   "Publisher": "IAEN (Instituto de Altos Estudios Nacionales)",
   "Place": "Quito, Ecuador",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1387,7 +1387,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-07-31 11:12:37",
-  "Date Modified": "2020-01-12 16:39:25",
+  "Date Modified": "2026-12-04 08:13:30",
   "creators": [
    {
     "type": "author",
@@ -1423,7 +1423,7 @@
   "Series": "",
   "Publisher": "IAEN (Instituto de Altos Estudios Nacionales)",
   "Place": "Quito, Ecuador",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1431,7 +1431,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-07-30 15:49:20",
-  "Date Modified": "2020-01-12 16:39:25",
+  "Date Modified": "2026-12-04 08:12:42",
   "creators": [
    {
     "type": "author",
@@ -1453,7 +1453,7 @@
   "Key": "KD38GTV9",
   "Item Type": "journalArticle",
   "Publication Year": "2012",
-  "Author": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Philip",
+  "Author": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Phil",
   "Editor": "",
   "Title": "Synchrony and phase relation dynamics underlying sensorimotor coordination",
   "Short Title": "",
@@ -1481,7 +1481,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2012-07-13 10:04:17",
-  "Date Modified": "2020-01-12 16:39:15",
+  "Date Modified": "2026-12-04 08:13:35",
   "creators": [
    {
     "type": "author",
@@ -1496,7 +1496,7 @@
    {
     "type": "author",
     "family": "Husbands",
-    "given": "Philip"
+    "given": "Phil"
    }
   ],
   "pdf_attachments": [
@@ -1507,7 +1507,7 @@
   "Key": "E6JP7PQE",
   "Item Type": "journalArticle",
   "Publication Year": "2012",
-  "Author": "Santos, Bruno; Barandiaran, Xabier E.; Husbands, Philip; Aguilera, Miguel; Bedia, Manuel",
+  "Author": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Phil; Aguilera, Miguel; Bedia, Manuel G.",
   "Editor": "",
   "Title": "Sensorimotor coordination and metastability in a situated HKB model",
   "Short Title": "",
@@ -1527,7 +1527,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1535,12 +1535,12 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2013-05-24 16:50:53",
-  "Date Modified": "2020-01-12 16:39:15",
+  "Date Modified": "2026-12-04 08:13:25",
   "creators": [
    {
     "type": "author",
     "family": "Santos",
-    "given": "Bruno"
+    "given": "Bruno A."
    },
    {
     "type": "author",
@@ -1550,7 +1550,7 @@
    {
     "type": "author",
     "family": "Husbands",
-    "given": "Philip"
+    "given": "Phil"
    },
    {
     "type": "author",
@@ -1560,7 +1560,7 @@
    {
     "type": "author",
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "pdf_attachments": [
@@ -1572,7 +1572,7 @@
   "Key": "T66R7P5C",
   "Item Type": "journalArticle",
   "Publication Year": "2011",
-  "Author": "Santos, Bruno; Barandiaran, Xabier E.; Husbands, Phil",
+  "Author": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Phil",
   "Editor": "",
   "Title": "Neurodynamic regimes of phase relation and behavior in robotic models",
   "Short Title": "",
@@ -1592,7 +1592,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1600,12 +1600,12 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2011-11-11 17:23:35",
-  "Date Modified": "2020-01-12 16:39:07",
+  "Date Modified": "2026-12-04 08:13:26",
   "creators": [
    {
     "type": "author",
     "family": "Santos",
-    "given": "Bruno"
+    "given": "Bruno A."
    },
    {
     "type": "author",
@@ -1619,14 +1619,14 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/doc/paper/my_publications/Santos_Barandiaran_Husbands_-_2011_-_Neurodynamic_regimes_of_phase_relation_and_behavior_in_robotic_models_-_BCM_Neuroscience.pdf"
+   "~/research/my_publications/Santos_Barandiaran_Husbands_-_2011_-_Neurodynamic_regimes_of_phase_relation_and_behavior_in_robotic_models_-_BCM_Neuroscience.pdf"
   ]
  },
  {
   "Key": "T7KI75TG",
   "Item Type": "conferencePaper",
   "Publication Year": "2011",
-  "Author": "Santos, B. A; Barandiaran, Xabier E.; Husbands, P.",
+  "Author": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Phil",
   "Editor": "",
   "Title": "Metastable dynamical regimes in an oscillatory network modulated by an agent's sensorimotor loop",
   "Short Title": "",
@@ -1654,12 +1654,12 @@
   "Manual Tags": "",
   "Automatic Tags": "Genetic algorithms; robots; Brain; cognitive systems; Couplings; neural nets; sensors; Oscillators; Robot sensing systems; Synchronization; genetic algorithm; Brain models; cognitive behaviour; coordination dynamic framework; Kuramoto-model based oscillatory neural network; metastable coordination pattern; metastable dynamical regime; oscillatory brain dynamics; robotic agent; sensorimotor loop",
   "Date Added": "2011-12-30 13:38:17",
-  "Date Modified": "2020-01-12 16:39:07",
+  "Date Modified": "2026-12-04 08:13:36",
   "creators": [
    {
     "type": "author",
     "family": "Santos",
-    "given": "B. A"
+    "given": "Bruno A."
    },
    {
     "type": "author",
@@ -1669,11 +1669,11 @@
    {
     "type": "author",
     "family": "Husbands",
-    "given": "P."
+    "given": "Phil"
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/doc/paper/my_publications/Santos_Barandiaran_Husbands_-_2011_-_Metastable_dynamical_regimes_-_IEEE-Alife.pdf"
+   "~/research/my_publications/Santos_Barandiaran_Husbands_-_2011_-_Metastable_dynamical_regimes_-_IEEE-Alife.pdf"
   ]
  },
  {
@@ -1700,7 +1700,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1708,7 +1708,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-12-07 15:53:50",
-  "Date Modified": "2020-01-12 16:39:06",
+  "Date Modified": "2026-12-04 08:12:36",
   "creators": [
    {
     "type": "author",
@@ -1727,7 +1727,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Egbert_Barandiaran_DiPaolo_-_2010_-_Minimal_model_of_metabolism-based_chemotaxis_-_PLoSCompBio.pdf"
+   "~/research/my_publications/Egbert_Barandiaran_DiPaolo_-_2010_-_Minimal_model_of_metabolism-based_chemotaxis_-_PLoSCompBio.pdf"
   ]
  },
  {
@@ -1754,7 +1754,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1762,7 +1762,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-03-15 10:07:31",
-  "Date Modified": "2020-01-12 16:38:58",
+  "Date Modified": "2026-12-04 08:12:36",
   "creators": [
    {
     "type": "author",
@@ -1776,7 +1776,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Chemero_-_2009_-_Animats_in_the_modelling_ecosystem_-_JAB_pub.pdf"
+   "~/research/my_publications/Barandiaran_Chemero_-_2009_-_Animats_in_the_modelling_ecosystem_-_JAB_pub.pdf"
   ]
  },
  {
@@ -1803,7 +1803,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "Zurich",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1811,7 +1811,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2019-03-15 18:14:52",
-  "Date Modified": "2020-01-12 16:38:57",
+  "Date Modified": "2026-12-04 08:12:36",
   "creators": [
    {
     "type": "author",
@@ -1830,7 +1830,7 @@
   "Key": "9IJDF7DJ",
   "Item Type": "conferencePaper",
   "Publication Year": "2010",
-  "Author": "Egbert, Matthew D.; Barandiaran, Xabier E.; Di Paolo, Ezequiel A",
+  "Author": "Egbert, Matthew D.; Barandiaran, Xabier E.; Di Paolo, Ezequiel A.",
   "Editor": "",
   "Title": "Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution",
   "Short Title": "",
@@ -1850,7 +1850,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1858,7 +1858,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-06-03 16:33:29",
-  "Date Modified": "2020-01-12 16:38:57",
+  "Date Modified": "2026-12-04 08:13:26",
   "creators": [
    {
     "type": "author",
@@ -1873,11 +1873,11 @@
    {
     "type": "author",
     "family": "Di Paolo",
-    "given": "Ezequiel A"
+    "given": "Ezequiel A."
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/doc/paper/my_publications/Egbert_Barandiaran_DiPaolo_-_2010_-_Behavioral_Metabolution_-_Alife12-final.pdf"
+   "~/research/my_publications/Egbert_Barandiaran_DiPaolo_-_2010_-_Behavioral_Metabolution_-_Alife12-final.pdf"
   ]
  },
  {
@@ -1904,7 +1904,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1912,7 +1912,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2008-12-05 14:04:12",
-  "Date Modified": "2025-10-16 16:28:10",
+  "Date Modified": "2026-12-04 08:12:37",
   "creators": [
    {
     "type": "author",
@@ -1926,7 +1926,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Moreno_-_2008_-_Adaptivity_from_metabolism_to_behaviour_-_JAB_pub.pdf"
+   "~/research/my_publications/Barandiaran_Moreno_-_2008_-_Adaptivity_from_metabolism_to_behaviour_-_JAB_pub.pdf"
   ]
  },
  {
@@ -1953,7 +1953,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -1961,7 +1961,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Embodiment; Neurodynamic self-organization; Philosophy of neuroscience; Autonomous systems; Error detection; Neural information",
   "Date Added": "2010-03-15 10:09:26",
-  "Date Modified": "2020-01-12 16:37:44",
+  "Date Modified": "2026-12-04 08:12:37",
   "creators": [
    {
     "type": "author",
@@ -1975,7 +1975,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Moreno_-_2008_-_On_the_nature_of_neural_information_-_Neurocomp_pub.pdf"
+   "~/research/my_publications/Barandiaran_Moreno_-_2008_-_On_the_nature_of_neural_information_-_Neurocomp_pub.pdf"
   ]
  },
  {
@@ -2002,7 +2002,7 @@
   "Series": "",
   "Publisher": "ASLab (Autonomous Systems Lab), Universidad Politécnica de Madrid",
   "Place": "Madrid",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2010,7 +2010,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-07-30 15:37:13",
-  "Date Modified": "2020-01-12 16:37:20",
+  "Date Modified": "2026-12-04 08:12:37",
   "creators": [
    {
     "type": "author",
@@ -2046,7 +2046,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2054,7 +2054,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-03-15 10:10:57",
-  "Date Modified": "2020-01-12 16:37:07",
+  "Date Modified": "2026-12-04 08:13:30",
   "creators": [
    {
     "type": "author",
@@ -2077,7 +2077,7 @@
   "Publication Year": "2015",
   "Author": "Barandiaran, Xabier E.; Araya, Daniel; Vila-Viñas, David",
   "Editor": "Vila-Viñas, David; Barandiaran, Xabier E.",
-  "Title": "Ciencia: Investigación colaborativa, participativa y abierta.",
+  "Title": "Ciencia: Investigación colaborativa, participativa y abierta",
   "Short Title": "",
   "Publication Title": "Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador",
   "Conference Name": "",
@@ -2095,7 +2095,7 @@
   "Series": "",
   "Publisher": "IAEN-CIESPAL",
   "Place": "Quito, Ecuador",
-  "Language": "",
+  "Language": "es",
   "Rights": "Copyleft",
   "Type": "",
   "Number": "",
@@ -2103,7 +2103,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2015-05-30 18:23:34",
-  "Date Modified": "2020-01-23 15:43:26",
+  "Date Modified": "2026-12-04 08:13:32",
   "creators": [
    {
     "type": "editor",
@@ -2191,7 +2191,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Aguilera_etal_-_2014_-_Intermittent_animal_behavior_-_JAL_pub.pdf"
+   "~/research/my_publications/Aguilera_etal_-_2014_-_Intermittent_animal_behavior_-_JAL_pub.pdf"
   ]
  },
  {
@@ -2218,7 +2218,7 @@
   "Series": "",
   "Publisher": "MIT Press",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2226,7 +2226,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2011-09-14 16:51:27",
-  "Date Modified": "2020-01-23 14:14:14",
+  "Date Modified": "2026-12-04 08:12:38",
   "creators": [
    {
     "type": "author",
@@ -2270,7 +2270,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Egbert_Barandiaran_-_2011_-_Quantifying_Normative_Behaviour_-_ECAL2011.pdf"
+   "~/research/my_publications/Egbert_Barandiaran_-_2011_-_Quantifying_Normative_Behaviour_-_ECAL2011.pdf"
   ]
  },
  {
@@ -2297,7 +2297,7 @@
   "Series": "",
   "Publisher": "Springer Verlag",
   "Place": "Berlin",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2305,7 +2305,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-04-09 12:19:28",
-  "Date Modified": "2020-01-23 14:11:51",
+  "Date Modified": "2026-12-04 08:12:38",
   "creators": [
    {
     "type": "author",
@@ -2351,7 +2351,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2359,7 +2359,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-03-15 10:09:02",
-  "Date Modified": "2020-01-20 08:54:53",
+  "Date Modified": "2026-12-04 08:12:39",
   "creators": [
    {
     "type": "author",
@@ -2373,7 +2373,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Ruiz-Mirazo_-_2008_-_Modelling_autonomy_-_BioSys_pub.pdf"
+   "~/research/my_publications/Barandiaran_Ruiz-Mirazo_-_2008_-_Modelling_autonomy_-_BioSys_pub.pdf"
   ]
  },
  {
@@ -2455,7 +2455,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2463,7 +2463,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-03-15 10:09:59",
-  "Date Modified": "2025-02-06 17:09:00",
+  "Date Modified": "2026-12-04 08:12:39",
   "creators": [
    {
     "type": "author",
@@ -2477,7 +2477,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Moreno_-_2006_-_On_what_makes_certain_dynamical_systems_cognitive_-_JAB_pub.pdf"
+   "~/research/my_publications/Barandiaran_Moreno_-_2006_-_On_what_makes_certain_dynamical_systems_cognitive_-_JAB_pub.pdf"
   ]
  },
  {
@@ -2504,7 +2504,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2512,7 +2512,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-03-15 10:12:50",
-  "Date Modified": "2025-09-10 10:34:36",
+  "Date Modified": "2026-12-04 08:12:39",
   "creators": [
    {
     "type": "author",
@@ -2526,7 +2526,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Moreno_Barandiaran_-_2004_-_A_naturalized_account_of_the_inside-outside_dichotomy_-_PHILOSOPHICA.pdf",
+   "~/research/my_publications/Moreno_Barandiaran_-_2004_-_A_naturalized_account_of_the_inside-outside_dichotomy_-_PHILOSOPHICA.pdf",
    "storage/37WCW69F/Moreno_n_Barandiaran_-_2004_-_A_naturalized_account_of_the_inside-outside_dichotomy_-_PHILOSOPHICA_pub-scanned.pdf"
   ]
  },
@@ -2536,7 +2536,7 @@
   "Publication Year": "2019",
   "Author": "Barandiaran, Xabier E.",
   "Editor": "Roth, Laura; Monterde, Arnau; Calleja-López, Antonio",
-  "Title": "Tecnopolítica, municipalismo y radicalización democrática.",
+  "Title": "Tecnopolítica, municipalismo y radicalización democrática",
   "Short Title": "",
   "Publication Title": "Ciudades Democráticas. La revuelta municipalista en el ciclo post-15M",
   "Conference Name": "",
@@ -2554,7 +2554,7 @@
   "Series": "",
   "Publisher": "Icaria",
   "Place": "Barcelona",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2562,7 +2562,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2019-05-27 19:03:44",
-  "Date Modified": "2021-05-08 09:08:36",
+  "Date Modified": "2026-12-04 08:13:32",
   "creators": [
    {
     "type": "editor",
@@ -2672,7 +2672,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2680,7 +2680,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2013-09-09 07:57:54",
-  "Date Modified": "2022-02-02 17:43:35",
+  "Date Modified": "2026-12-04 08:12:40",
   "creators": [
    {
     "type": "author",
@@ -2785,7 +2785,7 @@
   "Series": "",
   "Publisher": "Imprint Academic",
   "Place": "Exeter, UK",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2793,7 +2793,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-08-11 20:03:44",
-  "Date Modified": "2022-11-21 21:10:40",
+  "Date Modified": "2026-12-04 08:12:40",
   "creators": [
    {
     "type": "author",
@@ -2822,7 +2822,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_-_2007_-_Mental_Life_-_BookChap_pub.pdf"
+   "~/research/my_publications/Barandiaran_-_2007_-_Mental_Life_-_BookChap_pub.pdf"
   ]
  },
  {
@@ -2959,9 +2959,9 @@
   "Publication Year": "2017",
   "Author": "Barandiaran, Xabier E.; Calleja, Antonio; Monterde, Arnau; Aragón, Pablo; Linares, Juan; Romero, Carol; Pereira, Andrés",
   "Editor": "",
-  "Title": "Decidim: redes políticas y tecnopolíticas para la democracia participativa.",
+  "Title": "Decidim: redes políticas y tecnopolíticas para la democracia participativa",
   "Short Title": "Decidim",
-  "Publication Title": "Recerca. Revista de pensament i anàlisi.",
+  "Publication Title": "Recerca. Revista de pensament i anàlisi",
   "Conference Name": "",
   "Journal Abbreviation": "",
   "ISBN": "",
@@ -2977,7 +2977,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -2985,7 +2985,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2017-12-26 10:27:28",
-  "Date Modified": "2025-09-10 10:39:30",
+  "Date Modified": "2026-12-04 08:13:32",
   "creators": [
    {
     "type": "author",
@@ -3032,9 +3032,9 @@
   "Key": "DNXBDCFV",
   "Item Type": "document",
   "Publication Year": "2023",
-  "Author": "Barandiaran, Xabier E",
+  "Author": "Barandiaran, Xabier E.",
   "Editor": "",
-  "Title": "Cómo usar Decidim. Guía para administraciones públicas y grandes organizaciones.",
+  "Title": "Cómo usar Decidim. Guía para administraciones públicas y grandes organizaciones",
   "Short Title": "",
   "Publication Title": "",
   "Conference Name": "",
@@ -3052,7 +3052,7 @@
   "Series": "",
   "Publisher": "Decidim.org",
   "Place": "",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3060,12 +3060,12 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2023-04-18 07:22:06",
-  "Date Modified": "2023-06-28 17:01:24",
+  "Date Modified": "2026-12-04 08:12:03",
   "creators": [
    {
     "type": "author",
     "family": "Barandiaran",
-    "given": "Xabier E"
+    "given": "Xabier E."
    }
   ],
   "pdf_attachments": [
@@ -3078,14 +3078,14 @@
   "Publication Year": "2017",
   "Author": "Di Paolo, Ezequiel A.; Buhrmann, Thomas; Barandiaran, Xabier E.",
   "Editor": "",
-  "Title": "Sensorimotor Life: an enactive proposal",
+  "Title": "Sensorimotor Life: An Enactive Proposal",
   "Short Title": "",
   "Publication Title": "",
   "Conference Name": "",
   "Journal Abbreviation": "",
   "ISBN": "978-0-19-109047-9",
   "ISSN": "",
-  "DOI": "",
+  "DOI": "10.1093/acprof:oso/9780198786849.001.0001",
   "Url": "https://doi.org/10.1093/acprof:oso/9780198786849.001.0001",
   "Abstract Note": "How accurate is the picture of the human mind that has emerged from studies in neuroscience, psychology, and cognitive science? Anybody with an interest in how minds work - how we learn about the world and how we remember people and events - may feel dissatisfied with the answers contemporary science has to offer. Sensorimotor Life draws on current theoretical developments in the enactive approach to life and mind. It examines and expands the premises of the sciences of the human mind, while developing an alternative picture closer to people's daily experiences. Enactive ideas are applied and extended, providing a theoretically rich, naturalistic account of meaning and agency. The book includes a dynamical systems description of different types of sensorimotor regularities or sensorimotor contingencies; a dynamical interpretation of Piaget's theory of equilibration to ground the concept of sensorimotor mastery; and a theory of agency as organized networks of sensorimotor schemes, as well as its implicatons for embodied subjectivity. Written for students and researchers of cognitive science, the authors offer a fuller view of the mind, a view better attuned to the experiences of people who live, work, love, struggle, and age, thrown into a world of meaningful relations they help create. Additionally, the book is of interest to neuroscientists, psychiatrists, and philosophers of science.",
   "Date": "2017-06-08",
@@ -3104,7 +3104,7 @@
   "Manual Tags": "Psychology / Cognitive Psychology & Cognition; Science / Cognitive Science; Philosophy / Mind & Body; Enaction",
   "Automatic Tags": "",
   "Date Added": "2017-12-26 10:20:07",
-  "Date Modified": "2026-11-16 11:32:50",
+  "Date Modified": "2026-12-04 08:12:03",
   "creators": [
    {
     "type": "author",
@@ -3135,7 +3135,7 @@
   "Editor": "",
   "Title": "Sensorimotor Agency",
   "Short Title": "",
-  "Publication Title": "Sensorimotor Life: An enactive proposal",
+  "Publication Title": "Sensorimotor Life: An Enactive Proposal",
   "Conference Name": "",
   "Journal Abbreviation": "",
   "ISBN": "978-0-19-109047-9",
@@ -3159,7 +3159,7 @@
   "Manual Tags": "Enaction",
   "Automatic Tags": "Psychology / Cognitive Psychology & Cognition; Science / Cognitive Science; Philosophy / Mind & Body",
   "Date Added": "2023-11-30 14:13:53",
-  "Date Modified": "2023-11-30 14:13:53",
+  "Date Modified": "2026-12-04 08:13:35",
   "creators": [
    {
     "type": "author",
@@ -3194,7 +3194,7 @@
   "Journal Abbreviation": "",
   "ISBN": "",
   "ISSN": "1662-5218",
-  "DOI": "https://doi.org/10.3389/fnbot.2022.847054",
+  "DOI": "10.3389/fnbot.2022.847054",
   "Url": "https://doi.org/10.3389/fnbot.2022.847054",
   "Abstract Note": "We suggest that the influence of biology in ‘biologically inspired robotics’ can be embraced at a deeper level than is typical, if we adopt an enactive approach that moves the focus of interest from how problems are solved to how problems emerge in the first place. In addition to being inspired by mechanisms found in natural systems or by evolutionary design principles directed at solving problems posited by the environment, we can take inspiration from the precarious, self-maintaining organization of living systems to investigate forms of cognition that are also precarious and self-maintaining and that thus also, like life, have their own problems that must be be addressed if they are to persist. In this vein, we use a simulation to explore precarious, self-reinforcing sensorimotor habits as a building block for a robot's behavior. Our simulations of simple robots controlled by an Iterative Deformable Sensorimotor Medium demonstrate the spontaneous emergence of different habits, their re-enactment and the organization of an ecology of habits within each agent. The form of the emergent habits is constrained by the sensory modality of the robot such that habits formed under one modality (vision) are more similar to each other than they are to habits formed under another (audition). We discuss these results in the wider context of: (a) enactive approaches to life and mind, (b) sensorimotor contingency theory, (c) adaptationist vs. structuralist explanations in biology, and (d) the limits of functionalist problem-solving approaches to (artificial) intelligence.",
   "Date": "2022",
@@ -3205,7 +3205,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3213,7 +3213,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2022-04-20 11:28:11",
-  "Date Modified": "2023-09-11 16:38:41",
+  "Date Modified": "2026-12-04 08:13:26",
   "creators": [
    {
     "type": "author",
@@ -3234,7 +3234,7 @@
   "Key": "9MZVDA7F",
   "Item Type": "conferencePaper",
   "Publication Year": "2013",
-  "Author": "Aguilera, Miguel; Morer, Ignacio; Barandiaran, Xabier E.; Bedia, Manuel",
+  "Author": "Aguilera, Miguel; Morer, Ignacio; Barandiaran, Xabier E.; Bedia, Manuel G.",
   "Editor": "",
   "Title": "Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter",
   "Short Title": "",
@@ -3254,7 +3254,7 @@
   "Series": "",
   "Publisher": "MIT Press",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3262,7 +3262,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2014-10-30 06:27:34",
-  "Date Modified": "2023-07-12 23:12:57",
+  "Date Modified": "2026-12-04 08:13:27",
   "creators": [
    {
     "type": "author",
@@ -3282,7 +3282,7 @@
    {
     "type": "author",
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "pdf_attachments": [
@@ -3315,7 +3315,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "es",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3323,7 +3323,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2015-12-27 00:45:42",
-  "Date Modified": "2023-07-12 23:08:20",
+  "Date Modified": "2026-12-04 08:13:31",
   "creators": [
    {
     "type": "author",
@@ -3359,7 +3359,7 @@
   "Series": "",
   "Publisher": "Decidim.org (Ajuntament de Barcelona)",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3367,7 +3367,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2019-03-16 00:40:31",
-  "Date Modified": "2023-07-12 16:50:35",
+  "Date Modified": "2026-12-04 08:12:41",
   "creators": [
    {
     "type": "author",
@@ -3416,7 +3416,7 @@
   "Series": "",
   "Publisher": "Ajuntament de Barcelona",
   "Place": "",
-  "Language": "",
+  "Language": "ca",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3424,7 +3424,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2018-01-02 09:52:06",
-  "Date Modified": "2024-04-11 05:57:27",
+  "Date Modified": "2026-12-04 08:13:33",
   "creators": [
    {
     "type": "author",
@@ -3505,7 +3505,7 @@
   "Series": "",
   "Publisher": "Ajuntament de Barcelona",
   "Place": "",
-  "Language": "",
+  "Language": "ca",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3513,7 +3513,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2018-01-02 09:52:57",
-  "Date Modified": "2024-04-11 05:57:17",
+  "Date Modified": "2026-12-04 08:13:33",
   "creators": [
    {
     "type": "author",
@@ -3575,7 +3575,7 @@
   "Item Type": "conferencePaper",
   "Publication Year": "2006",
   "Author": "Barandiaran, Xabier E.; Moreno, Alvaro",
-  "Editor": "Rocha, Luis; Yaeger, Larry; Bedau, Mark; Floreano, Dario; Goldstone, Robert; Vespignani, Alessandro",
+  "Editor": "Rocha, Luis; Yaeger, Larry; Bedau, Mark A.; Floreano, Dario; Goldstone, Robert; Vespignani, Alessandro",
   "Title": "ALife Models as Epistemic Artefacts",
   "Short Title": "",
   "Publication Title": "Artificial Life X : Proceedings of the Tenth International Conference on the Simulation and Synthesis of Living Systems",
@@ -3594,7 +3594,7 @@
   "Series": "",
   "Publisher": "The MIT Press (Bradford Books)",
   "Place": "Cambridge, MA",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3602,7 +3602,7 @@
   "Manual Tags": "A-Life",
   "Automatic Tags": "",
   "Date Added": "2010-11-30 14:37:57",
-  "Date Modified": "2025-09-10 10:35:08",
+  "Date Modified": "2026-12-04 08:13:27",
   "creators": [
    {
     "type": "author",
@@ -3627,7 +3627,7 @@
    {
     "type": "editor",
     "family": "Bedau",
-    "given": "Mark"
+    "given": "Mark A."
    },
    {
     "type": "editor",
@@ -3646,7 +3646,7 @@
    }
   ],
   "pdf_attachments": [
-   "/home/xabier/research/my_publications/Barandiaran_Moreno_-_2006_-_Artificial_life_models_as_epistemic_artefacts_-_ALIFEX.pdf"
+   "~/research/my_publications/Barandiaran_Moreno_-_2006_-_Artificial_life_models_as_epistemic_artefacts_-_ALIFEX.pdf"
   ]
  },
  {
@@ -3673,7 +3673,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3681,7 +3681,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Artificial Intelligence; Life; Models, Theoretical",
   "Date Added": "2013-02-22 18:10:06",
-  "Date Modified": "2025-10-06 07:41:23",
+  "Date Modified": "2026-12-04 08:12:41",
   "creators": [
    {
     "type": "author",
@@ -3703,7 +3703,7 @@
   "Key": "W29JNNXT",
   "Item Type": "journalArticle",
   "Publication Year": "2009",
-  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel; Rohde, Marieke",
+  "Author": "Barandiaran, Xabier E.; Di Paolo, Ezequiel A.; Rohde, Marieke",
   "Editor": "",
   "Title": "Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action",
   "Short Title": "Defining Agency",
@@ -3723,7 +3723,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -3731,7 +3731,7 @@
   "Manual Tags": "normativity; agency; interactional asymmetry; minimal agency; spatio-temporality",
   "Automatic Tags": "",
   "Date Added": "2009-09-28 14:38:43",
-  "Date Modified": "2024-05-28 13:37:00",
+  "Date Modified": "2026-12-04 08:13:27",
   "creators": [
    {
     "type": "author",
@@ -3741,7 +3741,7 @@
    {
     "type": "author",
     "family": "Di Paolo",
-    "given": "Ezequiel"
+    "given": "Ezequiel A."
    },
    {
     "type": "author",
@@ -3758,7 +3758,7 @@
   "Key": "VL5Q9VDH",
   "Item Type": "journalArticle",
   "Publication Year": "2003",
-  "Author": "Barandiaran, Xabier",
+  "Author": "Barandiaran, Xabier E.",
   "Editor": "",
   "Title": "Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social",
   "Short Title": "",
@@ -3786,12 +3786,12 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2024-09-27 08:33:36",
-  "Date Modified": "2024-09-27 08:34:33",
+  "Date Modified": "2026-12-04 08:13:36",
   "creators": [
    {
     "type": "author",
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    }
   ],
   "pdf_attachments": [
@@ -3804,7 +3804,7 @@
   "Publication Year": "2008",
   "Author": "Barandiaran, Xabier E.",
   "Editor": "",
-  "Title": "Mental Life: a naturalized approach to the autonomy of cognitive agents.",
+  "Title": "Mental Life: a naturalized approach to the autonomy of cognitive agents",
   "Short Title": "Mental Life",
   "Publication Title": "",
   "Conference Name": "",
@@ -3830,7 +3830,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2010-08-11 19:29:57",
-  "Date Modified": "2024-07-30 09:01:56",
+  "Date Modified": "2026-12-04 08:13:34",
   "creators": [
    {
     "type": "author",
@@ -3839,14 +3839,14 @@
    }
   ],
   "pdf_attachments": [
-   "storage/PHWR7T9S/Barandiaran - 2008 - Mental Life a naturalized approach to the autonomy of cognitive agents..pdf"
+   "storage/PHWR7T9S/Barandiaran - 2008 - Mental Life a naturalized approach to the autonomy of cognitive agents.pdf"
   ]
  },
  {
   "Key": "WR7U23H6",
   "Item Type": "report",
   "Publication Year": "2017",
-  "Author": "Calleja-Lopez, Antonio; Monterde, Arnau; Barandiaran, Xabier",
+  "Author": "Calleja-Lopez, Antonio; Monterde, Arnau; Barandiaran, Xabier E.",
   "Editor": "",
   "Title": "Framework for democratic governance of distributed architectures: DEcentralised Citizens Owned Data Ecosystem",
   "Short Title": "Framework for democratic governance of distributed architectures",
@@ -3866,7 +3866,7 @@
   "Series": "",
   "Publisher": "DECODE",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "Deliverable for DECODE DEcentralised Citizens Owned Data Ecosystem, H2020–ICT-2016-1, EU Funded Project no. 732546",
   "Number": "D 2.3",
@@ -3874,7 +3874,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2017-12-29 11:50:41",
-  "Date Modified": "2024-11-12 15:02:00",
+  "Date Modified": "2026-12-04 08:13:28",
   "creators": [
    {
     "type": "author",
@@ -3889,7 +3889,7 @@
    {
     "type": "author",
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    }
   ],
   "pdf_attachments": [
@@ -4068,7 +4068,7 @@
   "Series": "",
   "Publisher": "",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -4076,7 +4076,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2025-03-13 14:02:46",
-  "Date Modified": "2025-03-13 14:03:08",
+  "Date Modified": "2026-12-04 08:12:41",
   "creators": [
    {
     "type": "author",
@@ -4215,7 +4215,7 @@
   "Journal Abbreviation": "",
   "ISBN": "",
   "ISSN": "",
-  "DOI": "",
+  "DOI": "10.4324/9781003649359-13",
   "Url": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama",
   "Abstract Note": "",
   "Date": "2025",
@@ -4226,7 +4226,7 @@
   "Series": "",
   "Publisher": "Routledge",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "",
@@ -4234,7 +4234,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2025-06-27 09:59:07",
-  "Date Modified": "2026-01-08 19:44:29",
+  "Date Modified": "2026-12-04 08:13:28",
   "creators": [
    {
     "type": "author",
@@ -4853,7 +4853,7 @@
   "Editor": "",
   "Title": "Virtual actions and abstract attitudes (Chapter 7)",
   "Short Title": "",
-  "Publication Title": "Sensorimotor Life: an enactive proposal",
+  "Publication Title": "Sensorimotor Life: An Enactive Proposal",
   "Conference Name": "",
   "Journal Abbreviation": "",
   "ISBN": "978-0-19-109047-9",
@@ -4877,7 +4877,7 @@
   "Manual Tags": "Psychology / Cognitive Psychology & Cognition; Science / Cognitive Science; Philosophy / Mind & Body; Enaction",
   "Automatic Tags": "",
   "Date Added": "2026-07-28 14:05:03",
-  "Date Modified": "2026-07-28 14:05:39",
+  "Date Modified": "2026-12-04 08:13:34",
   "creators": [
    {
     "type": "author",
@@ -4972,7 +4972,7 @@
   "Series": "",
   "Publisher": "arXiv",
   "Place": "",
-  "Language": "",
+  "Language": "en",
   "Rights": "",
   "Type": "",
   "Number": "arXiv:2610.39869",
@@ -4980,7 +4980,7 @@
   "Manual Tags": "",
   "Automatic Tags": "Computer Science - Artificial Intelligence; Computer Science - Computers and Society; Computer Science - Human-Computer Interaction",
   "Date Added": "2026-11-02 21:18:31",
-  "Date Modified": "2026-11-02 21:18:31",
+  "Date Modified": "2026-12-04 08:12:42",
   "creators": [
    {
     "type": "author",
@@ -5006,7 +5006,7 @@
   "Key": "VFEQ7ET5",
   "Item Type": "preprint",
   "Publication Year": "2026",
-  "Author": "Cabello, Violeta; Barandiaran, Xabier; Gonzalez-Mon, Blanca; Zaragoza, Juan Manuel; Siqueiros, Jesús Mario; Brugnach, Marcela",
+  "Author": "Cabello, Violeta; Barandiaran, Xabier E.; Gonzalez-Mon, Blanca; Zaragoza, Juan Manuel; Siqueiros, Jesús M.; Brugnach, Marcela",
   "Editor": "",
   "Title": "Socialecological affective arrangements: mapping with a small sea of many seas",
   "Short Title": "Socialecological affective arrangements",
@@ -5034,7 +5034,7 @@
   "Manual Tags": "",
   "Automatic Tags": "",
   "Date Added": "2026-06-02 16:16:46",
-  "Date Modified": "2026-11-18 12:18:12",
+  "Date Modified": "2026-12-04 08:13:36",
   "creators": [
    {
     "type": "author",
@@ -5044,7 +5044,7 @@
    {
     "type": "author",
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    },
    {
     "type": "author",
@@ -5059,7 +5059,7 @@
    {
     "type": "author",
     "family": "Siqueiros",
-    "given": "Jesús Mario"
+    "given": "Jesús M."
    },
    {
     "type": "author",
@@ -5102,8 +5102,8 @@
   "Extra": "Submitted to Big Data & Society (2 December 2026).",
   "Manual Tags": "Intentionality; Technopolitics; Generative AI; Attention economy; Computational general intellect; Dividuality; Extractivism of the will; Intention economy; Midtended cognition",
   "Automatic Tags": "",
-  "Date Added": "2026-12-03 00:20:00",
-  "Date Modified": "2026-12-03 09:45:00",
+  "Date Added": "2026-12-03 00:16:15",
+  "Date Modified": "2026-12-03 09:41:02",
   "creators": [
    {
     "type": "author",
@@ -5121,6 +5121,8 @@
     "given": "Marta"
    }
   ],
-  "pdf_attachments": []
+  "pdf_attachments": [
+   "storage/MAGNRLJB/Barandiaran et al. - 2026 - A Critique of the New Technopolitical Economy of Intention.pdf"
+  ]
  }
 ]
