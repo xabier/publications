@@ -1,9 +1,10 @@
 {
  "slug": "2015-neurociencia-y-tecnopolitica-hacia-un-marco",
  "id": "https://publications.barandiaran.net/p/2015-neurociencia-y-tecnopolitica-hacia-un-marco/",
+ "citekey": "barandiaran2015neurociencia",
  "type": "bookSection",
  "type_label": "Book Chapter",
- "title": "Neurociencia y tecnopolítica:  hacia un marco analógico para comprender la mente colectiva del 15M",
+ "title": "Neurociencia y tecnopolítica: hacia un marco analógico para comprender la mente colectiva del 15M",
  "authors": [
   {
    "family": "Barandiaran",
@@ -23,7 +24,9 @@
  ],
  "year": "2015",
  "date": "2015",
- "venue": "Tecnopolítica y 15M. La potencia de las multitudes conectadas.",
+ "date_added": "2014-07-31",
+ "date_modified": "2026-12-04",
+ "venue": "Tecnopolítica y 15M. La potencia de las multitudes conectadas",
  "series": "",
  "volume": "",
  "issue": "",
@@ -35,13 +38,22 @@
  "issn": "",
  "doi": "",
  "url": "",
- "language": "",
+ "language": "es",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Technopolitics",
-  "Social movements"
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

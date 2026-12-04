@@ -1,6 +1,7 @@
 {
  "slug": "2009-chemo-ethology-of-an-adaptive-protocell",
  "id": "https://publications.barandiaran.net/p/2009-chemo-ethology-of-an-adaptive-protocell/",
+ "citekey": "egbert2009chemo",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Chemo-ethology of an adaptive protocell: Sensor-less sensitivity to implicit viability conditions",
@@ -22,6 +23,8 @@
  "editors": [],
  "year": "2009",
  "date": "2009",
+ "date_added": "2010-04-09",
+ "date_modified": "2026-12-04",
  "venue": "Proceedings of the Ninth European Conference on Artificial Life",
  "series": "",
  "volume": "",
@@ -34,14 +37,22 @@
  "issn": "",
  "doi": "",
  "url": "",
- "language": "",
+ "language": "en",
  "abstract": "The viability of a living system is a non-trivial concept, yet it is often highly simplified in models of adaptive behavior. What is lost in this abstraction? How do viability conditions appear in the first place? In order to address these questions we present a new model of an au- topoietic or protocellular system simulated at the molecular level. We propose a measurement for the viability of the system and analyze the ‘viability condition’ that becomes evident when using this measurement. We observe how the system behaves in relation to this condition, generating instances of chemotaxis, behavioural preferences and simple (yet not trivial) examples of action selection. The model permits the formulation of a number of conclusions regarding the nature of viability conditions and adaptive behaviour modulated by metabolic processes.",
  "keywords": [],
- "topics": [
-  "Metabolism",
-  "Viability",
-  "Adaptive behavior"
+ "subjects": [
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
  ],
+ "topics": [
+  "Artificial life & robotics"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

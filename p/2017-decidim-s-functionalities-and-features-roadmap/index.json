@@ -1,6 +1,7 @@
 {
  "slug": "2017-decidim-s-functionalities-and-features-roadmap",
  "id": "https://publications.barandiaran.net/p/2017-decidim-s-functionalities-and-features-roadmap/",
+ "citekey": "barandiaran2017decidim",
  "type": "report",
  "type_label": "Report",
  "title": "Decidim's functionalities and features. Roadmap 2017-2018",
@@ -17,7 +18,9 @@
  "author_string": "Barandiaran, Xabier E.; Romero, Carol",
  "editors": [],
  "year": "2017",
- "date": "2017-09-04",
+ "date": "2017-04-09",
+ "date_added": "2017-12-29",
+ "date_modified": "2026-12-04",
  "venue": "",
  "series": "",
  "volume": "",
@@ -30,14 +33,34 @@
  "issn": "",
  "doi": "",
  "url": "https://decidim.org/pdf/features-roadmap-en.pdf",
- "language": "",
+ "language": "en",
  "abstract": "Decidim [https://decidim.org] is a digital infrastructure for participatory democracy written on free software (Ruby on Rails), which enables the creation of citizen participation portals. Users of the platform (participants) interact through participatory mechanisms known as components which provide specific functions for the various participatory spaces. In other words, participatory spaces such as Initiatives, Assemblies, Processes and Consultations have components at their disposal which work together as participatory mechanisms. The more notable components include in-person meetings, surveys, proposals, votes, results monitoring and comments. For example, the various stages of a specific participatory process, such as the preparation of participatory budgets, can incorporate various components to: convene and capture the results of in-person meetings with citizens, conduct a survey, make proposals and, during the final stages of the process, hold a vote to decide on the projects with a budget expenditure system (always after a period for commentary and debate), conduct an assessment survey and, finally, monitor the implementation of the projects selected.",
  "keywords": [],
- "topics": [
-  "Decidim",
-  "Functionalities",
-  "Roadmap"
+ "subjects": [
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  },
+  {
+   "id": "free-knowledge-commons",
+   "label": "Free knowledge & commons",
+   "url": "https://publications.barandiaran.net/?topic=free-knowledge-commons"
+  }
  ],
+ "topics": [
+  "Normativity & function",
+  "Technopolitics & democracy",
+  "Free knowledge & commons"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

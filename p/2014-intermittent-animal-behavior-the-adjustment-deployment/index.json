@@ -1,6 +1,7 @@
 {
  "slug": "2014-intermittent-animal-behavior-the-adjustment-deployment",
  "id": "https://publications.barandiaran.net/p/2014-intermittent-animal-behavior-the-adjustment-deployment/",
+ "citekey": "aguilera2014intermittent",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Intermittent Animal Behavior: The Adjustment-Deployment Dilemma",
@@ -26,6 +27,8 @@
  "editors": [],
  "year": "2014",
  "date": "2014-04-14",
+ "date_added": "2014-07-30",
+ "date_modified": "2020-01-23",
  "venue": "Artificial Life",
  "series": "",
  "volume": "20",
@@ -46,7 +49,11 @@
   "Adjustment-deployment dilemma",
   "Behavioral modeling"
  ],
+ "subjects": [],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

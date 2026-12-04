@@ -1,6 +1,7 @@
 {
  "slug": "2016-plan-de-desarrollo-decidim-barcelona",
  "id": "https://publications.barandiaran.net/p/2016-plan-de-desarrollo-decidim-barcelona/",
+ "citekey": "barandiaran2016plan",
  "type": "report",
  "type_label": "Report",
  "title": "Plan de desarrollo Decidim Barcelona",
@@ -26,6 +27,8 @@
  "editors": [],
  "year": "2016",
  "date": "2016-11-14",
+ "date_added": "2018-01-13",
+ "date_modified": "2020-01-12",
  "venue": "",
  "series": "",
  "volume": "",
@@ -48,7 +51,17 @@
   "Consul",
   "Democracia digital"
  ],
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

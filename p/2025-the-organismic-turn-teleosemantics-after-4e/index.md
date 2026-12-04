@@ -5,10 +5,12 @@
 - **Type:** Book Chapter
 - **Published in:** Analytic Philosophy and 4E Cognition, 143-159
 - **Publisher:** Routledge
-- **URL:** https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama
+- **DOI:** [10.4324/9781003649359-13](https://doi.org/10.4324/9781003649359-13)
+- **Language:** English
 - **Keywords:** Organicism, 4E cognition, Autonomous systems, Sensorimotor organization, Normativity, Teleosemantics
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Enactivism, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2025-the-organismic-turn-teleosemantics-after-4e/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-organismic-turn-teleosemantics-after-4e.pdf) · [HTML](https://publications.barandiaran.net/html/2025-the-organismic-turn-teleosemantics-after-4e.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-organismic-turn-teleosemantics-after-4e.pdf) · [HTML](https://publications.barandiaran.net/html/2025-the-organismic-turn-teleosemantics-after-4e.html) · [Markdown](https://publications.barandiaran.net/p/2025-the-organismic-turn-teleosemantics-after-4e/fulltext.md)
 
 ## Abstract
 
@@ -64,7 +66,24 @@ The organismic approach answers the intrinsic-grounding problem, fits organism-c
 
 ## Cite
 
-Barandiaran, X. E., & Rama, T. (2025). The Organismic Turn. Teleosemantics after 4E. In M. Heras-Escribano (Ed.), *Analytic Philosophy and 4E Cognition* (pp. 143-159). Routledge. https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama
+Barandiaran, X. E., & Rama, T. (2025). The Organismic Turn. Teleosemantics after 4E. In M. Heras-Escribano (Ed.), *Analytic Philosophy and 4E Cognition* (pp. 143-159). Routledge. https://doi.org/10.4324/9781003649359-13
 
-BibTeX: https://publications.barandiaran.net/citations/2025-the-organismic-turn-teleosemantics-after-4e.bib · RIS: https://publications.barandiaran.net/citations/2025-the-organismic-turn-teleosemantics-after-4e.ris
+```bibtex
+@incollection{barandiaran2025organismic,
+  author = {Barandiaran, Xabier E. and Rama, Tiago},
+  editor = {Heras-Escribano, Manuel},
+  title = {The Organismic Turn. Teleosemantics after 4E},
+  year = {2025},
+  booktitle = {Analytic Philosophy and 4E Cognition},
+  pages = {143-159},
+  publisher = {Routledge},
+  doi = {10.4324/9781003649359-13},
+  url = {https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama},
+  langid = {english},
+  abstract = {This chapter calls for an “organismic” approach to teleosemantics, integrating insights from the 4E cognition paradigm (Embodied, Enactive, Extended, and Ecological) and deeply transforming one of the strongest naturalizing projects in analytic philosophy. Classical teleosemantics traditionally explains mental intentionality through evolutionary selection, positing that the function of cognitive states derive from historical adaptive advantages. However, this view faces challenges, including insufficient explanatory power regarding specific intentional properties and conflicts with contemporary biological theories that emphasize structural constraints and developmental processes over pure selection pressures. The proposed organismic turn shifts normativity from evolutionary history to current autonomous organization, particularly to sensorimotor dynamics in embodied organisms. Drawing on organizational biology and enactivism, we suggest that intentionality and normativity naturally emerge from the organization of a network of sensorimotor schemes. This perspective reframes intentional states as integral to the immediate, dynamic organization of an organism’s sensorimotor life, providing a grounding for cognitive normativity and teleology. Bringing together environmental (ecological) and agent-side (neurodynamic and musculoskeletal) support-structures for the enaction of sensorimotor schemes, makes possible to reconcile internalist theories of meaning (such as Conceptual Role Semantics and Semantic Networks) with teleosemantics. This connection provides a holistic, biologically plausible, foundation for the naturalization of meaning and intentionality in more traditional yet renewed analytic (and synthetic) terms.},
+  keywords = {Organicism, 4E cognition, Autonomous systems, Sensorimotor organization, Normativity, Teleosemantics}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2025-the-organismic-turn-teleosemantics-after-4e.bib · RIS: https://publications.barandiaran.net/citations/2025-the-organismic-turn-teleosemantics-after-4e.ris
 

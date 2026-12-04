@@ -1,6 +1,7 @@
 {
  "slug": "2017-autonomy-and-enactivism-towards-a-theory",
  "id": "https://publications.barandiaran.net/p/2017-autonomy-and-enactivism-towards-a-theory/",
+ "citekey": "barandiaran2017autonomy",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Autonomy and Enactivism: Towards a Theory of Sensorimotor Autonomous Agency",
@@ -14,6 +15,8 @@
  "editors": [],
  "year": "2017",
  "date": "2017-09",
+ "date_added": "2016-03-07",
+ "date_modified": "2023-01-03",
  "venue": "Topoi",
  "series": "",
  "volume": "36",
@@ -38,7 +41,47 @@
   "Sensorimotor autonomous agency",
   "Autonomist sensorimotor enactivism"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "agency",
+   "label": "Agency",
+   "url": "https://publications.barandiaran.net/?topic=agency"
+  },
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "enactivism",
+   "label": "Enactivism",
+   "url": "https://publications.barandiaran.net/?topic=enactivism"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

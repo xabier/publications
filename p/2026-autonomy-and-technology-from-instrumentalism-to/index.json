@@ -1,6 +1,7 @@
 {
  "slug": "2026-autonomy-and-technology-from-instrumentalism-to",
  "id": "https://publications.barandiaran.net/p/2026-autonomy-and-technology-from-instrumentalism-to/",
+ "citekey": "callejalpez2026autonomy",
  "type": "bookSection",
  "type_label": "Book Chapter",
  "title": "Autonomy and Technology: From Instrumentalism to Technocomplexity",
@@ -31,6 +32,8 @@
  ],
  "year": "2026",
  "date": "2026",
+ "date_added": "2024-07-22",
+ "date_modified": "2025-11-03",
  "venue": "Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual",
  "series": "",
  "volume": "",
@@ -51,7 +54,22 @@
   "Technopolitical autonomy",
   "Technocomplexity"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
+ ],
  "topics": [],
+ "rights": "CC BY 4.0",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_label": "CC BY 4.0",
  "keywords_note": "",
  "featured": false,
  "talks": [],
@@ -67,7 +85,9 @@
   "html": "https://publications.barandiaran.net/html/2026-autonomy-and-technology-from-instrumentalism-to.html",
   "bibtex": "https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.bib",
   "ris": "https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.ris",
-  "publisher": "https://doi.org/10.1007/978-3-032-05501-9_11"
+  "publisher": "https://doi.org/10.1007/978-3-032-05501-9_11",
+  "fulltext_markdown": "https://publications.barandiaran.net/p/2026-autonomy-and-technology-from-instrumentalism-to/fulltext.md"
  },
+ "part_of": "2026-outonomy-fleshing-out-the-concept-of",
  "summary_html": "<p class=\"summary-meta\">Extended summary of the chapter’s three-step argument. The quotations, verbatim from the open-access chapter with its page numbers, are its key claims, ready to copy and cite as Calleja-López, Pérez-Verdugo &amp; Barandiaran (2026).</p>\n            <h4>A dialectic of technology and autonomy</h4>\n            <p>The chapter reconstructs, historically and in partly dialectical form, three positions on how technology and autonomy relate: a thesis in which autonomous humans master neutral tools, an antithesis in which technology becomes autonomous and humans heteronomous, and a synthesis that treats autonomy as a technopolitical achievement within human-technology-world complexes.</p>\n            <h4>Thesis: technoinstrumentalism</h4>\n            <blockquote class=\"summary-quote\">“Contrary to much contemporary understanding, in its original sense autonomy had a predominantly collective and political character because the self (autos) it primarily referred to was the city (polis), which valued its self-determination against external powers.”<cite>— Calleja-López, Pérez-Verdugo &amp; Barandiaran 2026, p. 112</cite></blockquote>\n            <p>In ancient Greece technique (<em>tekne</em>) was a questionable complement to nature, subordinated to justice and political life. Modernity shifted autonomy to the moral person, culminating in Kant’s self-legislating subject, while Bacon turned the arts and sciences into instruments to command nature. The result is today’s common sense: tools and techniques are axiologically neutral means to predefined ends, which may enlarge our capacity to perceive and act but leave thought, will and identity untouched, so that good and evil lie only with the user.</p>\n            <h4>Antithesis: technoautonomism</h4>\n            <p>From Frankenstein to Dr. Strangelove, an opposite image grew. Marx saw technologies as forces of production that, under capital, make workers “a living appendix” of a lifeless mechanism. Ellul went further: modern Technique, driven by absolute efficiency, has become self-generating and self-augmenting, subordinating all other rationalities and adapting human life to itself. Simondon’s technical lineages, Darwinian views of artefact evolution, Kurzweil’s singularity, nudging, engagement design and Zuboff’s surveillance capitalism extend the theme to technical objects and to the shaping of minds and habits.</p>\n            <h4>Synthesis: technocomplexity</h4>\n            <p>Cybernetics, paleoanthropology (tool, hand and cortex co-evolving), the extended mind, postphenomenology, Latour’s networks of actants and Hayles’s cognitive ecologies converge on a third view: technologies are neither neutral instruments nor autonomous realities but mediators that co-constitute humans and their worlds. In ethics this becomes attention to how design shapes behaviour; in politics, Winner’s claim that artefacts have politics and are a “second constitution” of society, together with participatory, community-centred and multispecies design.</p>\n            <blockquote class=\"summary-quote\">“Against Bacon’s technoinstrumentalist dream and Ellul’s technoautonomist nightmare, this third position suggests that technology should not dominate or serve to dominate humans and non-humans (old modern society and nature).”<cite>— p. 117</cite></blockquote>\n            <p>Democratic technopolitical forms would involve affected humans and non-humans in framing problems, choosing responses (which need not be technological), and in the design, deployment and evaluation of technologies, iteratively and at many scales, sometimes choosing small, slow or low tech and sometimes big, fast and high tech.</p>\n            <blockquote class=\"summary-quote\">“To sum up, the crucial form of autonomy in our technologically hypermediated world may be a recursive technopolitical autonomy that reflexively incorporates technocomplexity, taking the individual beyond itself, back to the ontotechnical and ecological constitution of its being, and forward into a personal and collective, ethical and political (careful, intersectional and mutispecific) participation in sociotechnical becomings.”<cite>— p. 118</cite></blockquote>"
 }

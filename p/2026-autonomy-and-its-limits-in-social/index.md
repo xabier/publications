@@ -6,9 +6,12 @@
 - **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 121-130
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9_12](https://doi.org/10.1007/978-3-032-05501-9_12)
+- **Language:** English
 - **Keywords:** Social-ecological systems, Earth limits, Gaia, Social-ecological outonomy
+- **Topics (this site’s classification):** Autonomy, Technopolitics & democracy
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-autonomy-and-its-limits-in-social/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-its-limits-in-social.pdf) · [HTML](https://publications.barandiaran.net/html/2026-autonomy-and-its-limits-in-social.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-its-limits-in-social.pdf) · [HTML](https://publications.barandiaran.net/html/2026-autonomy-and-its-limits-in-social.html) · [Markdown](https://publications.barandiaran.net/p/2026-autonomy-and-its-limits-in-social/fulltext.md)
 
 ## Abstract
 
@@ -51,5 +54,24 @@ Below the planet, everything lives outonomously, acknowledging and bringing fort
 
 Cabello, V., Merlo, A., Mancilla, M., Siqueiros, J. M., & Barandiaran, X. E. (2026). Autonomy and Its Limits in Social-Ecological Systems. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 121-130). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_12
 
-BibTeX: https://publications.barandiaran.net/citations/2026-autonomy-and-its-limits-in-social.bib · RIS: https://publications.barandiaran.net/citations/2026-autonomy-and-its-limits-in-social.ris
+```bibtex
+@incollection{cabello2026autonomy,
+  author = {Cabello, Violeta and Merlo, Alejandro and Mancilla, María and Siqueiros, Jesús M. and Barandiaran, Xabier E.},
+  editor = {Barandiaran, Xabier E. and Etxeberria, Arantza},
+  title = {Autonomy and Its Limits in Social-Ecological Systems},
+  year = {2026},
+  booktitle = {Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual},
+  pages = {121-130},
+  publisher = {Springer Nature Switzerland},
+  address = {Cham},
+  isbn = {978-3-032-05501-9},
+  doi = {10.1007/978-3-032-05501-9_12},
+  url = {https://doi.org/10.1007/978-3-032-05501-9_12},
+  langid = {english},
+  abstract = {Traditionally, autonomy has been perceived through the lens of individualism and internalism, a view increasingly challenged by contemporary philosophical approaches, as well as by the context of global sustainability. Environmental challenges underline the need to shift from Earth-imposed limits to social-ecological limitations to achieve autonomy, democracy, and sustainability. In the realm of sustainability sciences, the concept of social-ecological systems has been developed to explore the interdependencies between humans and their environments. Despite the significance of autonomy in discussions around sustainability, its exploration within this field remains limited. This chapter aims to discuss the potential contribution of the concept of outonomy for social-ecological systems and the planetary scale and, conversely, to open up the concept of autonomy to planetary-ecological dependencies.},
+  keywords = {Social-ecological systems, Earth limits, Gaia, Social-ecological outonomy}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2026-autonomy-and-its-limits-in-social.bib · RIS: https://publications.barandiaran.net/citations/2026-autonomy-and-its-limits-in-social.ris
 

@@ -5,7 +5,9 @@
 - **Type:** Book
 - **Publisher:** IAEN-CIESPAL, Quito, Ecuador
 - **URL:** http://book.floksociety.org/ec/
-- **Topics (assigned by the site; no author keywords):** Free software, Commons
+- **Language:** Spanish
+- **Topics (this site’s classification):** Free knowledge & commons
+- **Rights:** Copyleft
 - **Landing page:** https://publications.barandiaran.net/p/2015-buen-conocer-flok-society-modelos-sostenibles/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-buen-conocer-flok-society-modelos-sostenibles.pdf)
 
@@ -31,5 +33,19 @@ Entre otras funciones de edición he tenido el honor de ser coautor (junto a [Da
 
 Vila-Viñas, D., & Barandiaran, X. E. (Eds.) (2015). *Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador*. IAEN-CIESPAL. http://book.floksociety.org/ec/
 
-BibTeX: https://publications.barandiaran.net/citations/2015-buen-conocer-flok-society-modelos-sostenibles.bib · RIS: https://publications.barandiaran.net/citations/2015-buen-conocer-flok-society-modelos-sostenibles.ris
+```bibtex
+@book{vilavias2015buen,
+  author = {Vila-Viñas, David and Barandiaran, Xabier E.},
+  title = {Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador},
+  year = {2015},
+  publisher = {IAEN-CIESPAL},
+  address = {Quito, Ecuador},
+  isbn = {978-9978-55-123-3},
+  url = {http://book.floksociety.org/ec/},
+  langid = {spanish},
+  abstract = {Libro que recoge gran parte de los resultados del proyecto Buen Conocer / FLOK Society en Ecuador. Reúne unas 800 páginas, agrupadas en 12 documentos de políticas públicas y diseño de modelos sostenibles de producción y consumo, orientados a construir alternativas viables y democráticas fuera del modelo del capitalismo cognitivo y del formato de la propiedad intelectual, y a explorar la potencia del conocimiento libre, común y abierto como verdadero motor de una economía social. Es el resultado de la colaboración de cientos de personas. Publicado con copyleft, con capítulos descargables por separado y en varios formatos abiertos (HTML, PDF, ePub, ODT).}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2015-buen-conocer-flok-society-modelos-sostenibles.bib · RIS: https://publications.barandiaran.net/citations/2015-buen-conocer-flok-society-modelos-sostenibles.ris
 

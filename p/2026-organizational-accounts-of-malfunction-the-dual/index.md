@@ -5,11 +5,14 @@
 - **Type:** Journal Article
 - **Published in:** Biological Theory, 21(1), 51-69
 - **DOI:** [10.1007/s13752-025-00500-z](https://doi.org/10.1007/s13752-025-00500-z)
+- **Language:** English
 - **Keywords:** Autonomous organization, Dysfunction, Malfunction, Natural norms, Normative field, Normative function
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Neurodynamics
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [plain text](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/barandiaran-organizational-account-malfunction.m4a)
+- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4)
 
 ## Abstract
 
@@ -86,5 +89,23 @@ Norms can be understood as transcendental yet immanent — conditions of possibi
 
 Barandiaran, X. E. (2026). Organizational Accounts of Malfunction: The Dual-Order Approach and the Normative Field Alternative. *Biological Theory*, *21*(1), 51-69. https://doi.org/10.1007/s13752-025-00500-z
 
-BibTeX: https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.bib · RIS: https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.ris
+```bibtex
+@article{barandiaran2026organizational,
+  author = {Barandiaran, Xabier E.},
+  title = {Organizational Accounts of Malfunction: The Dual-Order Approach and the Normative Field Alternative},
+  year = {2026},
+  journal = {Biological Theory},
+  volume = {21},
+  number = {1},
+  pages = {51-69},
+  issn = {1555-5550},
+  doi = {10.1007/s13752-025-00500-z},
+  url = {https://doi.org/10.1007/s13752-025-00500-z},
+  langid = {english},
+  abstract = {The notion of malfunction is critical to biological explanation. It provides a test bed for the normative character of functional attribution. Theories of biological functioning must permit traits to operate but, at the same time, be judged as malfunctioning (in some naturalized, nonarbitrary sense). Whereas malfunctioning has attracted the most attention and discussion in evolutionary etiological approaches, in systemic and organizational theories it has been less discussed. The most influential of the organizational approaches (by Saborido, Moreno, and Mossio) takes a dual-order approach to malfunctions, as a set of functions that fit first-order constitutive norms but fail to obey second-order regulatory ones. We argue that this conception is unnecessarily complicated (malfunctions do not need to arise as a result of two conflicting orders of norms) and too narrow (it excludes canonical cases of malfunctioning). We provide an alternative organizational account grounded on viability theory. The dynamics of the traits that constitute an organism define the normative field of its viability space: sugar must be replaced at a certain rate, blood must be pumped at a certain pace, and so on. A trait operates normatively when its effects on the viability space correlate positively with the normative field. Three senses of dysfunctionality might be distinguished: subfunctional operations are those that positively correlate with the normative field but quantitatively fail to match the required speed; malfunctional operations are those that do not positively correlate with the normative field; and nonfunctional traits either don’t operate at all or operate with null effect on the normative field.},
+  keywords = {Autonomous organization, Dysfunction, Malfunction, Natural norms, Normative field, Normative function}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.bib · RIS: https://publications.barandiaran.net/citations/2026-organizational-accounts-of-malfunction-the-dual.ris
 

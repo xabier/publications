@@ -5,10 +5,13 @@
 - **Type:** Journal Article
 - **Published in:** Phenomenology and the Cognitive Sciences
 - **DOI:** [10.1007/s11097-026-10199-3](https://doi.org/10.1007/s11097-026-10199-3)
+- **Language:** English
 - **Keywords:** Behavioural norms, Teleology, Goal-directedness, Organizational biology, Teleosemantics, A-not-B error, Sensorimotor normativity
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Enactivism, Sensorimotor & habits
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b)
 
 ## Abstract
@@ -101,5 +104,20 @@ Infants making the A-not-B error behave teleologically but lack, in that context
 
 Barandiaran, X. E., & Rama, T. (2026). Sensorimotor teleology and goal-directedness. An organismic framework for normative behaviour. *Phenomenology and the Cognitive Sciences*. https://doi.org/10.1007/s11097-026-10199-3
 
-BibTeX: https://publications.barandiaran.net/citations/2026-sensorimotor-teleology-and-goal-directedness-an.bib · RIS: https://publications.barandiaran.net/citations/2026-sensorimotor-teleology-and-goal-directedness-an.ris
+```bibtex
+@article{barandiaran2026sensorimotor,
+  author = {Barandiaran, Xabier E. and Rama, Tiago},
+  title = {Sensorimotor teleology and goal-directedness. An organismic framework for normative behaviour},
+  year = {2026},
+  journal = {Phenomenology and the Cognitive Sciences},
+  issn = {1572-8676},
+  doi = {10.1007/s11097-026-10199-3},
+  url = {https://doi.org/10.1007/s11097-026-10199-3},
+  langid = {english},
+  abstract = {Teleosemantics explains meaning by appealing to the biological norms that make error possible, but most work in the field still anchors those norms in evolutionary “selected-effect” functions. We develop an organismic alternative grounded in the self-maintenance of autonomous systems. Elaborating upon and within sensorimotor theory and enactivism, we reconceptualise goals as higher order constraints (shaping transient attractors in a dynamic sensorimotor field) and show how they are nested into a heterarchy of means–end relations connecting the global self-maintenance of the identity of a sensorimotor organization with the most local sensorimotor coordinations. We then identify the minimal necessary requirements for genuine teleological behaviour: (1) Initiation that individuates an action in relation to a goal, (2) Modulatory execution that adaptively compensates perturbations or deploys alternative strategies in relation to the goal, and (3) Meaningful termination through successful acknowledgment and transition, goal-sensitive persistence, or coherent abandonment. We locate normativity and error in the dynamic presuppositions among sensorimotor schemes and goals: failure manifests as incoordination within, or across, goal branches. We finally illustrate our account with a detailed analysis of the well known A-not-B error in psychology, showing how infants meet our teleological criteria while revealing incoordination as tension breakdowns inside a heterarchy of goals and sensorimotor schemes. Teleological behaviour, therefore, is the management of tensions and dynamic presuppositions within the goal heterarchy, not a chain of mechanical causes, thus delivering a naturalised notion of purposiveness that opens up an alternative route to teleosemantics beyond evolutionary selection.},
+  keywords = {Behavioural norms, Teleology, Goal-directedness, Organizational biology, Teleosemantics, A-not-B error, Sensorimotor normativity}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2026-sensorimotor-teleology-and-goal-directedness-an.bib · RIS: https://publications.barandiaran.net/citations/2026-sensorimotor-teleology-and-goal-directedness-an.ris
 

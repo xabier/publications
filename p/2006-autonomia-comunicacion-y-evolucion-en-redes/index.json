@@ -1,6 +1,7 @@
 {
  "slug": "2006-autonomia-comunicacion-y-evolucion-en-redes",
  "id": "https://publications.barandiaran.net/p/2006-autonomia-comunicacion-y-evolucion-en-redes/",
+ "citekey": "barandiaran2006autonom",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Autonomía, Comunicación y Evolución en redes bacterianas y tecnológicas",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2006",
  "date": "2006",
+ "date_added": "2010-03-15",
+ "date_modified": "2026-12-04",
  "venue": "biTARTE",
  "series": "",
  "volume": "",
@@ -30,7 +33,7 @@
  "issn": "",
  "doi": "",
  "url": "",
- "language": "",
+ "language": "es",
  "abstract": "La estructura microcósmica del metabolismo y la comunicación en la biosfera (especialmente en relación a las redes bacterianas) ofrecen metáforas o herramientas conceptuales para entender los procesos autoorganizativos de las redes cooperativas en la tecnosfera. Partimos del análisis del origen y expresión mínima de la vida como fusión entre sistemas autónomos y estructuras formales (template). Esta fusión entre un sistema dinámico automantenido (autónomo) y estructuras moleculares recombinables da lugar al origen de la información en la naturaleza: la información genética. Si entendemos por comunicación la transmisión de información entre dos sistemas autónomos (capaces de interpretación), las redes bacterianas de transferencia genética horizontal constituyen el primer ejemplo de una red de comunicación global: un sistema de evolución abierta cooperativa responsable del mantenimiento de la mayor parte del ecosistema planetario y de la mayor red de innovación biotecnológica que conocemos. No es por tanto descabellado proyectar (de la biosfera a la tecnosfera) este marco teórico para reconceptualizar el desarrollo tecnológico humano y redescubrir la autonomía tecnológica, las comunidades de desarrollo de software libre y las redes electrónicas de intercambio de información como fundamentos de autoorganización social cooperativa.",
  "keywords": [
   "Transferencia genética horizontal",
@@ -44,7 +47,22 @@
   "Algoritmos genéticos",
   "Redes de innovación tecnológica"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "free-knowledge-commons",
+   "label": "Free knowledge & commons",
+   "url": "https://publications.barandiaran.net/?topic=free-knowledge-commons"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

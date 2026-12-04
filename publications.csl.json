@@ -3,6 +3,7 @@
   "id": "2026-a-critique-of-the-new-technopolitical",
   "type": "article",
   "title": "A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect",
+  "citation-key": "barandiaran2026critique",
   "author": [
    {
     "family": "Barandiaran",
@@ -37,6 +38,7 @@
   "id": "2026-incorporating-machine-others-an-enactive-exploration",
   "type": "article",
   "title": "Incorporating Machine-Others: An Enactive Exploration of Human-LLM Interactions",
+  "citation-key": "cuffari2026incorporating",
   "author": [
    {
     "family": "Cuffari",
@@ -64,12 +66,14 @@
   "DOI": "10.48550/arXiv.2610.39869",
   "URL": "http://arxiv.org/abs/2610.39869",
   "abstract": "New concepts based in interactional thinking are required to understand how humans are changed by relating to LLMs. Standard theories of technological impact upon users' autonomy are inadequate here, because this technology is capable of inducing linguistic interactions with humans in an unprecedented manner. Traditional theories of social cognition also fall short, because LLMs have neither autonomy nor minds nor sociality as such. And yet, humans interact, talk, and create with them. We base ourselves on enactive theory, particularly on the theory of Linguistic Bodies and recent developments of enactive accounts of AI, to explore how we make sense with machines. We argue that we incorporate machine-others in two ways: in the tool-like sense of incorporation as enabling particular skills, but also in the more linguistic and identity-tied sense of incorporating (and incarnating) LLMs' ways of languaging. However, LLMs are themselves excorporated and excarnated phantoms of our own languaging; we give a (machinic) body to our language. As such, we are not just incorporating machinic others; we are incorporating excorporated others. These conceptual advances draw a new map of our linguistic relation to LLMs, putting them in continuation with other forms of languaging involving other linguistic artifacts (e.g., religious books). We attend to some particular forms that this relation takes today, and how they may be impacting the autonomy and becoming of LLM-engaged humans. We introduce the idea of \"susceptive sense-making\" to characterize increased semiotic labour that is carried by the lack of friction that we sometimes encounter within these services.",
+  "language": "en",
   "keyword": "Susceptive sense-making, Incorporation, Incarnation, Excorporation, Excarnation, Autonomy, Linguistic bodies, LLMs"
  },
  {
   "id": "2026-sensorimotor-teleology-and-goal-directedness-an",
   "type": "article-journal",
   "title": "Sensorimotor teleology and goal-directedness. An organismic framework for normative behaviour",
+  "citation-key": "barandiaran2026sensorimotor",
   "author": [
    {
     "family": "Barandiaran",
@@ -101,6 +105,7 @@
   "id": "2026-organizational-accounts-of-malfunction-the-dual",
   "type": "article-journal",
   "title": "Organizational Accounts of Malfunction: The Dual-Order Approach and the Normative Field Alternative",
+  "citation-key": "barandiaran2026organizational",
   "author": [
    {
     "family": "Barandiaran",
@@ -131,6 +136,7 @@
   "id": "2026-sensorimotor-norms-and-social-norms-a",
   "type": "article-journal",
   "title": "Sensorimotor Norms and Social Norms: A Pluralistic Proposal",
+  "citation-key": "prokop2026sensorimotor",
   "author": [
    {
     "family": "Prokop",
@@ -162,6 +168,7 @@
   "id": "2026-outonomy-fleshing-out-the-concept-of",
   "type": "book",
   "title": "Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual",
+  "citation-key": "barandiaran2026outonomy",
   "editor": [
    {
     "family": "Barandiaran",
@@ -193,6 +200,7 @@
   "id": "2026-outonomy-the-very-idea",
   "type": "chapter",
   "title": "Outonomy, the Very Idea",
+  "citation-key": "barandiaran2026outonomyb",
   "author": [
    {
     "family": "Barandiaran",
@@ -235,6 +243,7 @@
   "id": "2026-autonomy-and-its-limits-in-social",
   "type": "chapter",
   "title": "Autonomy and Its Limits in Social-Ecological Systems",
+  "citation-key": "cabello2026autonomy",
   "author": [
    {
     "family": "Cabello",
@@ -289,6 +298,7 @@
   "id": "2026-autonomy-and-technology-from-instrumentalism-to",
   "type": "chapter",
   "title": "Autonomy and Technology: From Instrumentalism to Technocomplexity",
+  "citation-key": "callejalpez2026autonomy",
   "author": [
    {
     "family": "Calleja-López",
@@ -335,6 +345,7 @@
   "id": "2026-socialecological-affective-arrangements-mapping-with-a",
   "type": "article",
   "title": "Socialecological affective arrangements: mapping with a small sea of many seas",
+  "citation-key": "cabello2026socialecological",
   "author": [
    {
     "family": "Cabello",
@@ -342,7 +353,7 @@
    },
    {
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    },
    {
     "family": "Gonzalez-Mon",
@@ -354,7 +365,7 @@
    },
    {
     "family": "Siqueiros",
-    "given": "Jesús Mario"
+    "given": "Jesús M."
    },
    {
     "family": "Brugnach",
@@ -377,6 +388,7 @@
   "id": "2025-the-equilibration-of-technical-objects-uncovering",
   "type": "article-journal",
   "title": "The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement",
+  "citation-key": "prezverdugo2025equilibration",
   "author": [
    {
     "family": "Pérez-Verdugo",
@@ -408,6 +420,7 @@
   "id": "2025-transforming-agency-on-the-mode-of",
   "type": "article-journal",
   "title": "Transforming agency: On the mode of existence of large language models",
+  "citation-key": "barandiaran2025transforming",
   "author": [
    {
     "family": "Barandiaran",
@@ -439,6 +452,7 @@
   "id": "2025-attention-is-all-they-need-cognitive",
   "type": "article-journal",
   "title": "Attention is all they need: cognitive science and the (techno)political economy of attention in humans and machines",
+  "citation-key": "delatorre2025attention",
   "author": [
    {
     "family": "de la Torre",
@@ -474,6 +488,7 @@
   "id": "2025-generative-midtended-cognition-and-artificial-intelligence",
   "type": "article-journal",
   "title": "Generative midtended cognition and Artificial Intelligence: thinging with thinging things",
+  "citation-key": "barandiaran2025generative",
   "author": [
    {
     "family": "Barandiaran",
@@ -509,6 +524,7 @@
   "id": "2025-varieties-of-normativity-and-mental-health",
   "type": "article-journal",
   "title": "Varieties of normativity and mental health: an enactive approach",
+  "citation-key": "garca2025varieties",
   "author": [
    {
     "family": "García",
@@ -544,6 +560,7 @@
   "id": "2025-the-organismic-turn-teleosemantics-after-4e",
   "type": "chapter",
   "title": "The Organismic Turn. Teleosemantics after 4E",
+  "citation-key": "barandiaran2025organismic",
   "author": [
    {
     "family": "Barandiaran",
@@ -570,14 +587,17 @@
   "container-title": "Analytic Philosophy and 4E Cognition",
   "page": "143-159",
   "publisher": "Routledge",
+  "DOI": "10.4324/9781003649359-13",
   "URL": "https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama",
   "abstract": "This chapter calls for an “organismic” approach to teleosemantics, integrating insights from the 4E cognition paradigm (Embodied, Enactive, Extended, and Ecological) and deeply transforming one of the strongest naturalizing projects in analytic philosophy. Classical teleosemantics traditionally explains mental intentionality through evolutionary selection, positing that the function of cognitive states derive from historical adaptive advantages. However, this view faces challenges, including insufficient explanatory power regarding specific intentional properties and conflicts with contemporary biological theories that emphasize structural constraints and developmental processes over pure selection pressures. The proposed organismic turn shifts normativity from evolutionary history to current autonomous organization, particularly to sensorimotor dynamics in embodied organisms. Drawing on organizational biology and enactivism, we suggest that intentionality and normativity naturally emerge from the organization of a network of sensorimotor schemes. This perspective reframes intentional states as integral to the immediate, dynamic organization of an organism’s sensorimotor life, providing a grounding for cognitive normativity and teleology. Bringing together environmental (ecological) and agent-side (neurodynamic and musculoskeletal) support-structures for the enaction of sensorimotor schemes, makes possible to reconcile internalist theories of meaning (such as Conceptual Role Semantics and Semantic Networks) with teleosemantics. This connection provides a holistic, biologically plausible, foundation for the naturalization of meaning and intentionality in more traditional yet renewed analytic (and synthetic) terms.",
+  "language": "en",
   "keyword": "Organicism, 4E cognition, Autonomous systems, Sensorimotor organization, Normativity, Teleosemantics"
  },
  {
   "id": "2025-emergence-and-autonomous-agency",
   "type": "article-journal",
   "title": "Emergence and Autonomous Agency",
+  "citation-key": "barandiaran2025emergence",
   "author": [
    {
     "family": "Barandiaran",
@@ -606,6 +626,7 @@
   "id": "2024-thermina-a-minimal-model-of-autonomous",
   "type": "paper-conference",
   "title": "Thermina: A minimal model of autonomous agency from the lens of stochastic thermodynamics",
+  "citation-key": "aguilera2024thermina",
   "author": [
    {
     "family": "Aguilera",
@@ -627,14 +648,15 @@
   },
   "publisher": "MIT Press",
   "DOI": "10.1162/isal_a_00826",
-  "URL": "https://dx.doi.org/10.1162/isal_a_00826",
-  "abstract": "Abstract. We introduce a minimal model of a thermodynamic agent capable of maintaining far-from-equilibrium states by actively harvesting and storing free energy from its environment. Inspired by minimal models of autonomy like Bittorio (Varela et al., 1991), our agent —labelled Thermina—gives shape to a theoretical framework for studying the interplay between thermodynamics and autonomy. By analytically studying the nonequilibrium steady state of the system, we distinguish between regions of ‘autonomous’ states —sustaining themselves out-of-equilibrium by harvesting free energy from the environment— and regions of ‘non-autonomous’ states —close to thermodynamic equilibrium and with very low chances of gathering free energy. Furthermore, we inspect the adaptive mechanisms that allow an agent to regulate its interaction with the environment to robustly maintain its nonequilibrium state. Studying in detail the behaviour of the system, we aim to provide insights into the broader question of how thermodynamic processes contribute to the emergence and maintenance of complex, adaptive behaviour in natural and artificial systems.",
+  "URL": "https://doi.org/10.1162/isal_a_00826",
+  "abstract": "We introduce a minimal model of a thermodynamic agent capable of maintaining far-from-equilibrium states by actively harvesting and storing free energy from its environment. Inspired by minimal models of autonomy like Bittorio (Varela et al., 1991), our agent —labelled Thermina—gives shape to a theoretical framework for studying the interplay between thermodynamics and autonomy. By analytically studying the nonequilibrium steady state of the system, we distinguish between regions of ‘autonomous’ states —sustaining themselves out-of-equilibrium by harvesting free energy from the environment— and regions of ‘non-autonomous’ states —close to thermodynamic equilibrium and with very low chances of gathering free energy. Furthermore, we inspect the adaptive mechanisms that allow an agent to regulate its interaction with the environment to robustly maintain its nonequilibrium state. Studying in detail the behaviour of the system, we aim to provide insights into the broader question of how thermodynamic processes contribute to the emergence and maintenance of complex, adaptive behaviour in natural and artificial systems.",
   "language": "en"
  },
  {
   "id": "2024-beyond-fatalism-gaia-entropy-and-the",
   "type": "article-journal",
   "title": "Beyond fatalism: Gaia, entropy, and the autonomy of anthropogenic life on Earth",
+  "citation-key": "merlo2024beyond",
   "author": [
    {
     "family": "Merlo",
@@ -668,6 +690,7 @@
   "id": "2024-decidim-a-technopolitical-network-for-participatory",
   "type": "book",
   "title": "Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence",
+  "citation-key": "barandiaran2024decidim",
   "author": [
    {
     "family": "Barandiaran",
@@ -707,6 +730,7 @@
   "id": "2023-personal-autonomy-and-digital-technology-an",
   "type": "article-journal",
   "title": "Personal Autonomy and (Digital) Technology: An Enactive Sensorimotor Framework",
+  "citation-key": "prezverdugo2023personal",
   "author": [
    {
     "family": "Pérez-Verdugo",
@@ -740,11 +764,12 @@
  {
   "id": "2023-como-usar-decidim-guia-para-administraciones",
   "type": "document",
-  "title": "Cómo usar Decidim. Guía para administraciones públicas y grandes organizaciones.",
+  "title": "Cómo usar Decidim. Guía para administraciones públicas y grandes organizaciones",
+  "citation-key": "barandiaran2023usar",
   "author": [
    {
     "family": "Barandiaran",
-    "given": "Xabier E"
+    "given": "Xabier E."
    }
   ],
   "issued": {
@@ -757,12 +782,14 @@
   "publisher": "Decidim.org",
   "URL": "https://xabier.barandiaran.net/?p=2843",
   "abstract": "Este documento es un manual para aquellas organizaciones y administraciones públicas (ayuntamientos, gobiernos autonómicos y estatales, ministerios, etc.) que quieran ofrecer un servicio digital para la participación pública usando Decidim. La sociedad contemporánea está irreversiblemente atravesada por una red de servicios digitales o plataformas que reconfiguran el campo social. Las instituciones públicas y organizaciones sociales no son ajenas a este cambio pero generalmente no disponen de medios digitales propios. Existen, sin embargo, alternativas como Decidim que han permitido ya a más de 400 organizaciones en todo el mundo desplegar plataformas digitales capaces de articular la inteligencia colectiva de la ciudadanía en la producción de políticas públicas complejas. Decidim es toda una infraestructura digital libre, gratuita y abierta para la democracia participativa que permite desplegar una red social diseñada para desplegar procesos de participación, para estructurar y canalizar la actividad de diferentes órganos o asambleas, para realizar consultas, activar iniciativas ciudadanas o realizar grandes conferencias participativas. Este documento explica los elementos a tener en cuenta para contratar, configurar y poner en marcha un servicio digital para la democracia participativa a través de la plataforma Decidim. Explica su integración con otros servicios, así como recomendaciones de uso, despliegue y evaluación. Se detallan también una serie de principios tecnopolíticos que permiten diseñar mejor los procesos de participación, articular los órganos, y también hacer frente a los potenciales riesgos y explotar las oportunidades que ofrece Decidim dentro de las administraciones públicas.",
+  "language": "es",
   "keyword": "Decidim, Participación democrática, Servicios digitales, Configuración de plataforma, Procesos de participación, Tecnopolítica"
  },
  {
   "id": "2022-active-role-of-self-sustained-neural",
   "type": "article-journal",
   "title": "Active Role of Self-Sustained Neural Activity on Sensory Input Processing: A Minimal Theoretical Model",
+  "citation-key": "santos2022active",
   "author": [
    {
     "family": "Santos",
@@ -804,6 +831,7 @@
   "id": "2022-using-enactive-robotics-to-think-outside",
   "type": "article-journal",
   "title": "Using enactive robotics to think outside of the problem-solving box: How sensorimotor contingencies constrain the forms of emergent autononomous habits",
+  "citation-key": "egbert2022using",
   "author": [
    {
     "family": "Egbert",
@@ -825,15 +853,17 @@
   "volume": "16",
   "page": "1-23",
   "ISSN": "1662-5218",
-  "DOI": "https://doi.org/10.3389/fnbot.2022.847054",
+  "DOI": "10.3389/fnbot.2022.847054",
   "URL": "https://doi.org/10.3389/fnbot.2022.847054",
   "abstract": "We suggest that the influence of biology in ‘biologically inspired robotics’ can be embraced at a deeper level than is typical, if we adopt an enactive approach that moves the focus of interest from how problems are solved to how problems emerge in the first place. In addition to being inspired by mechanisms found in natural systems or by evolutionary design principles directed at solving problems posited by the environment, we can take inspiration from the precarious, self-maintaining organization of living systems to investigate forms of cognition that are also precarious and self-maintaining and that thus also, like life, have their own problems that must be be addressed if they are to persist. In this vein, we use a simulation to explore precarious, self-reinforcing sensorimotor habits as a building block for a robot's behavior. Our simulations of simple robots controlled by an Iterative Deformable Sensorimotor Medium demonstrate the spontaneous emergence of different habits, their re-enactment and the organization of an ecology of habits within each agent. The form of the emergent habits is constrained by the sensory modality of the robot such that habits formed under one modality (vision) are more similar to each other than they are to habits formed under another (audition). We discuss these results in the wider context of: (a) enactive approaches to life and mind, (b) sensorimotor contingency theory, (c) adaptationist vs. structuralist explanations in biology, and (d) the limits of functionalist problem-solving approaches to (artificial) intelligence.",
+  "language": "en",
   "keyword": "Enactive robotics, Sensorimotor contingencies, Problem-solving, Habits, IDSM, Sensorimotor autonomy"
  },
  {
   "id": "2020-measuring-autonomy-for-life-like-ai",
   "type": "paper-conference",
   "title": "Measuring Autonomy for Life-Like AI",
+  "citation-key": "vakhrameev2020measuring",
   "author": [
    {
     "family": "Vakhrameev",
@@ -849,7 +879,7 @@
    },
    {
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "issued": {
@@ -872,6 +902,7 @@
   "id": "2020-defining-collective-identities-in-technopolitical-interaction",
   "type": "article-journal",
   "title": "Defining Collective Identities in Technopolitical Interaction Networks",
+  "citation-key": "barandiaran2020defining",
   "author": [
    {
     "family": "Barandiaran",
@@ -907,6 +938,7 @@
   "id": "2020-autonomia-tecnopolitica-que-significa-y-porque",
   "type": "chapter",
   "title": "Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo",
+  "citation-key": "barandiaran2020autonom",
   "author": [
    {
     "family": "Barandiaran",
@@ -935,6 +967,7 @@
   "id": "2019-artificial-democratic-life-re-engineering-the",
   "type": "paper-conference",
   "title": "Artificial Democratic Life. Re-engineering the autonomy of the social, a research program",
+  "citation-key": "barandiaran2019artificial",
   "author": [
    {
     "family": "Barandiaran",
@@ -955,12 +988,14 @@
   "page": "11-12",
   "DOI": "10.1162/isal_a_00131",
   "URL": "https://www.mitpressjournals.org/doi/abs/10.1162/isal_a_00131",
-  "abstract": "By Artificial Democratic Life we mean the design and deployment of artificial (digital) infrastructures aimed at enhancing or improving social democratic life. Artificial Life, as a discipline and as a community, has much to contribute to the contemporary challenge of redesigning democracy in the network era, in understanding and designing democracy as a form of life: one that evolves into increasingly higher complexity and diversity while preserving homeostatic invariants and designing the infrastructures capable to resiliently enhance it. We identify some opportunities and specific challenges that can be faced using Alife simulation techniques and conceptual resources."
+  "abstract": "By Artificial Democratic Life we mean the design and deployment of artificial (digital) infrastructures aimed at enhancing or improving social democratic life. Artificial Life, as a discipline and as a community, has much to contribute to the contemporary challenge of redesigning democracy in the network era, in understanding and designing democracy as a form of life: one that evolves into increasingly higher complexity and diversity while preserving homeostatic invariants and designing the infrastructures capable to resiliently enhance it. We identify some opportunities and specific challenges that can be faced using Alife simulation techniques and conceptual resources.",
+  "language": "en"
  },
  {
   "id": "2019-towards-modelling-social-habits-an-organismically",
   "type": "paper-conference",
   "title": "Towards modelling social habits: an organismically inspired evolutionary robotics approach",
+  "citation-key": "bedia2019towards",
   "author": [
    {
     "family": "Bedia",
@@ -1016,13 +1051,14 @@
   "ISBN": "10.1162/isal_a_00185",
   "DOI": "10.1162/isal_a_00185",
   "URL": "https://direct.mit.edu/isal/proceedings-abstract/isal2019/31/341/99197",
-  "abstract": "Abstract. There has been a revival of the notion of habit in the embodied and situated cognitive sciences. A habit can be understood as ‘a self-sustaining pattern of sensorimotor coordination that is formed when the stability of a particular mode of sensorimotor engagement is dynamically coupled with the stability of the mechanisms generating it’ (Barandiaran, 2008, p. 281). This view has inspired models of biologically-inspired homeostatic agents capable of establishing their own habits (Di Paolo and Iizuka, 2008). Despite recent achievements in this field, there is little written about how social habits can be established from this modelling perspective. We hypothesize that, when the stability of internal behavioural mechanisms is coupled to the stability of a behaviour and other agents are present during this behaviour, a social interdependence of behaviour takes place: a social habit is established. We provide evidence for our hypothesis with an evolutionary robotics simulation model of homeostatic plasticity in a phototactic behaviour. Agents evolved to couple internal homeostasis to behavioural fitness display social interdependencies in their behaviour. The social habit of these agents was not interrupted when blindness to phototactic stimuli was introduced as long as social perception remained active. This did not happen when internal homeostasis was not coupled to the fitness of the agent. The results allow us to propose a possible conjecture about the character of social habits and to offer a potential theoretical framework to understand how habits develop from neurodynamics to the level of social interaction.",
+  "abstract": "There has been a revival of the notion of habit in the embodied and situated cognitive sciences. A habit can be understood as ‘a self-sustaining pattern of sensorimotor coordination that is formed when the stability of a particular mode of sensorimotor engagement is dynamically coupled with the stability of the mechanisms generating it’ (Barandiaran, 2008, p. 281). This view has inspired models of biologically-inspired homeostatic agents capable of establishing their own habits (Di Paolo and Iizuka, 2008). Despite recent achievements in this field, there is little written about how social habits can be established from this modelling perspective. We hypothesize that, when the stability of internal behavioural mechanisms is coupled to the stability of a behaviour and other agents are present during this behaviour, a social interdependence of behaviour takes place: a social habit is established. We provide evidence for our hypothesis with an evolutionary robotics simulation model of homeostatic plasticity in a phototactic behaviour. Agents evolved to couple internal homeostasis to behavioural fitness display social interdependencies in their behaviour. The social habit of these agents was not interrupted when blindness to phototactic stimuli was introduced as long as social perception remained active. This did not happen when internal homeostasis was not coupled to the fitness of the agent. The results allow us to propose a possible conjecture about the character of social habits and to offer a potential theoretical framework to understand how habits develop from neurodynamics to the level of social interaction.",
   "language": "en"
  },
  {
   "id": "2019-tecnopolitica-municipalismo-y-radicalizacion-democratica",
   "type": "chapter",
-  "title": "Tecnopolítica, municipalismo y radicalización democrática.",
+  "title": "Tecnopolítica, municipalismo y radicalización democrática",
+  "citation-key": "barandiaran2019tecnopol",
   "author": [
    {
     "family": "Barandiaran",
@@ -1055,12 +1091,14 @@
   "publisher": "Icaria",
   "publisher-place": "Barcelona",
   "ISBN": "978-84-9888-906-2",
-  "URL": "http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf"
+  "URL": "http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf",
+  "language": "es"
  },
  {
   "id": "2019-decidim-political-and-technopolitical-networks-for",
   "type": "document",
   "title": "Decidim: political and technopolitical networks for participatory democracy. White Paper",
+  "citation-key": "barandiaran2019decidim",
   "author": [
    {
     "family": "Barandiaran",
@@ -1088,12 +1126,14 @@
   },
   "publisher": "Decidim.org (Ajuntament de Barcelona)",
   "URL": "https://docs.decidim.org/whitepaper/en/doc-info/",
-  "abstract": "Decidim [http://decidim.org], from the Catalan for \"let’s decide\" or “we decide”, is a digital infrastructure for participatory democracy, built entirely and collaboratively as free software. More specifically, Decidim is a web environment (a framework) produced in Ruby on Rails (a programming language) that allows anybody to create and configure a website platform, to be used in the form of a political network for democratic participation. The platform allows any organization (local city council, association, university, NGO, neighbourhood or cooperative) to create mass processes for strategic planning, participatory budgeting, collaborative design for regulations, urban spaces and election processes. It also makes possible to connect traditional in-person democratic meetings (assemblies, council meetings, etc.) with the digital world: sending meeting invites, managing registrations, streaming content, facilitating the publication of meeting minutes, etc. In addition, Decidim enables the structuring of government bodies or assemblies (councils, boards, working groups), the convening of consultations, referendums or channelling citizen or member initiatives to trigger different decision making processes. However, the Decidim project is much more than its technological features. Decidim is in itself a sort of crossroad of the various dimensions of networked democracy and society, a detailed practical map of their complexities and conflicts. We distinguish three general planes or dimensions of the project: the political (focused on the democratic model that Decidim promotes and its impact on public policies and organizations), the technopolitical (focused on how the platform is designed, the mechanisms it embodies, and the way in which it is democratically designed), and the technical (focused on the conditions of production, operation and success of the project: the factory, collaborative mechanisms, licenses, etc.)."
+  "abstract": "Decidim [http://decidim.org], from the Catalan for \"let’s decide\" or “we decide”, is a digital infrastructure for participatory democracy, built entirely and collaboratively as free software. More specifically, Decidim is a web environment (a framework) produced in Ruby on Rails (a programming language) that allows anybody to create and configure a website platform, to be used in the form of a political network for democratic participation. The platform allows any organization (local city council, association, university, NGO, neighbourhood or cooperative) to create mass processes for strategic planning, participatory budgeting, collaborative design for regulations, urban spaces and election processes. It also makes possible to connect traditional in-person democratic meetings (assemblies, council meetings, etc.) with the digital world: sending meeting invites, managing registrations, streaming content, facilitating the publication of meeting minutes, etc. In addition, Decidim enables the structuring of government bodies or assemblies (councils, boards, working groups), the convening of consultations, referendums or channelling citizen or member initiatives to trigger different decision making processes. However, the Decidim project is much more than its technological features. Decidim is in itself a sort of crossroad of the various dimensions of networked democracy and society, a detailed practical map of their complexities and conflicts. We distinguish three general planes or dimensions of the project: the political (focused on the democratic model that Decidim promotes and its impact on public policies and organizations), the technopolitical (focused on how the platform is designed, the mechanisms it embodies, and the way in which it is democratically designed), and the technical (focused on the conditions of production, operation and success of the project: the factory, collaborative mechanisms, licenses, etc.).",
+  "language": "en"
  },
  {
   "id": "2018-dalle-reti-sociali-alle-reti-tecno",
   "type": "chapter",
   "title": "Dalle reti sociali alle reti (tecno)politiche",
+  "citation-key": "callejalpez2018dalle",
   "author": [
    {
     "family": "Calleja-López",
@@ -1135,6 +1175,7 @@
   "id": "2017-deliberative-platform-design-the-case-study",
   "type": "paper-conference",
   "title": "Deliberative Platform Design: The Case Study of the Online Discussions in Decidim Barcelona",
+  "citation-key": "aragn2017deliberative",
   "author": [
    {
     "family": "Aragón",
@@ -1186,63 +1227,10 @@
   "keyword": "Human computer interfaces, Online deliberation, Civic participation, Technopolitics, Online discussions, Discussion threads"
  },
  {
-  "id": "2017-funcionalidades-y-caracteristicas-de-decidim",
-  "type": "report",
-  "title": "Funcionalidades y características de Decidim",
-  "author": [
-   {
-    "family": "Barandiaran",
-    "given": "Xabier E."
-   },
-   {
-    "family": "Romero",
-    "given": "Carol"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2017,
-     9,
-     4
-    ]
-   ]
-  },
-  "publisher": "Decidim.org (Ajuntament de Barcelona)",
-  "URL": "https://decidim.org/pdf/features-roadmap-es.pdf",
-  "abstract": "Decidim [https://decidim.org] es una infraestructura digital para la democracia participativa basada en software libre (Ruby on Rails), que facilita la creación de portales de participación ciudadana. Las personas usuarias de la plataforma (participantes) interactúan a través de los mecanismos de participación llamados componentes que ofrecen funcionalidades específicas para diferentes espacios de participación. Es decir, los espacios de participación como las Iniciativas, las Asambleas, los Procesos o las Consultas disponen de componentes que se combinan como mecanismos de participación. Entre los componentes más destacados están los encuentros presenciales, las encuestas, las propuestas, las votaciones, el seguimiento de resultados y los comentarios. Por ejemplo, un proceso de participación específico como la elaboración de presupuestos participativos, puede combinar, en sus diferentes fases, varios componentes para: convocar y registrar los resultados de encuentros presenciales con la ciudadanía, realizar una encuesta, hacer propuestas,y en las fases finales del proceso, hacer una votación para decidir sobre los proyectos con un sistema de gasto del presupuesto (siempre después de un periodo de comentarios y debates), realizar una encuesta de evaluación y, finalmente, un seguimiento de la ejecución de los proyectos escogidos."
- },
- {
-  "id": "2017-decidim-s-functionalities-and-features-roadmap",
-  "type": "report",
-  "title": "Decidim's functionalities and features. Roadmap 2017-2018",
-  "author": [
-   {
-    "family": "Barandiaran",
-    "given": "Xabier E."
-   },
-   {
-    "family": "Romero",
-    "given": "Carol"
-   }
-  ],
-  "issued": {
-   "date-parts": [
-    [
-     2017,
-     9,
-     4
-    ]
-   ]
-  },
-  "publisher": "Decidim.org (Ajuntament de Barcelona)",
-  "URL": "https://decidim.org/pdf/features-roadmap-en.pdf",
-  "abstract": "Decidim [https://decidim.org] is a digital infrastructure for participatory democracy written on free software (Ruby on Rails), which enables the creation of citizen participation portals. Users of the platform (participants) interact through participatory mechanisms known as components which provide specific functions for the various participatory spaces. In other words, participatory spaces such as Initiatives, Assemblies, Processes and Consultations have components at their disposal which work together as participatory mechanisms. The more notable components include in-person meetings, surveys, proposals, votes, results monitoring and comments. For example, the various stages of a specific participatory process, such as the preparation of participatory budgets, can incorporate various components to: convene and capture the results of in-person meetings with citizens, conduct a survey, make proposals and, during the final stages of the process, hold a vote to decide on the projects with a budget expenditure system (always after a period for commentary and debate), conduct an assessment survey and, finally, monitor the implementation of the projects selected."
- },
- {
   "id": "2017-autonomy-and-enactivism-towards-a-theory",
   "type": "article-journal",
   "title": "Autonomy and Enactivism: Towards a Theory of Sensorimotor Autonomous Agency",
+  "citation-key": "barandiaran2017autonomy",
   "author": [
    {
     "family": "Barandiaran",
@@ -1271,7 +1259,8 @@
  {
   "id": "2017-sensorimotor-life-an-enactive-proposal",
   "type": "book",
-  "title": "Sensorimotor Life: an enactive proposal",
+  "title": "Sensorimotor Life: An Enactive Proposal",
+  "citation-key": "dipaolo2017sensorimotor",
   "author": [
    {
     "family": "Di Paolo",
@@ -1297,6 +1286,7 @@
   },
   "publisher": "Oxford University Press",
   "ISBN": "978-0-19-109047-9",
+  "DOI": "10.1093/acprof:oso/9780198786849.001.0001",
   "URL": "https://doi.org/10.1093/acprof:oso/9780198786849.001.0001",
   "abstract": "How accurate is the picture of the human mind that has emerged from studies in neuroscience, psychology, and cognitive science? Anybody with an interest in how minds work - how we learn about the world and how we remember people and events - may feel dissatisfied with the answers contemporary science has to offer. Sensorimotor Life draws on current theoretical developments in the enactive approach to life and mind. It examines and expands the premises of the sciences of the human mind, while developing an alternative picture closer to people's daily experiences. Enactive ideas are applied and extended, providing a theoretically rich, naturalistic account of meaning and agency. The book includes a dynamical systems description of different types of sensorimotor regularities or sensorimotor contingencies; a dynamical interpretation of Piaget's theory of equilibration to ground the concept of sensorimotor mastery; and a theory of agency as organized networks of sensorimotor schemes, as well as its implicatons for embodied subjectivity. Written for students and researchers of cognitive science, the authors offer a fuller view of the mind, a view better attuned to the experiences of people who live, work, love, struggle, and age, thrown into a world of meaningful relations they help create. Additionally, the book is of interest to neuroscientists, psychiatrists, and philosophers of science.",
   "language": "en"
@@ -1305,6 +1295,7 @@
   "id": "2017-sensorimotor-agency",
   "type": "chapter",
   "title": "Sensorimotor Agency",
+  "citation-key": "dipaolo2017sensorimotorb",
   "author": [
    {
     "family": "Di Paolo",
@@ -1328,7 +1319,7 @@
     ]
    ]
   },
-  "container-title": "Sensorimotor Life: An enactive proposal",
+  "container-title": "Sensorimotor Life: An Enactive Proposal",
   "page": "141-181",
   "publisher": "Oxford University Press",
   "ISBN": "978-0-19-109047-9",
@@ -1340,6 +1331,7 @@
   "id": "2017-virtual-actions-and-abstract-attitudes-chapter",
   "type": "chapter",
   "title": "Virtual actions and abstract attitudes (Chapter 7)",
+  "citation-key": "dipaolo2017virtual",
   "author": [
    {
     "family": "Di Paolo",
@@ -1363,7 +1355,7 @@
     ]
    ]
   },
-  "container-title": "Sensorimotor Life: an enactive proposal",
+  "container-title": "Sensorimotor Life: An Enactive Proposal",
   "publisher": "Oxford University Press",
   "ISBN": "978-0-19-109047-9",
   "URL": "https://doi.org/10.1093/acprof:oso/9780198786849.001.0001",
@@ -1371,9 +1363,68 @@
   "language": "en"
  },
  {
+  "id": "2017-funcionalidades-y-caracteristicas-de-decidim",
+  "type": "report",
+  "title": "Funcionalidades y características de Decidim",
+  "citation-key": "barandiaran2017funcionalidades",
+  "author": [
+   {
+    "family": "Barandiaran",
+    "given": "Xabier E."
+   },
+   {
+    "family": "Romero",
+    "given": "Carol"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     4,
+     9
+    ]
+   ]
+  },
+  "publisher": "Decidim.org (Ajuntament de Barcelona)",
+  "URL": "https://decidim.org/pdf/features-roadmap-es.pdf",
+  "abstract": "Decidim [https://decidim.org] es una infraestructura digital para la democracia participativa basada en software libre (Ruby on Rails), que facilita la creación de portales de participación ciudadana. Las personas usuarias de la plataforma (participantes) interactúan a través de los mecanismos de participación llamados componentes que ofrecen funcionalidades específicas para diferentes espacios de participación. Es decir, los espacios de participación como las Iniciativas, las Asambleas, los Procesos o las Consultas disponen de componentes que se combinan como mecanismos de participación. Entre los componentes más destacados están los encuentros presenciales, las encuestas, las propuestas, las votaciones, el seguimiento de resultados y los comentarios. Por ejemplo, un proceso de participación específico como la elaboración de presupuestos participativos, puede combinar, en sus diferentes fases, varios componentes para: convocar y registrar los resultados de encuentros presenciales con la ciudadanía, realizar una encuesta, hacer propuestas,y en las fases finales del proceso, hacer una votación para decidir sobre los proyectos con un sistema de gasto del presupuesto (siempre después de un periodo de comentarios y debates), realizar una encuesta de evaluación y, finalmente, un seguimiento de la ejecución de los proyectos escogidos.",
+  "language": "es"
+ },
+ {
+  "id": "2017-decidim-s-functionalities-and-features-roadmap",
+  "type": "report",
+  "title": "Decidim's functionalities and features. Roadmap 2017-2018",
+  "citation-key": "barandiaran2017decidim",
+  "author": [
+   {
+    "family": "Barandiaran",
+    "given": "Xabier E."
+   },
+   {
+    "family": "Romero",
+    "given": "Carol"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2017,
+     4,
+     9
+    ]
+   ]
+  },
+  "publisher": "Decidim.org (Ajuntament de Barcelona)",
+  "URL": "https://decidim.org/pdf/features-roadmap-en.pdf",
+  "abstract": "Decidim [https://decidim.org] is a digital infrastructure for participatory democracy written on free software (Ruby on Rails), which enables the creation of citizen participation portals. Users of the platform (participants) interact through participatory mechanisms known as components which provide specific functions for the various participatory spaces. In other words, participatory spaces such as Initiatives, Assemblies, Processes and Consultations have components at their disposal which work together as participatory mechanisms. The more notable components include in-person meetings, surveys, proposals, votes, results monitoring and comments. For example, the various stages of a specific participatory process, such as the preparation of participatory budgets, can incorporate various components to: convene and capture the results of in-person meetings with citizens, conduct a survey, make proposals and, during the final stages of the process, hold a vote to decide on the projects with a budget expenditure system (always after a period for commentary and debate), conduct an assessment survey and, finally, monitor the implementation of the projects selected.",
+  "language": "en"
+ },
+ {
   "id": "2017-decidim-redes-politicas-y-tecnopoliticas-para",
   "type": "article-journal",
-  "title": "Decidim: redes políticas y tecnopolíticas para la democracia participativa.",
+  "title": "Decidim: redes políticas y tecnopolíticas para la democracia participativa",
+  "citation-key": "barandiaran2017decidimb",
   "author": [
    {
     "family": "Barandiaran",
@@ -1411,18 +1462,20 @@
     ]
    ]
   },
-  "container-title": "Recerca. Revista de pensament i anàlisi.",
+  "container-title": "Recerca. Revista de pensament i anàlisi",
   "volume": "21",
   "page": "137-150",
   "ISSN": "2254-4135",
   "DOI": "10.6035/Recerca.2017.21.8",
   "URL": "http://www.e-revistes.uji.es/index.php/recerca/article/view/2575",
-  "abstract": "Decidim es una plataforma digital de democracia participativa desarrollada por el Ajuntament de Barcelona. Decidim es, además, un proyecto tecnopolítico que implica multitud de códigos más allá del informático. Distinguimos tres planos analíticos que sirven para conceptualizar de forma holística y sistemática el proyecto Decidim: un plano político, uno tecnopolítico, y un plano técnico. Decidim emerge como ejemplo de lo que denominamos “redes políticas” caracterizadas, frente a las “redes sociales”, por hacer del vínculo político y la construcción de inteligencia y voluntad colectivas el centro de su diseño y estructura. A su vez, la comunidad y los espacios “Metadecidim” operan como dispositivos para la democratización del software de Decidim y de la democracia en red en un sentido más amplio, constituyendo “redes tecnopolíticas”. Estas redes de nueva generación hacen de la plataforma una infraestructura público-común (financiada con dinero público y co-diseñada con la ciudadanía), abierta y libre para la democracia participativa, un proyecto que aspira a servir de dispositivo y modelo para la transformación política en un periodo de crisis de la hegemonía neoliberal."
+  "abstract": "Decidim es una plataforma digital de democracia participativa desarrollada por el Ajuntament de Barcelona. Decidim es, además, un proyecto tecnopolítico que implica multitud de códigos más allá del informático. Distinguimos tres planos analíticos que sirven para conceptualizar de forma holística y sistemática el proyecto Decidim: un plano político, uno tecnopolítico, y un plano técnico. Decidim emerge como ejemplo de lo que denominamos “redes políticas” caracterizadas, frente a las “redes sociales”, por hacer del vínculo político y la construcción de inteligencia y voluntad colectivas el centro de su diseño y estructura. A su vez, la comunidad y los espacios “Metadecidim” operan como dispositivos para la democratización del software de Decidim y de la democracia en red en un sentido más amplio, constituyendo “redes tecnopolíticas”. Estas redes de nueva generación hacen de la plataforma una infraestructura público-común (financiada con dinero público y co-diseñada con la ciudadanía), abierta y libre para la democracia participativa, un proyecto que aspira a servir de dispositivo y modelo para la transformación política en un periodo de crisis de la hegemonía neoliberal.",
+  "language": "es"
  },
  {
   "id": "2017-guia-sobre-sobirania-tecnologica-a-l",
   "type": "document",
   "title": "Guia sobre sobirania tecnològica a l'Ajuntament de Barcelona",
+  "citation-key": "ruiz2017guia",
   "author": [
    {
     "family": "Ruiz",
@@ -1473,12 +1526,14 @@
    ]
   },
   "publisher": "Ajuntament de Barcelona",
-  "URL": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf"
+  "URL": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf",
+  "language": "ca"
  },
  {
   "id": "2017-guia-de-compra-publica-de-tic",
   "type": "document",
   "title": "Guia de compra pública de TIC de l'Ajuntament de Barcelona",
+  "citation-key": "ruiz2017guiab",
   "author": [
    {
     "family": "Ruiz",
@@ -1529,12 +1584,14 @@
    ]
   },
   "publisher": "Ajuntament de Barcelona",
-  "URL": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106505/1/guia_compra_publica_tic.pdf.pdf"
+  "URL": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106505/1/guia_compra_publica_tic.pdf.pdf",
+  "language": "ca"
  },
  {
   "id": "2017-framework-for-democratic-governance-of-distributed",
   "type": "report",
   "title": "Framework for democratic governance of distributed architectures: DEcentralised Citizens Owned Data Ecosystem",
+  "citation-key": "callejalopez2017framework",
   "author": [
    {
     "family": "Calleja-Lopez",
@@ -1546,7 +1603,7 @@
    },
    {
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    }
   ],
   "issued": {
@@ -1558,12 +1615,14 @@
   },
   "publisher": "DECODE",
   "URL": "https://openaccess.uoc.edu/handle/10609/100368",
-  "abstract": "The DECODE (DEcentralized Citizen Owned Data Ecosystems) project turns around three key realities at the core of the current data economy: technological infrastructures (software and hardware), data, and social actors. It proposes a model of data ecosystems where, in opposition to the current data economy, citizens (both individually and collectively) own, govern, and make the most of their data1. In this deliverable we carry on two main tasks. Firstly and more importantly, we outline a preliminary framework for the democratic governance of distributed ledger technologies (or blockchains) such as DECODE. Otherwise, we focus upon the connection between social actors and DECODE technology, attending primarily to software. We leave the systematic consideration of the democratic governance of data for a later work (D2.5). Secondly, we look at some of the impacts that DECODE technology (specifically, in connection with the Decidim digital platform for participatory democracy) may have upon democratic governance in the network society."
+  "abstract": "The DECODE (DEcentralized Citizen Owned Data Ecosystems) project turns around three key realities at the core of the current data economy: technological infrastructures (software and hardware), data, and social actors. It proposes a model of data ecosystems where, in opposition to the current data economy, citizens (both individually and collectively) own, govern, and make the most of their data1. In this deliverable we carry on two main tasks. Firstly and more importantly, we outline a preliminary framework for the democratic governance of distributed ledger technologies (or blockchains) such as DECODE. Otherwise, we focus upon the connection between social actors and DECODE technology, attending primarily to software. We leave the systematic consideration of the democratic governance of data for a later work (D2.5). Secondly, we look at some of the impacts that DECODE technology (specifically, in connection with the Decidim digital platform for participatory democracy) may have upon democratic governance in the network society.",
+  "language": "en"
  },
  {
   "id": "2016-plan-de-desarrollo-decidim-barcelona",
   "type": "report",
   "title": "Plan de desarrollo Decidim Barcelona",
+  "citation-key": "barandiaran2016plan",
   "author": [
    {
     "family": "Barandiaran",
@@ -1602,6 +1661,7 @@
   "id": "2016-extended-neural-metastability-in-an-embodied",
   "type": "article-journal",
   "title": "Extended Neural Metastability in an Embodied Model of Sensorimotor Coupling",
+  "citation-key": "aguilera2016extended",
   "author": [
    {
     "family": "Aguilera",
@@ -1636,6 +1696,7 @@
   "id": "2015-multitudinous-identities-a-qualitative-and-network",
   "type": "article-journal",
   "title": "Multitudinous identities: a qualitative and network analysis of the 15M collective identity",
+  "citation-key": "monterde2015multitudinous",
   "author": [
    {
     "family": "Monterde",
@@ -1682,6 +1743,7 @@
   "id": "2015-self-organized-criticality-plasticity-and-sensorimotor",
   "type": "article-journal",
   "title": "Self-Organized Criticality, Plasticity and Sensorimotor Coupling. Explorations with a Neurorobotic Model in a Behavioural Preference Task",
+  "citation-key": "aguilera2015self",
   "author": [
    {
     "family": "Aguilera",
@@ -1723,7 +1785,8 @@
  {
   "id": "2015-neurociencia-y-tecnopolitica-hacia-un-marco",
   "type": "chapter",
-  "title": "Neurociencia y tecnopolítica:  hacia un marco analógico para comprender la mente colectiva del 15M",
+  "title": "Neurociencia y tecnopolítica: hacia un marco analógico para comprender la mente colectiva del 15M",
+  "citation-key": "barandiaran2015neurociencia",
   "author": [
    {
     "family": "Barandiaran",
@@ -1747,15 +1810,17 @@
     ]
    ]
   },
-  "container-title": "Tecnopolítica y 15M. La potencia de las multitudes conectadas.",
+  "container-title": "Tecnopolítica y 15M. La potencia de las multitudes conectadas",
   "page": "163-211",
   "publisher": "Editorial UOC",
-  "publisher-place": "Barcelona"
+  "publisher-place": "Barcelona",
+  "language": "es"
  },
  {
   "id": "2015-buen-conocer-flok-society-modelos-sostenibles",
   "type": "book",
   "title": "Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador",
+  "citation-key": "vilavias2015buen",
   "editor": [
    {
     "family": "Vila-Viñas",
@@ -1777,12 +1842,14 @@
   "publisher-place": "Quito, Ecuador",
   "ISBN": "978-9978-55-123-3",
   "URL": "http://book.floksociety.org/ec/",
-  "abstract": "Libro que recoge gran parte de los resultados del proyecto Buen Conocer / FLOK Society en Ecuador. Reúne unas 800 páginas, agrupadas en 12 documentos de políticas públicas y diseño de modelos sostenibles de producción y consumo, orientados a construir alternativas viables y democráticas fuera del modelo del capitalismo cognitivo y del formato de la propiedad intelectual, y a explorar la potencia del conocimiento libre, común y abierto como verdadero motor de una economía social. Es el resultado de la colaboración de cientos de personas. Publicado con copyleft, con capítulos descargables por separado y en varios formatos abiertos (HTML, PDF, ePub, ODT)."
+  "abstract": "Libro que recoge gran parte de los resultados del proyecto Buen Conocer / FLOK Society en Ecuador. Reúne unas 800 páginas, agrupadas en 12 documentos de políticas públicas y diseño de modelos sostenibles de producción y consumo, orientados a construir alternativas viables y democráticas fuera del modelo del capitalismo cognitivo y del formato de la propiedad intelectual, y a explorar la potencia del conocimiento libre, común y abierto como verdadero motor de una economía social. Es el resultado de la colaboración de cientos de personas. Publicado con copyleft, con capítulos descargables por separado y en varios formatos abiertos (HTML, PDF, ePub, ODT).",
+  "language": "es"
  },
  {
   "id": "2015-el-proceso-buen-conocer-flok-society",
   "type": "chapter",
   "title": "El proceso Buen Conocer / FLOK Society",
+  "citation-key": "barandiaran2015proceso",
   "author": [
    {
     "family": "Barandiaran",
@@ -1820,12 +1887,14 @@
   "publisher-place": "Quito, Ecuador",
   "ISBN": "978-9978-55-123-3",
   "abstract": "El presente documento expone el proceso-red de investigación-acción Buen Conocer / FLOK Society, contrastando sus objetivos iniciales y diseño metodológico-político con un conjunto de indicadores de resultados finales. En particular, se destacan las innovaciones introducidas en cuanto al proceso de investigación abierta, en lo relativo a las licencias de sus productos pero también al carácter libre de sus infraestructuras técnicas, herramientas de investigación y métodos organizativos. Por otro lado, se incide en la combinación de distintos actores (expertos nacionales e internacionales, activistas sociales y representantes de instituciones públicas) dentro de una dinámica colaborativa de análisis crítico del capitalismo cognitivo, de integración de modelos alternativos sostenibles y de enunciación de recomendaciones de política pública en distintas áreas estratégicas para la transición hacia una economía social del conocimiento común y abierto.",
+  "language": "es",
   "keyword": "Metodología, Diseño participativo, Cooperación, Diseño de políticas públicas, Investigación-acción participativa, FLOK, Conocimiento libre, Copyleft, Economía social del conocimiento común y abierto"
  },
  {
   "id": "2015-ciencia-investigacion-colaborativa-participativa-y-abierta",
   "type": "chapter",
-  "title": "Ciencia: Investigación colaborativa, participativa y abierta.",
+  "title": "Ciencia: Investigación colaborativa, participativa y abierta",
+  "citation-key": "barandiaran2015ciencia",
   "author": [
    {
     "family": "Barandiaran",
@@ -1864,12 +1933,14 @@
   "ISBN": "978-9978-55-123-3",
   "URL": "http://book.floksociety.org/ec/1/1-2-ciencia-investigacion-colaborativa-participativa-y-abierta/",
   "abstract": "el desarrollo de políticas públicas sobre la investigación científica es clave hoy día para el desarrollo social y económico. Los modelos del capitalismo cognitivo han cercado los comunes de la ciencia (incluidos sus resultados, las infraestructuras de desarrollo y gran parte de su organización), dentro de una serie de estrictas barreras legales y tecnológicas. Esto ralentiza el desarrollo científico generando beneficios extraordinarios a un pequeño número de corporaciones e instituciones privadas. Sin embargo, modelos alternativos de publicación científica, de participación ciudadana, así como de infraestructuras de colaboración y organización de la investigación comienzan a abrirse camino a escala global, desafiando los presupuestos capitalistas de la producción y gestión del conocimiento. Bajo las etiquetas de Open Science (Ciencia Abierta), Science 2.0 (Ciencia 2.0), e-Science (e-Ciencia) o Science Commons (Procomún Científico), está teniendo lugar una masiva transformación de los procesos científicos, incluyendo el acceso abierto a las publicaciones y datos científicos (donde la disposición, reutilización y distribución queda garantizada, sin barreras técnicas, legales o económicas), junto al desarrollo de infraestructuras abiertas para la producción científica colaborativa intradiscipliar e interdisciplinar. Además, un nuevo movimiento de ciencia pública y ciudadana está abriendo el camino para que la ciencia aborde problemas sociales, más allá de la aun dominante mercantilización e instrumentalización capitalista del conocimiento científico orientado al mercado y rentabilizado por este. Desarrollamos, a lo largo de este documento, principios para el desarrollo de políticas públicas que estimulen una economía social del conocimiento común y abierto en relación al acceso a los resultados científicos, sus infraestructuras y su organización.",
+  "language": "es",
   "keyword": "Open Science, Science 2.0, e-Science, Science Commons, Ciencia abierta, Open Data, FLOK, Ciencia ciudadana, Infraestructuras científicas abiertas, Capitalismo cognitivo, Capitalismo académico"
  },
  {
   "id": "2015-the-flok-doctrine",
   "type": "article-journal",
   "title": "The FLOK doctrine",
+  "citation-key": "barandiaran2015flok",
   "author": [
    {
     "family": "Barandiaran",
@@ -1889,12 +1960,14 @@
   },
   "container-title": "Journal of Peer Production",
   "volume": "7",
-  "URL": "http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/"
+  "URL": "http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/",
+  "language": "en"
  },
  {
   "id": "2014-intermittent-animal-behavior-the-adjustment-deployment",
   "type": "article-journal",
   "title": "Intermittent Animal Behavior: The Adjustment-Deployment Dilemma",
+  "citation-key": "aguilera2014intermittent",
   "author": [
    {
     "family": "Aguilera",
@@ -1936,6 +2009,7 @@
   "id": "2014-enactivism-without-autonomy-what-went-wrong",
   "type": "paper-conference",
   "title": "Enactivism without Autonomy? What went wrong at the roots of enactivism and how we should recover the autonomous foundations of sensorimotor agency",
+  "citation-key": "barandiaran2014enactivism",
   "author": [
    {
     "family": "Barandiaran",
@@ -1955,12 +2029,14 @@
   "publisher-place": "Red Hook, NY",
   "ISBN": "978-1-63266-838-7",
   "URL": "http://doc.gold.ac.uk/aisb50/AISB50-S25/AISB50-S25-Barandiaran-extabs.pdf",
-  "abstract": "Different varieties of enactivism struggle to fill the empty throne after the long reign of representational cognitivism. And the notion of autonomy is one of the central claims under dispute within the different enactivist research programmes, despite the central role that it played on the early enactivist foundations. It is the very autonomy of enactivism itself what is at stake here, if it doesn't want to be integrated back into a reformed version of representational cognitivism or subsumed under new forms of behaviourism. In this work I will show why autonomy is a necessary component of the enactive programme, I shall clarify some foundational misunderstandings or conceptual obstacles that have made autonomy a difficult notion to assume for some sensorimotor enactive approaches and, finally, I will propose to introduce autonomy back at the roots of enactivism through the notion of habit and sensorimotor agency."
+  "abstract": "Different varieties of enactivism struggle to fill the empty throne after the long reign of representational cognitivism. And the notion of autonomy is one of the central claims under dispute within the different enactivist research programmes, despite the central role that it played on the early enactivist foundations. It is the very autonomy of enactivism itself what is at stake here, if it doesn't want to be integrated back into a reformed version of representational cognitivism or subsumed under new forms of behaviourism. In this work I will show why autonomy is a necessary component of the enactive programme, I shall clarify some foundational misunderstandings or conceptual obstacles that have made autonomy a difficult notion to assume for some sensorimotor enactive approaches and, finally, I will propose to introduce autonomy back at the roots of enactivism through the notion of habit and sensorimotor agency.",
+  "language": "en"
  },
  {
   "id": "2014-a-genealogical-map-of-the-concept",
   "type": "article-journal",
   "title": "A genealogical map of the concept of habit",
+  "citation-key": "barandiaran2014genealogical",
   "author": [
    {
     "family": "Barandiaran",
@@ -1968,7 +2044,7 @@
    },
    {
     "family": "Di Paolo",
-    "given": "Ezequiel Alejandro"
+    "given": "Ezequiel A."
    }
   ],
   "issued": {
@@ -1984,12 +2060,14 @@
   "DOI": "10.3389/fnhum.2014.00522",
   "URL": "http://journal.frontiersin.org/Journal/10.3389/fnhum.2014.00522/full",
   "abstract": "The notion of information processing has dominated the study of the mind for over six decades. However, before the advent of cognitivism, one of the most prominent theoretical ideas was that of Habit. This is a concept with a rich and complex history, which is again starting to awaken interest, following recent embodied, enactive critiques of computationalist frameworks. We offer here a very brief history of the concept of habit in the form of a genealogical network-map. This serves to provide an overview of the richness of this notion and as a guide for further re-appraisal. We identify 77 thinkers and their influences, and group them into seven schools of thought. Two major trends can be distinguished. One is the associationist trend, starting with the work of Locke and Hume, developed by Hartley, Bain, and Mill to be later absorbed into behaviorism through pioneering animal psychologists (Morgan and Thorndike). This tradition conceived of habits atomistically and as automatisms (a conception later debunked by cognitivism). Another historical trend we have called organicism inherits the legacy of Aristotle and develops along German idealism, French spiritualism, pragmatism, and phenomenology. It feeds into the work of continental psychologists in the early 20th century, influencing important figures such as Merleau-Ponty, Piaget, and Gibson. But it has not yet been taken up by mainstream cognitive neuroscience and psychology. Habits, in this tradition, are seen as ecological, self-organizing structures that relate to a web of predispositions and plastic dependencies both in the agent and in the environment. In addition, they are not conceptualized in opposition to rational, volitional processes, but as transversing a continuum from reflective to embodied intentionality. These are properties that make habit a particularly attractive idea for embodied, enactive perspectives, which can now re-evaluate it in light of dynamical systems theory and complexity research.",
+  "language": "en",
   "keyword": "Habit, Associationism, Organicism, History of psychology, History of philosophy"
  },
  {
   "id": "2014-learning-to-perceive-in-the-sensorimotor",
   "type": "article-journal",
   "title": "Learning to perceive in the sensorimotor approach: Piaget’s theory of equilibration interpreted dynamically",
+  "citation-key": "dipaolo2014learning",
   "author": [
    {
     "family": "Di Paolo",
@@ -2021,12 +2099,14 @@
   "DOI": "10.3389/fnhum.2014.00551",
   "URL": "http://journal.frontiersin.org/Journal/10.3389/fnhum.2014.00551/abstract",
   "abstract": "Learning to perceive is faced with a classical paradox: if understanding is required for perception, how can we learn to perceive something new, something we do not yet understand? According to the sensorimotor approach, perception involves mastery of regular sensorimotor co-variations that depend on the agent and the environment, also known as the “laws” of sensorimotor contingencies (SMCs). In this sense, perception involves enacting relevant sensorimotor skills in each situation. It is important for this proposal that such skills can be learned and refined with experience and yet up to this date, the sensorimotor approach has had no explicit theory of perceptual learning. The situation is made more complex if we acknowledge the open-ended nature of human learning. In this paper we propose Piaget’s theory of equilibration as a potential candidate to fulfill this role. This theory highlights the importance of intrinsic sensorimotor norms, in terms of the closure of sensorimotor schemes. It also explains how the equilibration of a sensorimotor organization faced with novelty or breakdowns proceeds by re-shaping pre-existing structures in coupling with dynamical regularities of the world. This way learning to perceive is guided by the equilibration of emerging forms of skillful coping with the world. We demonstrate the compatibility between Piaget’s theory and the sensorimotor approach by providing a dynamical formalization of equilibration to give an explicit micro-genetic account of sensorimotor learning and, by extension, of how we learn to perceive. This allows us to draw important lessons in the form of general principles for open-ended sensorimotor learning, including the need for an intrinsic normative evaluation by the agent itself. We also explore implications of our micro-genetic account at the personal level.",
+  "language": "en",
   "keyword": "Sensorimotor contingencies, Piaget’s theory of equilibration, Dynamical systems, Open-ended learning"
  },
  {
   "id": "2014-modeling-habits-as-self-sustaining-patterns",
   "type": "article-journal",
   "title": "Modeling habits as self-sustaining patterns of sensorimotor behavior",
+  "citation-key": "egbert2014modeling",
   "author": [
    {
     "family": "Egbert",
@@ -2050,12 +2130,14 @@
   "DOI": "10.3389/fnhum.2014.00590",
   "URL": "http://journal.frontiersin.org/Journal/10.3389/fnhum.2014.00590/full",
   "abstract": "In the recent history of psychology and cognitive neuroscience, the notion of habit has been reduced to a stimulus-triggered response probability correlation. In this paper we use a computational model to present an alternative theoretical view (with some philosophical implications), where habits are seen as self-maintaining patterns of behavior that share properties in common with self-maintaining biological processes, and that inhabit a complex ecological context, including the presence and influence of other habits. Far from mechanical automatisms, this organismic and self-organizing concept of habit can overcome the dominating atomistic and statistical conceptions, and the high temporal resolution effects of situatedness, embodiment and sensorimotor loops emerge as playing a more central, subtle and complex role in the organization of behavior. The model is based on a novel “iterant deformable sensorimotor medium (IDSM),” designed such that trajectories taken through sensorimotor-space increase the likelihood that in the future, similar trajectories will be taken. We couple the IDSM to sensors and motors of a simulated robot, and show that under certain conditions, the IDSM conditions, the IDSM forms self-maintaining patterns of activity that operate across the IDSM, the robot's body, and the environment. We present various environments and the resulting habits that form in them. The model acts as an abstraction of habits at a much needed sensorimotor “meso-scale” between microscopic neuron-based models and macroscopic descriptions of behavior. Finally, we discuss how this model and extensions of it can help us understand aspects of behavioral self-organization, historicity and autonomy that remain out of the scope of contemporary representationalist frameworks.",
+  "language": "en",
   "keyword": "Sensorimotor, Self-maintaining patterns-of-behavior, Mental life, Habits, Meso-scale modeling"
  },
  {
   "id": "2014-norm-establishing-and-norm-following-in",
   "type": "article-journal",
   "title": "Norm-establishing and norm-following in autonomous agency",
+  "citation-key": "barandiaran2014norm",
   "author": [
    {
     "family": "Barandiaran",
@@ -2081,12 +2163,14 @@
   "DOI": "10.1162/ARTL_a_00094",
   "URL": "https://doi.org/10.1162/ARTL_a_00094",
   "abstract": "Living agency is subject to a normative dimension (good-bad, adaptive-maladaptive) that is absent from other types of interaction. We review current and historical attempts to naturalize normativity from an organism-centered perspective, identifying two central problems and their solution: (1) How to define the topology of the viability space so as to include a sense of gradation that permits reversible failure, and (2) how to relate both the processes that establish norms and those that result in norm-following behavior. We present a minimal metabolic system that is coupled to a gradient-climbing chemotactic mechanism. Studying the relationship between metabolic dynamics and environmental resource conditions, we identify an emergent viable region and a precarious region where the system tends to die unless environmental conditions change. We introduce the concept of normative field as the change of environmental conditions required to bring the system back to its viable region. Norm-following, or normative action, is defined as the course of behavior whose effect is positively correlated with the normative field. We close with a discussion of the limitations and extensions of our model and some final reflections on the nature of norms and teleology in agency.",
+  "language": "en",
   "keyword": "Minimal agency, Normativity, Viability, Organicism, Precariousness, Normative field"
  },
  {
   "id": "2013-quantifying-political-self-organization-in-social",
   "type": "paper-conference",
   "title": "Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter",
+  "citation-key": "aguilera2013quantifying",
   "author": [
    {
     "family": "Aguilera",
@@ -2102,7 +2186,7 @@
    },
    {
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "issued": {
@@ -2120,12 +2204,14 @@
   "ISBN": "978-0-262-31709-2",
   "DOI": "10.7551/978-0-262-31709-2-ch057",
   "URL": "http://mitpress.mit.edu/sites/default/files/titles/content/ecal13/ch057.html",
-  "abstract": "The objective of this work is to better analyse and understand social self-organization in the context of social media and political activism. More specifically, we centre our analysis in the presence of fractal scaling in the form of 1/f noise in different Twitter communication networks related to the Spanish 15M movement. We show how quantitative indexes of brown, white and pink noise correlate with qualitatively different forms of social coordination of protests: rigidly organized protests (brown noise), reactive-spontaneous protests (white noise) and complex genuinely self-organized protests (pink noise). In addition, pink noise processes present correlations that reach much further in time, maintaining a dynamical coherence that last several days, and also show a balance between mean distance and clustering coefficient within the interaction network."
+  "abstract": "The objective of this work is to better analyse and understand social self-organization in the context of social media and political activism. More specifically, we centre our analysis in the presence of fractal scaling in the form of 1/f noise in different Twitter communication networks related to the Spanish 15M movement. We show how quantitative indexes of brown, white and pink noise correlate with qualitatively different forms of social coordination of protests: rigidly organized protests (brown noise), reactive-spontaneous protests (white noise) and complex genuinely self-organized protests (pink noise). In addition, pink noise processes present correlations that reach much further in time, maintaining a dynamical coherence that last several days, and also show a balance between mean distance and clustering coefficient within the interaction network.",
+  "language": "en"
  },
  {
   "id": "2013-sumak-yachay-devenir-sociedad-del-conocimiento",
   "type": "report",
   "title": "Sumak Yachay - Devenir Sociedad del Conocimiento Común y Abierto -Designing the FLOK Society (v.1.5.2)",
+  "citation-key": "barandiaran2013sumak",
   "author": [
    {
     "family": "Barandiaran",
@@ -2148,12 +2234,14 @@
   "publisher": "IAEN (Instituto de Altos Estudios Nacionales)",
   "publisher-place": "Quito, Ecuador",
   "abstract": "Este es el documento madre (ampliable y revisable) para el diseño de un proceso de colaboración y participación social (popular e institucional) y de expertos que culmine en una cumbre productiva (no meramente expositiva). El objetivo es desencadenar y coordinar un proceso participativo a escala global y de inmediata aplicación nacional para el cambio de matriz productiva hacia una sociedad del conocimiento común y abierto en el Ecuador, que resulte en 10 documentos base para el desarrollo legislativo y de políticas de Estado (orientadas al código orgánico para la economía social del conocimiento) así como de utilidad para las redes productivas de conocimiento que ya existen en Ecuador. Se detalla el marco conceptual, económico y filosófico del proceso y del contexto histórico y económico-cognitivo, los principios organizativos que regirán el proceso, las herramientas digitales colaborativas y comunicativas y una propuesta de planificación de todo el proceso-cumbre.",
+  "language": "en",
   "keyword": "Knowledge society, FLOK (Free/Libre Open Knowledge) society, Sumak kawsay, Sumak yachay, Knowledge Pachamama, Collaborative investigation, Process-summit, Copyleft, Free software, Commons, Procommons, Cognitive autonomy, Community economy, Social economy of knowledge"
  },
  {
   "id": "2013-esmcs-and-embodied-cognition",
   "type": "report",
   "title": "eSMCs and Embodied Cognition",
+  "citation-key": "barandiaran2013esmcs",
   "author": [
    {
     "family": "Barandiaran",
@@ -2161,7 +2249,7 @@
    },
    {
     "family": "Beaton",
-    "given": "Michael JS"
+    "given": "Michael"
    },
    {
     "family": "Buhrmann",
@@ -2176,18 +2264,20 @@
    "date-parts": [
     [
      2013,
-     3,
-     7
+     7,
+     3
     ]
    ]
   },
   "publisher": "UPV/EHU, University of the Basque Country",
-  "URL": "http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf"
+  "URL": "http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf",
+  "language": "en"
  },
  {
   "id": "2013-a-dynamical-systems-account-of-sensorimotor",
   "type": "article-journal",
   "title": "A dynamical systems account of sensorimotor contingencies",
+  "citation-key": "buhrmann2013dynamical",
   "author": [
    {
     "family": "Buhrmann",
@@ -2215,12 +2305,14 @@
   "DOI": "10.3389/fpsyg.2013.00285",
   "URL": "http://www.frontiersin.org/cognition/10.3389/fpsyg.2013.00285/abstract",
   "abstract": "According to the sensorimotor approach, perception is a form of embodied know-how, constituted by lawful regularities in the sensorimotor flow or in sensorimotor contingencies (SMCs) in an active and situated agent. Despite the attention that this approach has attracted, there have been few attempts to define its core concepts formally. In this paper, we examine the idea of SMCs and argue that its use involves notions that need to be distinguished. We introduce four distinct kinds of SMCs, which we define operationally. These are the notions of sensorimotor environment (open-loop motor-induced sensory variations), sensorimotor habitat (closed-loop sensorimotor trajectories), sensorimotor coordination (reliable sensorimotor patterns playing a functional role), and sensorimotor strategy (normative organization of sensorimotor coordinations). We make use of a minimal dynamical model of visually guided categorization to test the explanatory value of the different kinds of SMCs. Finally, we discuss the impact of our definitions on the conceptual development and empirical as well as model-based testing of the claims of the sensorimotor approach.",
+  "language": "en",
   "keyword": "Embodied cognition, Sensorimotor contingencies, Dynamical systems, Sensorimotor approach to perception, Minimal cognition"
  },
  {
   "id": "2013-informe-para-el-diseno-de-politicas",
   "type": "report",
   "title": "Informe para el diseño de políticas e infra- estructura para publicaciones académicas y colaboración científica",
+  "citation-key": "barandiaran2013informe",
   "author": [
    {
     "family": "Barandiaran",
@@ -2237,12 +2329,14 @@
   "publisher": "IAEN (Instituto de Altos Estudios Nacionales)",
   "publisher-place": "Quito, Ecuador",
   "URL": "http://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2013_-_informe_politicas_e_infraestructura_ciencia_abierta_y_colaborativa_-_iaen-flok.pdf",
-  "abstract": "Se detalla a continuación un breve análisis de los requisitos, modelos y plataformas para publicaciones de revistas científicas o académicas de libre acceso (Open Access), los obstáculos principales para que una nueva revista de esta naturaleza se pueda abrir paso en el ecosistema internacional de publicaciones y algunas guías de cómo superar dicho obstáculos. En la segunda parte de este informe se describen una serie de lineamiento y se introducen una serie de herramientas para facilitar procesos de investigación académica colaborativa (desde la gestión bibliográfica hasta la escritura colaborativa, pasando por la liberación de datos estructurados y la gestión de proyectos)."
+  "abstract": "Se detalla a continuación un breve análisis de los requisitos, modelos y plataformas para publicaciones de revistas científicas o académicas de libre acceso (Open Access), los obstáculos principales para que una nueva revista de esta naturaleza se pueda abrir paso en el ecosistema internacional de publicaciones y algunas guías de cómo superar dicho obstáculos. En la segunda parte de este informe se describen una serie de lineamiento y se introducen una serie de herramientas para facilitar procesos de investigación académica colaborativa (desde la gestión bibliográfica hasta la escritura colaborativa, pasando por la liberación de datos estructurados y la gestión de proyectos).",
+  "language": "es"
  },
  {
   "id": "2013-the-situated-hkb-model-how-sensorimotor",
   "type": "article-journal",
   "title": "The situated HKB model: how sensorimotor spatial coupling can alter oscillatory brain dynamics",
+  "citation-key": "aguilera2013situated",
   "author": [
    {
     "family": "Aguilera",
@@ -2274,12 +2368,14 @@
   "DOI": "10.3389/fncom.2013.00117",
   "URL": "http://www.frontiersin.org/Computational_Neuroscience/10.3389/fncom.2013.00117/abstract",
   "abstract": "Despite the increase of both dynamic and embodied/situated approaches in cognitive science, there is still little research on how coordination dynamics under a closed sensorimotor loop might induce qualitatively different patterns of neural oscillations compared to those found in isolated systems. We take as a departure point the Haken-Kelso-Bunz (HKB) model, a generic model for dynamic coordination between two oscillatory components, which has proven useful for a vast range of applications in cognitive science and whose dynamical properties are well understood. In order to explore the properties of this model under closed sensorimotor conditions we present what we call the situated HKB model: a robotic model that performs a gradient climbing task and whose “brain” is modeled by the HKB equation. We solve the differential equations that define the agent-environment coupling for increasing values of the agent’s sensitivity (sensor gain), finding different behavioral strategies. These results are compared with two different models: a decoupled HKB with no sensory input and a passively-coupled HKB that is also decoupled but receives a structured input generated by a situated agent. We can precisely quantify and qualitatively describe how the properties of the system, when studied in coupled conditions, radically change in a manner that cannot be deduced from the decoupled HKB models alone. We also present the notion of neurodynamic signature as the dynamic pattern that correlates with a specific behavior and we show how only a situated agent can display this signature compared to an agent that simply receives the exact same sensory input. To our knowledge, this is the first analytical solution of the HKB equation in a sensorimotor loop and qualitative and quantitative analytic comparison of spatially coupled vs. decoupled oscillatory controllers. Finally, we discuss the limitations and possible generalization of our model to contemporary neuroscience and philosophy of mind.",
+  "language": "en",
   "keyword": "HKB model, Situated HKB model, Embodied cognition, Sensorimotor coupling, Coordination dynamics, Dynamical analysis, Neurodynamics"
  },
  {
   "id": "2012-behavioral-metabolution-the-adaptive-and-evolutionary",
   "type": "article-journal",
   "title": "Behavioral Metabolution: The Adaptive and Evolutionary Potential of Metabolism-Based Chemotaxis",
+  "citation-key": "egbert2012behavioral",
   "author": [
    {
     "family": "Egbert",
@@ -2307,14 +2403,16 @@
   "page": "1-25",
   "ISSN": "1064-5462",
   "DOI": "10.1162/artl_a_00047",
-  "URL": "http://dx.doi.org/10.1162/artl_a_00047",
+  "URL": "https://doi.org/10.1162/artl_a_00047",
   "abstract": "We use a minimal model of metabolism-based chemotaxis to show how a coupling between metabolism and behavior can affect evolutionary dynamics in a process we refer to as behavioral metabolution. This mutual influence can function as an in-the-moment, intrinsic evaluation of the adaptive value of a novel situation, such as an encounter with a compound that activates new metabolic pathways. Our model demonstrates how changes to metabolic pathways can lead to improvement of behavioral strategies, and conversely, how behavior can contribute to the exploration and fixation of new metabolic pathways. These examples indicate the potentially important role that the interplay between behavior and metabolism could have played in shaping adaptive evolution in early life and protolife. We argue that the processes illustrated by these models can be interpreted as an unorthodox instantiation of the principles of evolution by random variation and selective retention. We then discuss how the interaction between metabolism and behavior can facilitate evolution through (i) increasing exposure to environmental variation, (ii) making more likely the fixation of some beneficial metabolic pathways, (iii) providing a mechanism for in-the-moment adaptation to changes in the environment and to changes in the organization of the organism itself, and (iv) generating conditions that are conducive to speciation.",
+  "language": "en",
   "keyword": "Metabolism, Adaptive behavior, Autopoiesis, Chemotaxis"
  },
  {
   "id": "2012-synchrony-and-phase-relation-dynamics-underlying",
   "type": "article-journal",
   "title": "Synchrony and phase relation dynamics underlying sensorimotor coordination",
+  "citation-key": "santos2012synchrony",
   "author": [
    {
     "family": "Santos",
@@ -2326,7 +2424,7 @@
    },
    {
     "family": "Husbands",
-    "given": "Philip"
+    "given": "Phil"
    }
   ],
   "issued": {
@@ -2349,10 +2447,11 @@
   "id": "2012-sensorimotor-coordination-and-metastability-in-a",
   "type": "article-journal",
   "title": "Sensorimotor coordination and metastability in a situated HKB model",
+  "citation-key": "santos2012sensorimotor",
   "author": [
    {
     "family": "Santos",
-    "given": "Bruno"
+    "given": "Bruno A."
    },
    {
     "family": "Barandiaran",
@@ -2360,7 +2459,7 @@
    },
    {
     "family": "Husbands",
-    "given": "Philip"
+    "given": "Phil"
    },
    {
     "family": "Aguilera",
@@ -2368,7 +2467,7 @@
    },
    {
     "family": "Bedia",
-    "given": "Manuel"
+    "given": "Manuel G."
    }
   ],
   "issued": {
@@ -2386,12 +2485,14 @@
   "DOI": "10.1080/09540091.2013.770821",
   "URL": "http://www.tandfonline.com/doi/abs/10.1080/09540091.2013.770821",
   "abstract": "Oscillatory phenomena are ubiquitous in nature and have become particularly relevant for the study of brain and behaviour. One of the simplest, yet explanatorily powerful, models of oscillatory Coordination Dynamics is the Haken–Kelso–Bunz (HKB) model. The metastable regime described by the HKB equation has been hypothesised to be the signature of brain oscillatory dynamics underlying sensorimotor coordination. Despite evidence supporting such a hypothesis, to our knowledge, there are still very few models (if any) where the HKB equation generates spatially situated behaviour and, at the same time, has its dynamics modulated by the behaviour it generates (by means of the sensory feedback resulting from body movement). This work presents a computational model where the HKB equation controls an agent performing a simple gradient climbing task and shows (i) how different metastable dynamical patterns in the HKB equation are generated and sustained by the continuous interaction between the agent and its environment; and (ii) how the emergence of functional metastable patterns in the HKB equation – i.e. patterns that generate gradient climbing behaviour – depends not only on the structure of the agent's sensory input but also on the coordinated coupling of the agent's motor–sensory dynamics. This work contributes to Kelso's theoretical framework and also to the understanding of neural oscillations and sensorimotor coordination.",
+  "language": "en",
   "keyword": "Sensorimotor coordination, Oscillatory dynamics, Metastability, Coordination dynamics"
  },
  {
   "id": "2011-the-impact-of-the-paradigm-of",
   "type": "chapter",
   "title": "The impact of the paradigm of complexity on the foundational frameworks of biology and cognitive science",
+  "citation-key": "moreno2011impact",
   "author": [
    {
     "family": "Moreno",
@@ -2445,10 +2546,11 @@
   "id": "2011-metastable-dynamical-regimes-in-an-oscillatory",
   "type": "paper-conference",
   "title": "Metastable dynamical regimes in an oscillatory network modulated by an agent's sensorimotor loop",
+  "citation-key": "santos2011metastable",
   "author": [
    {
     "family": "Santos",
-    "given": "B. A"
+    "given": "Bruno A."
    },
    {
     "family": "Barandiaran",
@@ -2456,7 +2558,7 @@
    },
    {
     "family": "Husbands",
-    "given": "P."
+    "given": "Phil"
    }
   ],
   "issued": {
@@ -2481,10 +2583,11 @@
   "id": "2011-neurodynamic-regimes-of-phase-relation-and",
   "type": "article-journal",
   "title": "Neurodynamic regimes of phase relation and behavior in robotic models",
+  "citation-key": "santos2011neurodynamic",
   "author": [
    {
     "family": "Santos",
-    "given": "Bruno"
+    "given": "Bruno A."
    },
    {
     "family": "Barandiaran",
@@ -2507,12 +2610,14 @@
   "issue": "Suppl 1",
   "page": "P155",
   "URL": "http://www.biomedcentral.com/1471-2202/12/S1/P155",
-  "abstract": "Both oscillatory phenomena and the dynamics of integration and segregation in the brain are fields of intense study in current computational neuroscience. It is often suggested that moments of phase-locking (as moments of integration) between functionally distinct neuronal groups represent meaningful functional brain states; and moments of phase-scattering (as moments of segregation) represent transitions between such states. The main evidences for such claim come from investigations on the well-known visual binding problem [1]. Despite the evidences supporting a functionally privileged status for phase locking integration (as a neural signature of cognitive brain activity) an adequate balance between integration and segregation has also been considered essential [2]. We explore how, rather than mere phaselocking, the global regime of phase relation might become necessary to generate functional behaviour, i.e. the whole phase dynamic which might include moments of integration (by phase-locking) and segregation (by phase scattering). Our proposal to investigate the whole phase relation dynamics is motivated by the phenomenon of relative coordination observed in the movements of fish fins described by von Holst [3] and latter developments of Haken and Kelso’s approach to coordination dynamics [4]. In dynamical system terms, by “relative coordination” von Holst means the situation when the phase relation among components is constantly moving in a transient dynamics where some regions of the phase space have low potential energy (moments of phase-locking) and others high potential energy (moments of phase-scattering). Using a genetic algorithm we optimized the parameter of two robotic models performing phototaxis. In one model the agent is controlled by the extended-HKB equation [4] (Fig. 1A, 1B) and in the other one by a network of five coupled Kuramoto oscillators [5] (Fig. 1C, 1D). Both types of controllers where chosen as paradigmatic of oscillatory modeling in computational neuroscience. Due to the simplicity of the model we were able to analyze the whole phase dynamic and found different dynamical regimes of phase relation (expressed in terms of phase density) and their behavioral correlates. Despite the strong simplifying assumptions involved, the theoretical results shown here suggest a “different/new” approach to analyze empirical data in neuroscience where regimes of phase relation might be as relevant as phase locking events for how brain-environment dynamics give rise to behaviour. We conclude with some expansions of phase density and phase coherence measurements for bigger oscillatory networks in sensorimotor systems."
+  "abstract": "Both oscillatory phenomena and the dynamics of integration and segregation in the brain are fields of intense study in current computational neuroscience. It is often suggested that moments of phase-locking (as moments of integration) between functionally distinct neuronal groups represent meaningful functional brain states; and moments of phase-scattering (as moments of segregation) represent transitions between such states. The main evidences for such claim come from investigations on the well-known visual binding problem [1]. Despite the evidences supporting a functionally privileged status for phase locking integration (as a neural signature of cognitive brain activity) an adequate balance between integration and segregation has also been considered essential [2]. We explore how, rather than mere phaselocking, the global regime of phase relation might become necessary to generate functional behaviour, i.e. the whole phase dynamic which might include moments of integration (by phase-locking) and segregation (by phase scattering). Our proposal to investigate the whole phase relation dynamics is motivated by the phenomenon of relative coordination observed in the movements of fish fins described by von Holst [3] and latter developments of Haken and Kelso’s approach to coordination dynamics [4]. In dynamical system terms, by “relative coordination” von Holst means the situation when the phase relation among components is constantly moving in a transient dynamics where some regions of the phase space have low potential energy (moments of phase-locking) and others high potential energy (moments of phase-scattering). Using a genetic algorithm we optimized the parameter of two robotic models performing phototaxis. In one model the agent is controlled by the extended-HKB equation [4] (Fig. 1A, 1B) and in the other one by a network of five coupled Kuramoto oscillators [5] (Fig. 1C, 1D). Both types of controllers where chosen as paradigmatic of oscillatory modeling in computational neuroscience. Due to the simplicity of the model we were able to analyze the whole phase dynamic and found different dynamical regimes of phase relation (expressed in terms of phase density) and their behavioral correlates. Despite the strong simplifying assumptions involved, the theoretical results shown here suggest a “different/new” approach to analyze empirical data in neuroscience where regimes of phase relation might be as relevant as phase locking events for how brain-environment dynamics give rise to behaviour. We conclude with some expansions of phase density and phase coherence measurements for bigger oscillatory networks in sensorimotor systems.",
+  "language": "en"
  },
  {
   "id": "2011-quantifying-normative-behaviour-and-precariousness-in",
   "type": "paper-conference",
   "title": "Quantifying Normative Behaviour and Precariousness in Adaptive Agency",
+  "citation-key": "egbert2011quantifying",
   "author": [
    {
     "family": "Egbert",
@@ -2560,12 +2665,14 @@
   "page": "210-218",
   "publisher": "MIT Press",
   "ISBN": "978-0-262-29714-1",
-  "abstract": "An essential feature of autonomous adaptive agency is that a system behaves according to an intrinsic norm. In this paper, we illustrate and clarify this notion of “behavior according to an intrinsic norm” with a minimalistic model of agency. We present a minimal metabolic system whose auto-catalytic dynamics define a viability region for different concentrations of available resource or ‘food’ molecules. We initially consider the availability of food as a control parameter for metabolic dynamics. A bifurcation diagram shows that for fixed values of available food, there exists a viability region. This region has an non-zero stable equilibrium and a lower boundary that takes the form of an unstable equilibrium—below which, the tendency of the system is towards “death”, a stable equilibrium with a zero concentration of metabolites. We define the viability region as that in which the system tends toward the “living” stable-equilibrium. Outside of this region, in the precarious region, the system may live for some time but will eventually die if the food concentration does not change. With a precise definition of system-determined death, living, precarious and viable regions we move on to reconsider the available concentration of resources ([F]), not as a free parameter of the system but as modulated by organismic behaviour. By coupling the metabolism to a behavioural mechanism, we simulate a stochastic, up-resource gradient climbing behaviour. As a result, the effect of behaviour on the viability space can be mapped and quantified. This lets us move closer to defining adaptive action more precisely as that course of behaviour whose effect is in accordance with an intrinsic normative field."
+  "abstract": "An essential feature of autonomous adaptive agency is that a system behaves according to an intrinsic norm. In this paper, we illustrate and clarify this notion of “behavior according to an intrinsic norm” with a minimalistic model of agency. We present a minimal metabolic system whose auto-catalytic dynamics define a viability region for different concentrations of available resource or ‘food’ molecules. We initially consider the availability of food as a control parameter for metabolic dynamics. A bifurcation diagram shows that for fixed values of available food, there exists a viability region. This region has an non-zero stable equilibrium and a lower boundary that takes the form of an unstable equilibrium—below which, the tendency of the system is towards “death”, a stable equilibrium with a zero concentration of metabolites. We define the viability region as that in which the system tends toward the “living” stable-equilibrium. Outside of this region, in the precarious region, the system may live for some time but will eventually die if the food concentration does not change. With a precise definition of system-determined death, living, precarious and viable regions we move on to reconsider the available concentration of resources ([F]), not as a free parameter of the system but as modulated by organismic behaviour. By coupling the metabolism to a behavioural mechanism, we simulate a stochastic, up-resource gradient climbing behaviour. As a result, the effect of behaviour on the viability space can be mapped and quantified. This lets us move closer to defining adaptive action more precisely as that course of behaviour whose effect is in accordance with an intrinsic normative field.",
+  "language": "en"
  },
  {
   "id": "2010-a-minimal-model-of-metabolism-based",
   "type": "article-journal",
   "title": "A Minimal Model of Metabolism-Based Chemotaxis",
+  "citation-key": "egbert2010minimal",
   "author": [
    {
     "family": "Egbert",
@@ -2594,13 +2701,15 @@
   "issue": "12",
   "page": "e1001004",
   "DOI": "10.1371/journal.pcbi.1001004",
-  "URL": "http://dx.doi.org/10.1371/journal.pcbi.1001004",
-  "abstract": "Traditionally, bacterial chemotaxis has been treated as metabolism-independent. Under this assumption, dedicated chemotaxis signalling pathways operate independently of metabolic processes. There is however, in various strains of bacteria, growing evidence of metabolism-dependent chemotaxis where metabolism modulates behavior. In this vein, we present the first model of metabolism-based chemotaxis that accomplishes chemotaxis without transmembrane receptors or signal transduction proteins, through the direct modulation of flagellar rotation by metabolite concentrations. The minimal model recreates chemotactic patterns found in bacteria, including: 1) chemotaxis towards metabolic resources and 2) away from metabolic inhibitors, 3) inhibition of chemotaxis in the presence of abundant resources, 4) cessation of chemotaxis to a resource due to inhibition of the metabolism of that resource, 5) sensitivity to metabolic and behavioral history and 6) integration of simultaneous complex environmental “stimuli”. The model demonstrates the substantial adaptability provided by the simple metabolism-based mechanism in the form of an ongoing, contextualized and integrative evaluation of the environment. Fumarate is identified as possibly playing a role in metabolism-based chemotaxis in bacteria, and some consequences of relaxing the metabolism-independent assumption are considered, causing us to reconsider the categorization of environmental compounds into “attractants” or “repellents” based solely on their binding properties."
+  "URL": "https://doi.org/10.1371/journal.pcbi.1001004",
+  "abstract": "Traditionally, bacterial chemotaxis has been treated as metabolism-independent. Under this assumption, dedicated chemotaxis signalling pathways operate independently of metabolic processes. There is however, in various strains of bacteria, growing evidence of metabolism-dependent chemotaxis where metabolism modulates behavior. In this vein, we present the first model of metabolism-based chemotaxis that accomplishes chemotaxis without transmembrane receptors or signal transduction proteins, through the direct modulation of flagellar rotation by metabolite concentrations. The minimal model recreates chemotactic patterns found in bacteria, including: 1) chemotaxis towards metabolic resources and 2) away from metabolic inhibitors, 3) inhibition of chemotaxis in the presence of abundant resources, 4) cessation of chemotaxis to a resource due to inhibition of the metabolism of that resource, 5) sensitivity to metabolic and behavioral history and 6) integration of simultaneous complex environmental “stimuli”. The model demonstrates the substantial adaptability provided by the simple metabolism-based mechanism in the form of an ongoing, contextualized and integrative evaluation of the environment. Fumarate is identified as possibly playing a role in metabolism-based chemotaxis in bacteria, and some consequences of relaxing the metabolism-independent assumption are considered, causing us to reconsider the categorization of environmental compounds into “attractants” or “repellents” based solely on their binding properties.",
+  "language": "en"
  },
  {
   "id": "2010-homeostatic-plasticity-in-robots-from-development",
   "type": "paper-conference",
   "title": "Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation",
+  "citation-key": "barandiaran2010homeostatic",
   "author": [
    {
     "family": "Barandiaran",
@@ -2620,12 +2729,14 @@
   },
   "container-title": "Proceedings of CogSys2010",
   "publisher-place": "Zurich",
-  "URL": "http://cogsys2010.ethz.ch/proceedings.html"
+  "URL": "http://cogsys2010.ethz.ch/proceedings.html",
+  "language": "en"
  },
  {
   "id": "2010-behavioral-metabolution-metabolism-based-behavior-enables",
   "type": "paper-conference",
   "title": "Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution",
+  "citation-key": "egbert2010behavioral",
   "author": [
    {
     "family": "Egbert",
@@ -2637,7 +2748,7 @@
    },
    {
     "family": "Di Paolo",
-    "given": "Ezequiel A"
+    "given": "Ezequiel A."
    }
   ],
   "issued": {
@@ -2648,12 +2759,14 @@
    ]
   },
   "container-title": "Artificial Life XII: Proceedings of the Twelfth International Conference on the Simulation and Synthesis of Living Systems",
-  "abstract": "Both metabolism and behavior play a key role in biological theory and artificial life modelling. Yet, despite their centrality there has been very little exploration of the relationship between these concepts and almost no exploration of how the interaction between the two could impact on evolution or instantiate alternative mechanisms for evolutionary processes. We present a simulation model of bacteria capable of metabolism-based chemotaxis: a minimal metabolic system capable of modulating behavior by influencing the probability of flagellar rotation (like in E. coli chemotaxis). We perform two illustrative experiments. In the first, the incorporation of a chemical compound into metabolism qualitatively improves the chemotactic strategy. In the second, an encounter\nwith a specific chemical compound leads to a reaction that\nopens up a new metabolic pathway while automatically regu-\nlating chemotaxis towards that same compound. Both exper-\niments illustrate the adaptive potential of metabolism-based\nbehavior and can be used to explore the idea of “Behavioral\nMetabolution,” a co-evolutionary synergy between behavior\nand metabolism. We abstract some principles of behavioral\nmetabolution and discuss its application to early prebiotic\nevolution."
+  "abstract": "Both metabolism and behavior play a key role in biological theory and artificial life modelling. Yet, despite their centrality there has been very little exploration of the relationship between these concepts and almost no exploration of how the interaction between the two could impact on evolution or instantiate alternative mechanisms for evolutionary processes. We present a simulation model of bacteria capable of metabolism-based chemotaxis: a minimal metabolic system capable of modulating behavior by influencing the probability of flagellar rotation (like in E. coli chemotaxis). We perform two illustrative experiments. In the first, the incorporation of a chemical compound into metabolism qualitatively improves the chemotactic strategy. In the second, an encounter with a specific chemical compound leads to a reaction that opens up a new metabolic pathway while automatically regu- lating chemotaxis towards that same compound. Both exper- iments illustrate the adaptive potential of metabolism-based behavior and can be used to explore the idea of “Behavioral Metabolution,” a co-evolutionary synergy between behavior and metabolism. We abstract some principles of behavioral metabolution and discuss its application to early prebiotic evolution.",
+  "language": "en"
  },
  {
   "id": "2009-defining-agency-individuality-normativity-asymmetry-and",
   "type": "article-journal",
   "title": "Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action",
+  "citation-key": "barandiaran2009defining",
   "author": [
    {
     "family": "Barandiaran",
@@ -2661,7 +2774,7 @@
    },
    {
     "family": "Di Paolo",
-    "given": "Ezequiel"
+    "given": "Ezequiel A."
    },
    {
     "family": "Rohde",
@@ -2684,12 +2797,14 @@
   "DOI": "10.1177/1059712309343819",
   "URL": "http://xabierbarandiaran.files.wordpress.com/2009/07/barandiaran_dipaolo_rohde_-_defining_agency_v_1_0_-_jab_20091.pdf",
   "abstract": "The concept of agency is of crucial importance in cognitive science and artificial intelligence, and it is often used as an intuitive and rather uncontroversial term, in contrast to more abstract and theoretically heavily weighted terms such as intentionality , rationality, or mind. However, most of the available definitions of agency are too loose or unspecific to allow for a progressive scientific research program. They implicitly and unproblematically assume the features that characterize agents, thus obscuring the full potential and challenge of modeling agency. We identify three conditions that a system must meet in order to be considered as a genuine agent: (a) a system must define its own individuality, (b) it must be the active source of activity in its environment (interactional asymmetry), and (c) it must regulate this activity in relation to certain norms (normativity). We find that even minimal forms of proto-cellular systems can already provide a paradigmatic example of genuine agency. By abstracting away some specific details of minimal models of living agency we define the kind of organization that is capable of meeting the required conditions for agency (which is not restricted to living organisms). On this basis, we define agency as an autonomous organization that adaptively regulates its coupling with its environment and contributes to sustaining itself as a consequence. We find that spatiality and temporality are the two fundamental domains in which agency spans at different scales. We conclude by giving an outlook for the road that lies ahead in the pursuit of understanding, modeling, and synthesizing agents.",
+  "language": "en",
   "keyword": "Agency, Individuality, Interactional asymmetry, Normativity, Spatiality, Temporality"
  },
  {
   "id": "2009-animats-in-the-modeling-ecosystem",
   "type": "article-journal",
   "title": "Animats in the Modeling Ecosystem",
+  "citation-key": "barandiaran2009animats",
   "author": [
    {
     "family": "Barandiaran",
@@ -2714,12 +2829,14 @@
   "page": "287-292",
   "ISSN": "1059-7123",
   "DOI": "10.1177/1059712309340847",
-  "URL": "http://adb.sagepub.com/cgi/pdf_extract/17/4/287"
+  "URL": "http://adb.sagepub.com/cgi/pdf_extract/17/4/287",
+  "language": "en"
  },
  {
   "id": "2009-chemo-ethology-of-an-adaptive-protocell",
   "type": "paper-conference",
   "title": "Chemo-ethology of an adaptive protocell: Sensor-less sensitivity to implicit viability conditions",
+  "citation-key": "egbert2009chemo",
   "author": [
    {
     "family": "Egbert",
@@ -2745,12 +2862,14 @@
   "page": "242-249",
   "publisher": "Springer Verlag",
   "publisher-place": "Berlin",
-  "abstract": "The viability of a living system is a non-trivial concept, yet it is often highly simplified in models of adaptive behavior. What is lost in this abstraction? How do viability conditions appear in the first place? In order to address these questions we present a new model of an au- topoietic or protocellular system simulated at the molecular level. We propose a measurement for the viability of the system and analyze the ‘viability condition’ that becomes evident when using this measurement. We observe how the system behaves in relation to this condition, generating instances of chemotaxis, behavioural preferences and simple (yet not trivial) examples of action selection. The model permits the formulation of a number of conclusions regarding the nature of viability conditions and adaptive behaviour modulated by metabolic processes."
+  "abstract": "The viability of a living system is a non-trivial concept, yet it is often highly simplified in models of adaptive behavior. What is lost in this abstraction? How do viability conditions appear in the first place? In order to address these questions we present a new model of an au- topoietic or protocellular system simulated at the molecular level. We propose a measurement for the viability of the system and analyze the ‘viability condition’ that becomes evident when using this measurement. We observe how the system behaves in relation to this condition, generating instances of chemotaxis, behavioural preferences and simple (yet not trivial) examples of action selection. The model permits the formulation of a number of conclusions regarding the nature of viability conditions and adaptive behaviour modulated by metabolic processes.",
+  "language": "en"
  },
  {
   "id": "2008-adaptivity-from-metabolism-to-behavior",
   "type": "article-journal",
   "title": "Adaptivity: From Metabolism to Behavior",
+  "citation-key": "barandiaran2008adaptivity",
   "author": [
    {
     "family": "Barandiaran",
@@ -2777,12 +2896,14 @@
   "DOI": "10.1177/1059712308093868",
   "URL": "http://adb.sagepub.com/cgi/content/abstract/16/5/325",
   "abstract": "In this article, we propose some fundamental requirements for the appearance of adaptivity. We argue that a basic metabolic organization, taken in its minimal sense, may provide the conceptual framework for naturalizing the origin of teleology and normative functionality as it appears in living systems. However, adaptivity also requires the emergence of a regulatory subsystem, which implies a certain form of dynamic decoupling within a globally integrated, autonomous system. Thus, we analyze several forms of minimal adaptivity, including the special case of motility. We go on to explain how an open-ended complexity growth of motility-based adaptive agency, namely, behavior, requires the appearance of the nervous system. Finally, we discuss some implications of these ideas for embodied robotics.",
+  "language": "en",
   "keyword": "Naturalist approach to normativity, Autonomous systems, Adaptivity, Minimal agency, Decoupling of the nervous system, Definition of adaptive behavior"
  },
  {
   "id": "2008-modelling-autonomy-simulating-the-essence-of",
   "type": "article-journal",
   "title": "Modelling autonomy: Simulating the essence of life and cognition",
+  "citation-key": "barandiaran2008modelling",
   "author": [
    {
     "family": "Barandiaran",
@@ -2807,12 +2928,14 @@
   "page": "295-304",
   "ISSN": "0303-2647",
   "DOI": "10.1016/j.biosystems.2007.07.001",
-  "URL": "http://www.sciencedirect.com/science/article/B6T2K-4P6M66B-2/2/506c315bd1c4497b91b36279efa348e0"
+  "URL": "http://www.sciencedirect.com/science/article/B6T2K-4P6M66B-2/2/506c315bd1c4497b91b36279efa348e0",
+  "language": "en"
  },
  {
   "id": "2008-on-the-nature-of-neural-information",
   "type": "article-journal",
   "title": "On the nature of neural information: A critique of the received view 50 years later",
+  "citation-key": "barandiaran2008nature",
   "author": [
    {
     "family": "Barandiaran",
@@ -2839,12 +2962,14 @@
   "DOI": "10.1016/j.neucom.2007.09.014",
   "URL": "http://www.sciencedirect.com/science/article/B6V10-4R40SK6-3/2/e01a382756c2cd05eb26c737d6a4102e",
   "abstract": "We offer a critical review of the concept of neural information, as received within mainstream neuroscience from Artificial Intelligence. This conception of information is constructed as a conditional probability of a stimulus given a certain neural activation, a correlation that cannot be accessed by the organism and fails to explain its causal organization. We reconstruct an alternative conception of neural information: a pattern of signals that is selected by the organism (as an autonomous system) to contribute to its self-maintenance in virtue of its correlation with external conditions, a correlation that might further be evaluated by the very system.",
+  "language": "en",
   "keyword": "Philosophy of neuroscience, Neural information, Autonomous systems, Neurodynamic self-organization, Embodiment, Error detection"
  },
  {
   "id": "2008-artificial-mental-life",
   "type": "paper-conference",
   "title": "Artificial Mental Life",
+  "citation-key": "barandiaran2008artificial",
   "author": [
    {
     "family": "Barandiaran",
@@ -2852,7 +2977,7 @@
    },
    {
     "family": "Di Paolo",
-    "given": "Ezequiel A"
+    "given": "Ezequiel A."
    }
   ],
   "editor": [
@@ -2866,11 +2991,11 @@
    },
    {
     "family": "Watson",
-    "given": "R."
+    "given": "Richard A."
    },
    {
     "family": "Bedau",
-    "given": "M."
+    "given": "Mark A."
    }
   ],
   "issued": {
@@ -2884,12 +3009,14 @@
   "page": "747",
   "publisher": "MIT Press",
   "publisher-place": "Cambridge, MA.",
-  "abstract": "Work in Artificial Life aimed at informing Artificial Intelligence (Steels & Brooks, 1994, Artificial Life route to Artificial Intelligence, Lawrence Erlbaum) has drawn inspiration from biology mainly at two levels: i) a bottom-up modelling approach conceiving cognition as the evolutionary complexification of adaptive behaviour, and ii) appeals to self-organization in the domain of behaviour and neural dynamics in analogy with self-organized chemical and biological processes. But little attention has been paid to the possibility of conceiving (and modelling) behaviour in terms of a self-maintaining organized unity in analogy with minimal forms of proto-cellular (or autopoietic) life. We propose that the behavioural counterpart of a network of self-sustaining chemical reactions should be a network of interactively maintained sensorimotor dissipative structures (habits) that emerge from the continuous reciprocal interaction between brain, body and world (and not, as in previous attempts, between molecular processes and neural processes, conceiving the nervous system as operationally closed—Varela, 1979, Principles of Biological Autonomy, Elsevier). Despite its popularity among pre-Darwinian biologists (such as Aristotle, Lamarck or Bichat), pragmatists and phenomenologists alike (Dewey, Merleau-Ponty) and among pre-computationalist psychologists (like James, Goldstein, Ivo Kohler or Piaget) the notion of habit has received little attention within Artificial Life. Habits posses key properties that make them extremely attractive for modelling the organization of behaviour: a) the structure of habits can be traced back to a fully operational-dynamicist framework, b) they do not presuppose a distinction or a causal priority between perception and action, c) habits are inherently situated or enactive structures cutting across brain, body and environment, d) habits are plastic and malleable, e) habits provide a concrete sense of self-maintenance (they are both cause and effect of their occurrence) potentially implying an intrinsic and a interactive teleology and f) habits can be nested or composed at different scales. This opens up the possibility for an operational notion of what might be called Mental Life (Barandiaran, 2007, The World, the Mind and the Body, p. 49, Imprint Academic) as the continued formation of a web of habits through sensorimotor interactions whose cohesive self-maintenance constitutes the identity of a cognitive (as opposed to barely biological) agent and the world it thereby co-defines. We use some recent evolutionary robotic models on preference and habit formation (Di Paolo & Iizuka, 2008, Biosystems, 91, p. 409) to illustrate and explore the theoretical and philosophical implications of taking sensorimotor habits as the building blocks of behavioural organization. This organization takes the form of an attractor landscape whose stability is homeodynamically maintained through sensorimotor coupling. Mental Life opens up a new object of modelling in its own right, closer to the Aristotelian notion of psyche (or even the Heideggerian notion of Dasein) than to the notion of information processing, adaptive problem solving or weak conceptions of autonomy in robotics. Artificial Mental Life involves a shift from building artificial systems that satisfy externally imposed norms (engineering or evolutionary) to systems capable of generating their own norms: those required to sustain their own behavioural organization. In turn, it can become a source of new research questions to investigate the dynamics of assimilation and accommodation into an existing organization, its shaping by social interactions and institutions, or mental disorders dealing with stability, stress, identity, etc."
+  "abstract": "Work in Artificial Life aimed at informing Artificial Intelligence (Steels & Brooks, 1994, Artificial Life route to Artificial Intelligence, Lawrence Erlbaum) has drawn inspiration from biology mainly at two levels: i) a bottom-up modelling approach conceiving cognition as the evolutionary complexification of adaptive behaviour, and ii) appeals to self-organization in the domain of behaviour and neural dynamics in analogy with self-organized chemical and biological processes. But little attention has been paid to the possibility of conceiving (and modelling) behaviour in terms of a self-maintaining organized unity in analogy with minimal forms of proto-cellular (or autopoietic) life. We propose that the behavioural counterpart of a network of self-sustaining chemical reactions should be a network of interactively maintained sensorimotor dissipative structures (habits) that emerge from the continuous reciprocal interaction between brain, body and world (and not, as in previous attempts, between molecular processes and neural processes, conceiving the nervous system as operationally closed—Varela, 1979, Principles of Biological Autonomy, Elsevier). Despite its popularity among pre-Darwinian biologists (such as Aristotle, Lamarck or Bichat), pragmatists and phenomenologists alike (Dewey, Merleau-Ponty) and among pre-computationalist psychologists (like James, Goldstein, Ivo Kohler or Piaget) the notion of habit has received little attention within Artificial Life. Habits posses key properties that make them extremely attractive for modelling the organization of behaviour: a) the structure of habits can be traced back to a fully operational-dynamicist framework, b) they do not presuppose a distinction or a causal priority between perception and action, c) habits are inherently situated or enactive structures cutting across brain, body and environment, d) habits are plastic and malleable, e) habits provide a concrete sense of self-maintenance (they are both cause and effect of their occurrence) potentially implying an intrinsic and a interactive teleology and f) habits can be nested or composed at different scales. This opens up the possibility for an operational notion of what might be called Mental Life (Barandiaran, 2007, The World, the Mind and the Body, p. 49, Imprint Academic) as the continued formation of a web of habits through sensorimotor interactions whose cohesive self-maintenance constitutes the identity of a cognitive (as opposed to barely biological) agent and the world it thereby co-defines. We use some recent evolutionary robotic models on preference and habit formation (Di Paolo & Iizuka, 2008, Biosystems, 91, p. 409) to illustrate and explore the theoretical and philosophical implications of taking sensorimotor habits as the building blocks of behavioural organization. This organization takes the form of an attractor landscape whose stability is homeodynamically maintained through sensorimotor coupling. Mental Life opens up a new object of modelling in its own right, closer to the Aristotelian notion of psyche (or even the Heideggerian notion of Dasein) than to the notion of information processing, adaptive problem solving or weak conceptions of autonomy in robotics. Artificial Mental Life involves a shift from building artificial systems that satisfy externally imposed norms (engineering or evolutionary) to systems capable of generating their own norms: those required to sustain their own behavioural organization. In turn, it can become a source of new research questions to investigate the dynamics of assimilation and accommodation into an existing organization, its shaping by social interactions and institutions, or mental disorders dealing with stability, stress, identity, etc.",
+  "language": "en"
  },
  {
   "id": "2008-report-on-open-access-and-flok",
   "type": "report",
   "title": "Report on Open Access and FLOK for a New Journal in Cognitive Science",
+  "citation-key": "barandiaran2008report",
   "author": [
    {
     "family": "Barandiaran",
@@ -2906,12 +3033,14 @@
   "publisher": "ASLab (Autonomous Systems Lab), Universidad Politécnica de Madrid",
   "publisher-place": "Madrid",
   "URL": "https://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2008_-_oa_and_flok_for_journal_in_cogsci_-_aslab_report.pdf",
-  "abstract": "This report deals with the principles, context, opportunities and tools to create an Open Access and Free/Libre Open Knowledge Journal in Cognitive Science. It review different definitions of Open Access, institutions and declarations supporting it, it overviews the landscape of potentially competing Open Access journals in the field of cognitive science and it finally provides a short summary of possible resources for launching and financing a new Open Access journal."
+  "abstract": "This report deals with the principles, context, opportunities and tools to create an Open Access and Free/Libre Open Knowledge Journal in Cognitive Science. It review different definitions of Open Access, institutions and declarations supporting it, it overviews the landscape of potentially competing Open Access journals in the field of cognitive science and it finally provides a short summary of possible resources for launching and financing a new Open Access journal.",
+  "language": "en"
  },
  {
   "id": "2008-mental-life-a-naturalized-approach-to",
   "type": "thesis",
-  "title": "Mental Life: a naturalized approach to the autonomy of cognitive agents.",
+  "title": "Mental Life: a naturalized approach to the autonomy of cognitive agents",
+  "citation-key": "barandiaran2008mental",
   "author": [
    {
     "family": "Barandiaran",
@@ -2935,6 +3064,7 @@
   "id": "2007-mental-life-conceptual-models-and-synthetic",
   "type": "chapter",
   "title": "Mental Life: conceptual models and synthetic methodologies for a post-cognitivist psychology",
+  "citation-key": "barandiaran2007mental",
   "author": [
    {
     "family": "Barandiaran",
@@ -2970,12 +3100,14 @@
   "page": "49-90",
   "publisher": "Imprint Academic",
   "publisher-place": "Exeter, UK",
-  "ISBN": "978-1-84540-073-6"
+  "ISBN": "978-1-84540-073-6",
+  "language": "en"
  },
  {
   "id": "2006-on-what-makes-certain-dynamical-systems",
   "type": "article-journal",
   "title": "On What Makes Certain Dynamical Systems Cognitive: A Minimally Cognitive Organization Program",
+  "citation-key": "barandiaran2006what",
   "author": [
    {
     "family": "Barandiaran",
@@ -3003,12 +3135,14 @@
   "DOI": "10.1177/105971230601400208",
   "URL": "http://adb.sagepub.com/cgi/content/abstract/14/2/171",
   "abstract": "Dynamicism has provided cognitive science with important tools to understand some aspects of \"how cognitive agents work\" but the issue of \"what makes something cognitive\" has not been sufficiently addressed yet and, we argue, the former will never be complete without the latter. Behavioristic characterizations of cognitive properties are criticized in favor of an organizational approach focused on the internal dynamic relationships that constitute cognitive systems. A definition of cognition as adaptive-autonomy in the embodied and situated neurodynamic domain is provided: the compensatory regulation of a web of stability dependencies between sensorimotor structures is created and pre served during a historical/developmental process. We highlight the functional role of emotional embodiment: internal bioregulatory processes coupled to the formation and adaptive regulation of neurodynamic autonomy. Finally, we discuss a \"minimally cognitive behavior program\" in evolutionary simulation modeling suggesting that much is to be learned from a complementary \"minimally cognitive organization program\"",
+  "language": "en",
   "keyword": "Minimal cognition, Adaptive autonomy, Neurodynamic organization, Cognition-as-it-could-be, Emotional embodiment"
  },
  {
   "id": "2006-autonomia-comunicacion-y-evolucion-en-redes",
   "type": "article-journal",
   "title": "Autonomía, Comunicación y Evolución en redes bacterianas y tecnológicas",
+  "citation-key": "barandiaran2006autonom",
   "author": [
    {
     "family": "Barandiaran",
@@ -3030,12 +3164,14 @@
   "issue": "38",
   "page": "35-60",
   "abstract": "La estructura microcósmica del metabolismo y la comunicación en la biosfera (especialmente en relación a las redes bacterianas) ofrecen metáforas o herramientas conceptuales para entender los procesos autoorganizativos de las redes cooperativas en la tecnosfera. Partimos del análisis del origen y expresión mínima de la vida como fusión entre sistemas autónomos y estructuras formales (template). Esta fusión entre un sistema dinámico automantenido (autónomo) y estructuras moleculares recombinables da lugar al origen de la información en la naturaleza: la información genética. Si entendemos por comunicación la transmisión de información entre dos sistemas autónomos (capaces de interpretación), las redes bacterianas de transferencia genética horizontal constituyen el primer ejemplo de una red de comunicación global: un sistema de evolución abierta cooperativa responsable del mantenimiento de la mayor parte del ecosistema planetario y de la mayor red de innovación biotecnológica que conocemos. No es por tanto descabellado proyectar (de la biosfera a la tecnosfera) este marco teórico para reconceptualizar el desarrollo tecnológico humano y redescubrir la autonomía tecnológica, las comunidades de desarrollo de software libre y las redes electrónicas de intercambio de información como fundamentos de autoorganización social cooperativa.",
+  "language": "es",
   "keyword": "Transferencia genética horizontal, Autonomía, Metabolismo, Información, Comunicación, Software libre, Código abierto, Redes bacterianas, Algoritmos genéticos, Redes de innovación tecnológica"
  },
  {
   "id": "2006-alife-models-as-epistemic-artefacts",
   "type": "paper-conference",
   "title": "ALife Models as Epistemic Artefacts",
+  "citation-key": "barandiaran2006alife",
   "author": [
    {
     "family": "Barandiaran",
@@ -3057,7 +3193,7 @@
    },
    {
     "family": "Bedau",
-    "given": "Mark"
+    "given": "Mark A."
    },
    {
     "family": "Floreano",
@@ -3083,12 +3219,14 @@
   "page": "513-519",
   "publisher": "The MIT Press (Bradford Books)",
   "publisher-place": "Cambridge, MA",
-  "abstract": "Both the irreducible complexity of biological phenomena and the aim of a universalized biology (life-as-it-could-be) have lead to a deep methodological shift in the study of life; represented by the appearance of ALife, with its claim that computational modelling is the main tool for studying the general principles of biological phenomenology. However this methodological shift implies important questions concerning the aesthetic, engineering and specially the epistemological status of computational models in scientific research: halfway between the well established categories of theory and experiment. ALife models become powerful epistemic artefacts allowing the simulation of emergent phenomena, the interaction between different levels of organization and the integration of different causal factors in the very same manipulable object. The use of computational models in ALife can be classified in four main categories depending on their position between theoretical and empirical practices: generic, conceptual, functional and mechanistic. For each of these categories we analyse their epistemic value and select paradigmatic examples that illustrate how ALife models can be fruitfully inserted in the study of life."
+  "abstract": "Both the irreducible complexity of biological phenomena and the aim of a universalized biology (life-as-it-could-be) have lead to a deep methodological shift in the study of life; represented by the appearance of ALife, with its claim that computational modelling is the main tool for studying the general principles of biological phenomenology. However this methodological shift implies important questions concerning the aesthetic, engineering and specially the epistemological status of computational models in scientific research: halfway between the well established categories of theory and experiment. ALife models become powerful epistemic artefacts allowing the simulation of emergent phenomena, the interaction between different levels of organization and the integration of different causal factors in the very same manipulable object. The use of computational models in ALife can be classified in four main categories depending on their position between theoretical and empirical practices: generic, conceptual, functional and mechanistic. For each of these categories we analyse their epistemic value and select paradigmatic examples that illustrate how ALife models can be fruitfully inserted in the study of life.",
+  "language": "en"
  },
  {
   "id": "2004-behavioral-adaptive-autonomy-a-milestone-on",
   "type": "paper-conference",
-  "title": "Behavioral Adaptive Autonomy. A milestone on the Alife  route to AI?",
+  "title": "Behavioral Adaptive Autonomy. A milestone on the Alife route to AI?",
+  "citation-key": "barandiaran2004behavioral",
   "author": [
    {
     "family": "Barandiaran",
@@ -3129,12 +3267,14 @@
   "publisher": "MIT Press",
   "publisher-place": "Cambridge, MA",
   "ISBN": "978-0-262-66183-6",
-  "abstract": "While central to robotics, biology and cognitive science, the concept of autonomy remains still difficult to make operative in the realm of Alife simulation models of cognitive agents. Its deep significance as a transition concept between life and cognition (a milestone on the Alife route to AI) remains obscured in the intricate relation between metabolic/constructive processes and behavioral adaptive processes in living systems. Within a naturalized and biologically inspired dynamical approach to cognition a definition of behavioral adaptive autonomy is provided: homeostatic maintenance of essential variables under viability constraints through self-modulating behavioral coupling with the environment, hierarchically decoupled from metabolic (constructive) processes. This definition allows for a naturalized notion of behavioral adaptive functionality (that defines a proper level of modelling within Alife), structurally and interactively emergent: the mapping of the agent-environment system’s state space trajectories into the viability subspace of the essential variables of the organism."
+  "abstract": "While central to robotics, biology and cognitive science, the concept of autonomy remains still difficult to make operative in the realm of Alife simulation models of cognitive agents. Its deep significance as a transition concept between life and cognition (a milestone on the Alife route to AI) remains obscured in the intricate relation between metabolic/constructive processes and behavioral adaptive processes in living systems. Within a naturalized and biologically inspired dynamical approach to cognition a definition of behavioral adaptive autonomy is provided: homeostatic maintenance of essential variables under viability constraints through self-modulating behavioral coupling with the environment, hierarchically decoupled from metabolic (constructive) processes. This definition allows for a naturalized notion of behavioral adaptive functionality (that defines a proper level of modelling within Alife), structurally and interactively emergent: the mapping of the agent-environment system’s state space trajectories into the viability subspace of the essential variables of the organism.",
+  "language": "en"
  },
  {
   "id": "2004-a-naturalized-account-of-the-inside",
   "type": "article-journal",
   "title": "A naturalized account of the inside-outside dichotomy",
+  "citation-key": "moreno2004naturalized",
   "author": [
    {
     "family": "Moreno",
@@ -3158,12 +3298,14 @@
   "ISSN": "03798402, 22959084",
   "URL": "https://www.philosophica.ugent.be/wp-content/uploads/fulltexts/73-2.pdf",
   "abstract": "The first form of the inside-outside dichotomy appears as a self-encapsulated system with an active border. These systems are based on two complementary but asymmetric processes: constructive and interactive. The former physically constitute the system as a recursive network of component production, defining an inside. The maintenance of the constructive processes implies that the internal organization also constrains certain flows of matter and energy across the border of the system, generating interactive processes. These interactive processes ensure the maintenance of the constructive processes thus specifying a meaningful outside. Upon this basic form of identity formation, the evolutionary and historical domain is open for the emergence of a whole hierarchy and ecology of insides and outsides. These which mutually subsume and collaborate in the maintenance of the essential inside-outside dichotomy that defines the conditions of possibility of the subjects and the worlds they generate.",
+  "language": "en",
   "keyword": "Inside-outside dichotomy, Constructive and interactive loop, Agency, Naturalized philosophy"
  },
  {
   "id": "2003-activismo-digital-y-telematico-poder-y",
   "type": "chapter",
   "title": "Activismo digital y telemático. Poder y contrapoder en el ciberespacio",
+  "citation-key": "barandiaran2003activismo",
   "author": [
    {
     "family": "Barandiaran",
@@ -3179,16 +3321,18 @@
   },
   "URL": "http://201.147.150.252:8080/jspui/handle/123456789/1837",
   "abstract": "La construcción tecnológica y la introducción en el imaginario colectivo del ciberespacio (definido por el flujo de información y códigos, la esfera pública, la sociedad del espectáculo y las tecnologías de la información) abre nuevos horizontes políticos a través del establecimiento de nuevas relaciones de poder en la esfera tecnológica y comunicativa. En este contexto el activismo digital y telemático ofrece una serie de herramientas, de espacios, de canales y experimentos en los que recobrar la subjetividad política a través de la creación e inteligencia colectiva y la redefinición constante de los códigos y prácticas discursivas, comunicativas y tecnológicas que definen nuestra realidad social.",
+  "language": "es",
   "keyword": "Activismo digital y telemático, Ciberespacio, Guerrilla de la comunicación, Política, Nuevos movimientos sociales, Poder"
  },
  {
   "id": "2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica",
   "type": "article-journal",
   "title": "Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social",
+  "citation-key": "barandiaran2003hacklabs",
   "author": [
    {
     "family": "Barandiaran",
-    "given": "Xabier"
+    "given": "Xabier E."
    }
   ],
   "issued": {
@@ -3204,6 +3348,7 @@
   "id": "2002-adaptive-behaviour-autonomy-and-value-systems",
   "type": "thesis",
   "title": "Adaptive Behaviour, Autonomy and Value systems. Normative function in dynamical adaptive systems",
+  "citation-key": "barandiaran2002adaptive",
   "author": [
    {
     "family": "Barandiaran",
@@ -3221,6 +3366,7 @@
   "publisher-place": "Brighton, UK.",
   "URL": "https://xabierbarandiaran.files.wordpress.com/2022/06/barandiaran_-_2002_adaptive_behavior_autonomy_and_value_systems_-_msc_thesis.pdf",
   "abstract": "Computational functionalism [5] fails to understand the embodied and situated nature of behaviour by taking steady state functions as theoretical primitives, and by interpreting cognitive behaviour from a language-like, observer dependant framework without a naturalized normativity. Evolutionary functionalism [28, 27], on the other hand, by grounding functional normativity on historical processes fails to give an account of normative functionality based on the present causal mechanism producing behaviour. We propose an alternative autonomous dynamical framework where functionality is defined as contribution to self-maintenance [15, 10, 35] and normativity as satisfaction of closure criteria. We develop this framework by a set of formal definitions in the framework of dynamical system theory and propose the hypothesis of an homeostatic-plasticity [31, 40] based general purpose value system as an internalized normative mechanism that selects between internal state trajectories to produce adaptive functionality under different environmental conditions. To test the hypothesis we develop a simulation model where lower level specifications of a control arquitecture (an homeostatic plastic DRNN) give rise (through a simulated evolutionary process) to adaptive behaviour in a foraging task where food sources can be poisonous or profitable. Analysis of the evolved agent show that plastic changes occur when the agent produces salient adaptive interactions, those plastic changes determining the adaptive strategy. The embodied and interactive adaptive functionality is dynamically analysed, illustrating the autonomous dynamical framework.",
+  "language": "en",
   "keyword": "Homeostatic adaptation, Autonomy, Value systems, Dynamical systems, Adaptive behaviour, Emergent autonomous functionality, Normativity, Simulation models"
  }
 ]

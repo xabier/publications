@@ -1,19 +1,22 @@
 {
  "slug": "2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica",
  "id": "https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/",
+ "citekey": "barandiaran2003hacklabs",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social",
  "authors": [
   {
    "family": "Barandiaran",
-   "given": "Xabier"
+   "given": "Xabier E."
   }
  ],
- "author_string": "Barandiaran, Xabier",
+ "author_string": "Barandiaran, Xabier E.",
  "editors": [],
  "year": "2003",
  "date": "2003",
+ "date_added": "2024-09-27",
+ "date_modified": "2026-12-04",
  "venue": "",
  "series": "",
  "volume": "",
@@ -29,17 +32,26 @@
  "language": "es",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Technopolitics",
-  "Hacktivism"
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],
  "has_summary": false,
  "presentation": null,
  "reviews": [],
- "citation_apa": "Barandiaran, X. (2003). Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social.",
+ "citation_apa": "Barandiaran, X. E. (2003). Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social.",
  "links": {
   "landing": "https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/",
   "markdown": "https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/index.md",

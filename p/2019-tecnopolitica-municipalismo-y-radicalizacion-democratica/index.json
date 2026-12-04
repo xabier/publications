@@ -1,9 +1,10 @@
 {
  "slug": "2019-tecnopolitica-municipalismo-y-radicalizacion-democratica",
  "id": "https://publications.barandiaran.net/p/2019-tecnopolitica-municipalismo-y-radicalizacion-democratica/",
+ "citekey": "barandiaran2019tecnopol",
  "type": "bookSection",
  "type_label": "Book Chapter",
- "title": "Tecnopolítica, municipalismo y radicalización democrática.",
+ "title": "Tecnopolítica, municipalismo y radicalización democrática",
  "authors": [
   {
    "family": "Barandiaran",
@@ -27,6 +28,8 @@
  ],
  "year": "2019",
  "date": "2019",
+ "date_added": "2019-05-27",
+ "date_modified": "2026-12-04",
  "venue": "Ciudades Democráticas. La revuelta municipalista en el ciclo post-15M",
  "series": "",
  "volume": "",
@@ -39,15 +42,22 @@
  "issn": "",
  "doi": "",
  "url": "http://ciudadesdemocraticas.tecnopolitica.net/capitulos/capitulo6.pdf",
- "language": "",
+ "language": "es",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Technopolitics",
-  "Tecnopolítica",
-  "Municipalismo",
-  "Radicalización"
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

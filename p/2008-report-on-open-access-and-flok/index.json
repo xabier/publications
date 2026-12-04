@@ -1,6 +1,7 @@
 {
  "slug": "2008-report-on-open-access-and-flok",
  "id": "https://publications.barandiaran.net/p/2008-report-on-open-access-and-flok/",
+ "citekey": "barandiaran2008report",
  "type": "report",
  "type_label": "Report",
  "title": "Report on Open Access and FLOK for a New Journal in Cognitive Science",
@@ -14,6 +15,8 @@
  "editors": [],
  "year": "2008",
  "date": "2008",
+ "date_added": "2014-07-30",
+ "date_modified": "2026-12-04",
  "venue": "",
  "series": "",
  "volume": "",
@@ -26,15 +29,22 @@
  "issn": "",
  "doi": "",
  "url": "https://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2008_-_oa_and_flok_for_journal_in_cogsci_-_aslab_report.pdf",
- "language": "",
+ "language": "en",
  "abstract": "This report deals with the principles, context, opportunities and tools to create an Open Access and Free/Libre Open Knowledge Journal in Cognitive Science. It review different definitions of Open Access, institutions and declarations supporting it, it overviews the landscape of potentially competing Open Access journals in the field of cognitive science and it finally provides a short summary of possible resources for launching and financing a new Open Access journal.",
  "keywords": [],
- "topics": [
-  "Cognition",
-  "Cognitive science",
-  "Free software",
-  "Open access"
+ "subjects": [
+  {
+   "id": "free-knowledge-commons",
+   "label": "Free knowledge & commons",
+   "url": "https://publications.barandiaran.net/?topic=free-knowledge-commons"
+  }
  ],
+ "topics": [
+  "Free knowledge & commons"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

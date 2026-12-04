@@ -1,6 +1,7 @@
 {
  "slug": "2013-quantifying-political-self-organization-in-social",
  "id": "https://publications.barandiaran.net/p/2013-quantifying-political-self-organization-in-social/",
+ "citekey": "aguilera2013quantifying",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter",
@@ -19,13 +20,15 @@
   },
   {
    "family": "Bedia",
-   "given": "Manuel"
+   "given": "Manuel G."
   }
  ],
- "author_string": "Aguilera, Miguel; Morer, Ignacio; Barandiaran, Xabier E.; Bedia, Manuel",
+ "author_string": "Aguilera, Miguel; Morer, Ignacio; Barandiaran, Xabier E.; Bedia, Manuel G.",
  "editors": [],
  "year": "2013",
  "date": "2013-09-02",
+ "date_added": "2014-10-30",
+ "date_modified": "2026-12-04",
  "venue": "P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013",
  "series": "",
  "volume": "",
@@ -38,20 +41,29 @@
  "issn": "",
  "doi": "10.7551/978-0-262-31709-2-ch057",
  "url": "http://mitpress.mit.edu/sites/default/files/titles/content/ecal13/ch057.html",
- "language": "",
+ "language": "en",
  "abstract": "The objective of this work is to better analyse and understand social self-organization in the context of social media and political activism. More specifically, we centre our analysis in the presence of fractal scaling in the form of 1/f noise in different Twitter communication networks related to the Spanish 15M movement. We show how quantitative indexes of brown, white and pink noise correlate with qualitatively different forms of social coordination of protests: rigidly organized protests (brown noise), reactive-spontaneous protests (white noise) and complex genuinely self-organized protests (pink noise). In addition, pink noise processes present correlations that reach much further in time, maintaining a dynamical coherence that last several days, and also show a balance between mean distance and clustering coefficient within the interaction network.",
  "keywords": [],
- "topics": [
-  "Self-organization",
-  "Social movements"
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],
  "has_summary": false,
  "presentation": null,
  "reviews": [],
- "citation_apa": "Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. (2013). Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter. In P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013 (pp. 395-402). MIT Press. https://doi.org/10.7551/978-0-262-31709-2-ch057",
+ "citation_apa": "Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. G. (2013). Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter. In P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013 (pp. 395-402). MIT Press. https://doi.org/10.7551/978-0-262-31709-2-ch057",
  "links": {
   "landing": "https://publications.barandiaran.net/p/2013-quantifying-political-self-organization-in-social/",
   "markdown": "https://publications.barandiaran.net/p/2013-quantifying-political-self-organization-in-social/index.md",

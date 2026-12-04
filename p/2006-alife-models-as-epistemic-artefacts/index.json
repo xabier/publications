@@ -1,6 +1,7 @@
 {
  "slug": "2006-alife-models-as-epistemic-artefacts",
  "id": "https://publications.barandiaran.net/p/2006-alife-models-as-epistemic-artefacts/",
+ "citekey": "barandiaran2006alife",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "ALife Models as Epistemic Artefacts",
@@ -26,7 +27,7 @@
   },
   {
    "family": "Bedau",
-   "given": "Mark"
+   "given": "Mark A."
   },
   {
    "family": "Floreano",
@@ -43,6 +44,8 @@
  ],
  "year": "2006",
  "date": "2006",
+ "date_added": "2010-11-30",
+ "date_modified": "2026-12-04",
  "venue": "Artificial Life X : Proceedings of the Tenth International Conference on the Simulation and Synthesis of Living Systems",
  "series": "",
  "volume": "",
@@ -55,14 +58,28 @@
  "issn": "",
  "doi": "",
  "url": "",
- "language": "",
+ "language": "en",
  "abstract": "Both the irreducible complexity of biological phenomena and the aim of a universalized biology (life-as-it-could-be) have lead to a deep methodological shift in the study of life; represented by the appearance of ALife, with its claim that computational modelling is the main tool for studying the general principles of biological phenomenology. However this methodological shift implies important questions concerning the aesthetic, engineering and specially the epistemological status of computational models in scientific research: halfway between the well established categories of theory and experiment. ALife models become powerful epistemic artefacts allowing the simulation of emergent phenomena, the interaction between different levels of organization and the integration of different causal factors in the very same manipulable object. The use of computational models in ALife can be classified in four main categories depending on their position between theoretical and empirical practices: generic, conceptual, functional and mechanistic. For each of these categories we analyse their epistemic value and select paradigmatic examples that illustrate how ALife models can be fruitfully inserted in the study of life.",
  "keywords": [],
- "topics": [
-  "A-Life",
-  "Artificial life",
-  "Complexity"
+ "subjects": [
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
  ],
+ "topics": [
+  "Normativity & function",
+  "Artificial life & robotics"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

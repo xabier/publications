@@ -1,6 +1,7 @@
 {
  "slug": "2015-multitudinous-identities-a-qualitative-and-network",
  "id": "https://publications.barandiaran.net/p/2015-multitudinous-identities-a-qualitative-and-network/",
+ "citekey": "monterde2015multitudinous",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Multitudinous identities: a qualitative and network analysis of the 15M collective identity",
@@ -30,6 +31,8 @@
  "editors": [],
  "year": "2015",
  "date": "2015-05-20",
+ "date_added": "2015-05-21",
+ "date_modified": "2020-01-12",
  "venue": "Information, Communication & Society",
  "series": "",
  "volume": "18",
@@ -53,7 +56,22 @@
   "Synchronization analysis",
   "Multitudinous identity"
  ],
+ "subjects": [
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  },
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

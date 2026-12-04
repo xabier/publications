@@ -1,6 +1,7 @@
 {
  "slug": "2026-outonomy-the-very-idea",
  "id": "https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/",
+ "citekey": "barandiaran2026outonomyb",
  "type": "bookSection",
  "type_label": "Book Chapter",
  "title": "Outonomy, the Very Idea",
@@ -27,6 +28,8 @@
  ],
  "year": "2026",
  "date": "2026",
+ "date_added": "2024-11-14",
+ "date_modified": "2025-11-03",
  "venue": "Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual",
  "series": "",
  "volume": "",
@@ -51,7 +54,22 @@
   "Collectivity",
   "Environmentality"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  }
+ ],
  "topics": [],
+ "rights": "CC BY 4.0",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_label": "CC BY 4.0",
  "keywords_note": "",
  "featured": false,
  "talks": [],
@@ -67,7 +85,9 @@
   "html": "https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html",
   "bibtex": "https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.bib",
   "ris": "https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.ris",
-  "publisher": "https://doi.org/10.1007/978-3-032-05501-9_1"
+  "publisher": "https://doi.org/10.1007/978-3-032-05501-9_1",
+  "fulltext_markdown": "https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/fulltext.md"
  },
+ "part_of": "2026-outonomy-fleshing-out-the-concept-of",
  "summary_html": "<p class=\"summary-meta\">Extended summary of the chapter that introduces the concept of outonomy and opens the volume. The quotations, verbatim from the open-access chapter with its page numbers, are its key definitions, ready to copy and cite as Barandiaran &amp; Etxeberria (2026).</p>\n            <h4>A modern concept in crisis</h4>\n            <p>Autonomy, the capacity of a system to operate according to its own norms, runs through biology (the defining character of life, function, teleology, agency, health), metaphysics (action, free will, emergence), ethics (freedom and responsibility) and political theory (the subject, emancipation, democratic self-institution). These uses circulate and cross-pollinate, but many still gravitate around a cluster of properties inherited from modernity: an individual conceived as self-sufficient, internalist and abstract. That picture is now under pressure from several directions: symbionts and holobionts unsettle the boundaries of the organism; embodied and extended approaches spread cognition beyond the skull; feminist philosophers recast autonomy as constituted by social relations; and the environment is no longer a passive backdrop.</p>\n            <p>The threats are practical as well as conceptual: technologies and capital that escape democratic control, epitomised by artificial intelligence, and the “intrusion of Gaia”, which destabilises the material conditions of human societies.</p>\n            <blockquote class=\"summary-quote\">“It might be tempting to put into question the very concept of autonomy altogether.”<cite>— Barandiaran &amp; Etxeberria 2026, p. 5</cite></blockquote>\n            <p>The authors choose renewal instead. Organicist, organizational and enactive theories, heirs to a line running from Aristotle, Spinoza and Kant through Bernard, Cannon and Goldstein to cybernetics, autopoiesis and Margulis’s symbiogenesis, already conceive autonomy as a dynamic, relational process sustained through interaction with the environment.</p>\n            <h4>Outonomy and its six properties</h4>\n            <blockquote class=\"summary-quote\">“Departing from the legacy of modern individualistic views of autonomy, we introduce and elaborate an renewed approach by the term Outonomy, after the language game of ‘out’, to break the self-referential appeal of the ‘autos’ (self).”<cite>— p. 6</cite></blockquote>\n            <p>Four properties expand autonomy beyond the individual towards its environment:</p>\n            <p><strong>Interactivity.</strong> Exchanges across membrane, skin, skull or border are not mere resource intake but forms of constitution; breathing and touching are ways in which the individual’s autonomy is made.</p>\n            <p><strong>Collectivity.</strong> Every autonomy is both enabled and limited by interactions with other agents, from the origins of life and reproduction to the relational, interdependent autonomy of moral and political subjects.</p>\n            <p><strong>Extensionality.</strong> Autonomous systems extend into sedimented structures they build, from biofilms, nests and stigmergic structures to technologies and institutions, which can in turn become so autonomous that they hinder their makers.</p>\n            <p><strong>Environmentality.</strong> Every autonomous system depends on a wider environment that actively sustains it and is largely constructed by interdependent autonomous systems, which challenges anthropocentric models of governance.</p>\n            <p>Two further properties reshape the self (<em>autos</em>) and the norm (<em>nomos</em>) across these four scales:</p>\n            <p><strong>Integration.</strong> The type and degree of integration of heterogeneous, interdependent processes can serve as the criterion of a system’s identity, perhaps complementing or replacing closure, and allowing autonomy to be a matter of degree.</p>\n            <blockquote class=\"summary-quote\">“Sustainability: The normative matrix that characterizes autonomous systems incorporates the care for the sustainability of what is beyond the individual.”<cite>— p. 8</cite></blockquote>\n            <p>Care, in Puig de la Bellacasa’s sense of the practices that sustain bodies, communities and environments, enters the definition of autonomy itself, and with it the precariousness of the relational scales that support and implicate individuals. Each property is linked to chapters of the volume, from prebiotic chemistry and reproduction to menstrual health, psychiatry, technology, social-ecological systems and oppression.</p>"
 }

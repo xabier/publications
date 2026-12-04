@@ -1,6 +1,7 @@
 {
  "slug": "2020-defining-collective-identities-in-technopolitical-interaction",
  "id": "https://publications.barandiaran.net/p/2020-defining-collective-identities-in-technopolitical-interaction/",
+ "citekey": "barandiaran2020defining",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Defining Collective Identities in Technopolitical Interaction Networks",
@@ -22,6 +23,8 @@
  "editors": [],
  "year": "2020",
  "date": "2020",
+ "date_added": "2019-12-16",
+ "date_modified": "2025-02-06",
  "venue": "Frontiers in Psychology",
  "series": "",
  "volume": "11",
@@ -44,7 +47,17 @@
   "Social network analysis",
   "Technopolitics"
  ],
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

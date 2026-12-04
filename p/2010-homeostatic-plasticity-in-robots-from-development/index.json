@@ -1,6 +1,7 @@
 {
  "slug": "2010-homeostatic-plasticity-in-robots-from-development",
  "id": "https://publications.barandiaran.net/p/2010-homeostatic-plasticity-in-robots-from-development/",
+ "citekey": "barandiaran2010homeostatic",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2010",
  "date": "2010",
+ "date_added": "2019-03-15",
+ "date_modified": "2026-12-04",
  "venue": "Proceedings of CogSys2010",
  "series": "",
  "volume": "",
@@ -30,13 +33,28 @@
  "issn": "",
  "doi": "",
  "url": "http://cogsys2010.ethz.ch/proceedings.html",
- "language": "",
+ "language": "en",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Habits",
-  "Robotics"
+ "subjects": [
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
  ],
+ "topics": [
+  "Sensorimotor & habits",
+  "Artificial life & robotics"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

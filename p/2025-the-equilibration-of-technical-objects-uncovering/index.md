@@ -5,9 +5,12 @@
 - **Type:** Journal Article
 - **Published in:** Topoi
 - **DOI:** [10.1007/s11245-025-10259-4](https://doi.org/10.1007/s11245-025-10259-4)
+- **Language:** English
 - **Keywords:** Technology, Normativity, Sensorimotor scheme, Radical embodiment, Enactivism, Affordances
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Enactivism, Sensorimotor & habits
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2025-the-equilibration-of-technical-objects-uncovering/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-equilibration-of-technical-objects-uncovering.pdf) · [HTML](https://publications.barandiaran.net/html/2025-the-equilibration-of-technical-objects-uncovering.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-equilibration-of-technical-objects-uncovering.pdf) · [HTML](https://publications.barandiaran.net/html/2025-the-equilibration-of-technical-objects-uncovering.html) · [Markdown](https://publications.barandiaran.net/p/2025-the-equilibration-of-technical-objects-uncovering/fulltext.md)
 
 ## Abstract
 
@@ -80,5 +83,20 @@ Normativity in technology use is neither abstract rule-following nor merely inte
 
 Pérez-Verdugo, M., & Barandiaran, X. E. (2025). The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement. *Topoi*. https://doi.org/10.1007/s11245-025-10259-4
 
-BibTeX: https://publications.barandiaran.net/citations/2025-the-equilibration-of-technical-objects-uncovering.bib · RIS: https://publications.barandiaran.net/citations/2025-the-equilibration-of-technical-objects-uncovering.ris
+```bibtex
+@article{prezverdugo2025equilibration,
+  author = {Pérez-Verdugo, Marta and Barandiaran, Xabier E.},
+  title = {The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement},
+  year = {2025},
+  journal = {Topoi},
+  issn = {1572-8749},
+  doi = {10.1007/s11245-025-10259-4},
+  url = {https://doi.org/10.1007/s11245-025-10259-4},
+  langid = {english},
+  abstract = {In this paper we argue that radically embodied approaches to cognition can be expanded to show that: (a) our sensorimotor engagements with technical objects can be normatively shaped in a direct manner (i.e. not necessarily involving symbolic processes), and that (b) this normativity is not only anchored in the agent but also partially supported by technical objects themselves. We depart from the enactive reinterpretation of Piagetian sensorimotor schemes and his theory of equilibration to establish how both agent-sided and environment-sided support structures (including artefacts) contribute to the autonomous self-maintenance of sensorimotor networks. We will then introduce technical behaviour as a regulatory transformation of the environment enacted to equilibrate certain sensorimotor structures. We will defend that technical objects, as products of technical behaviour, sediment these normative constraints in their material structure. Then, through the dynamics of assimilation and accommodation, we schematize how different scenarios give rise to canonical or alternative uses in the encounter of agents with artefacts. Finally, we will offer a complexification of the normative entanglement of objects and agents by introducing the sociohistorical notion of activity as developed within Activity Theory approaches as collectively articulating individual actions. Based on all of this, we will have offered a picture of technical objects as also radically embodying normative layers, without submitting to an overly-deterministic picture of artefacts as rigidly prescribing behaviour, or to the purely symbolic or culturalist interpretation of them.},
+  keywords = {Technology, Normativity, Sensorimotor scheme, Radical embodiment, Enactivism, Affordances}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2025-the-equilibration-of-technical-objects-uncovering.bib · RIS: https://publications.barandiaran.net/citations/2025-the-equilibration-of-technical-objects-uncovering.ris
 

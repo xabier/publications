@@ -1,6 +1,7 @@
 {
  "slug": "2026-sensorimotor-norms-and-social-norms-a",
  "id": "https://publications.barandiaran.net/p/2026-sensorimotor-norms-and-social-norms-a/",
+ "citekey": "prokop2026sensorimotor",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Sensorimotor Norms and Social Norms: A Pluralistic Proposal",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2026",
  "date": "2026-02-26",
+ "date_added": "2024-08-26",
+ "date_modified": "2026-04-17",
  "venue": "Review of Philosophy and Psychology",
  "series": "",
  "volume": "",
@@ -41,7 +44,27 @@
   "Normative behavior",
   "Practical skill"
  ],
+ "subjects": [
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "enactivism",
+   "label": "Enactivism",
+   "url": "https://publications.barandiaran.net/?topic=enactivism"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  }
+ ],
  "topics": [],
+ "rights": "CC BY 4.0",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "license_label": "CC BY 4.0",
  "keywords_note": "",
  "featured": false,
  "talks": [],
@@ -57,7 +80,8 @@
   "html": "https://publications.barandiaran.net/html/2026-sensorimotor-norms-and-social-norms-a.html",
   "bibtex": "https://publications.barandiaran.net/citations/2026-sensorimotor-norms-and-social-norms-a.bib",
   "ris": "https://publications.barandiaran.net/citations/2026-sensorimotor-norms-and-social-norms-a.ris",
-  "publisher": "https://doi.org/10.1007/s13164-026-00805-3"
+  "publisher": "https://doi.org/10.1007/s13164-026-00805-3",
+  "fulltext_markdown": "https://publications.barandiaran.net/p/2026-sensorimotor-norms-and-social-norms-a/fulltext.md"
  },
  "summary_html": "<p class=\"summary-meta\">Extended summary of the article’s argument and its own contributions. The quotations, verbatim from the open-access article, are its key definitions and claims, ready to copy and cite as Prokop &amp; Barandiaran (2026). The article has no printed page numbers yet; pages refer to its PDF.</p>\n            <h4>The question: are skill norms only social?</h4>\n            <p>Mountain biking, high jumping or toolmaking are norm-governed: a performance can be done well or badly. The dominant view in psychology, anthropology and philosophy, which the authors call “the standard view”, explains these standards exclusively as social norms. The article defends a pluralist alternative: practical skills answer to several kinds of standards, and some of them, sensorimotor norms, are not fully captured by social rules and expectations.</p>\n            <h4>Authority and compliance</h4>\n            <p>Following Haugeland, the article separates two questions any norm raises: how people come to comply with it, and where its authority, its claim on compliance, comes from. Psychological accounts of norm learning usually answer the first and leave the second open, and norms with different sources of authority (a recipe, a traffic law) may rely on the same mechanisms of compliance. For social norms, the working definition comes from Westra and Andrews’ “normative regularities”: patterns of behavioural conformity whose authority derives at least partly from a community and whose compliance is maintained at least partly by social interaction.</p>\n            <h4>The Fosbury Flop and the normativity of technique</h4>\n            <p>In 1968 Dick Fosbury won the Olympic high jump with a backwards technique that broke with the prevailing straddle, and it was at once clear that he was doing something right. Social norms cannot fully explain that rightness: convention said his jump was wrong, and the rules only say that the highest clearance wins, which does not explain why this technique clears higher. Drawing on Di Paolo, Buhrmann and Barandiaran’s account of sensorimotor coordinations, schemes and networks, the authors define techniques as specific spatiotemporal organisations of sensorimotor schemes.</p>\n            <blockquote class=\"summary-quote\">“In short, techniques are context-sensitive strategies for performing a goal-oriented activity, characterised by ‘behavioural signatures’ or spatiotemporal profiles of sensorimotor organisation.”<cite>— Prokop &amp; Barandiaran 2026, p. 8</cite></blockquote>\n            <p>Techniques are embodied and embedded: the Flop may not be best for every jumper, depending on strength and build. That situatedness does not undermine their authority; it specifies it.</p>\n            <blockquote class=\"summary-quote\">“In summary, we can characterise sensorimotor norms as standards of assessment of behaviour which apply in the context of goal-directed activities performed in specific situations, which include aspects of an agent’s body and environment.”<cite>— p. 9</cite></blockquote>\n            <blockquote class=\"summary-quote\">“Sensorimotor normativity derives from fundamentally embodied and sensorimotor organizational constraints on individual behaviour, which exert their action-guiding force independently of how other individuals or a group of agents behave.”<cite>— p. 9</cite></blockquote>\n            <h4>Rereading Birch’s skill hypothesis</h4>\n            <p>Jonathan Birch’s skill hypothesis holds that complex motor and craft skills are guided by internally represented norms of correct performance, and that this capacity evolved to standardise, learn and teach toolmaking. Birch locates these norms in well-calibrated cognitive-control models coupled with affect, so that deviations feel wrong. The authors argue that such models are normatively silent: they explain how an agent follows a standard, not what makes it the right one, that is, compliance rather than authority. Birch’s own examples, which depend on terrain, equipment, body and technique, already point to standards that are not socially maintained, whereas his toolmaking story treats “technical norms” as purely social, “our ways” of doing things.</p>\n            <p>Two readings follow: a standard one, in which skill norms are only social, and a pluralistic one, in which some are not fully socially constituted. The pluralistic reading is more consistent. When Kath rides a hard section smoothly and Wayne has to get off his bike, both “complete the section”, yet one is clearly doing it better; sensorimotor norms say what “instrumentally effective” means. They also explain Westra and Andrews’ observation that the normativity of craft is transparent, embodied and concrete.</p>\n            <h4>Objections, innovation and norm change</h4>\n            <p>Social norms are often a condition of intelligibility (high jumping is defined by its rules), but they are not sufficient to explain why a technique is correct. Animal skills such as a falcon’s stoop show norm-governed performance with little social input, and it would be ad hoc to deny such standards a role once human skills are socially scaffolded. Pluralism pays off in explaining how norms emerge and change. A handaxe too long to hold is wrong first because of hand size and grip, and community-wide standards can emerge from such shared bodily constraints. Fosbury’s innovation is best explained as a tension between norms with different sources of authority: the sensorimotor norm in his technique against the social norm of prevailing convention.</p>\n            <blockquote class=\"summary-quote\">“In our view, this is because socio-normative standards involved in motor and craft skills underdetermine the space of possible ways of meeting them (since they tend towards behavioural conformity and coordination at the expense of individual differences).”<cite>— p. 18</cite></blockquote>\n            <h4>Prospects and conclusion</h4>\n            <p>Sensorimotor norms could help with the circularity problem in accounts of how social norms originate and are learned, since some learning norms must be non-social, and with a finer-grained link between biological and social norms than evolutionary function provides. They could also ground the instrumental-rationality norms that developmental psychology often takes for granted.</p>\n            <blockquote class=\"summary-quote\">“In summary, to advocate a pluralistic perspective is not to say that the predominant focus on social norms is, strictly speaking, false or unjustified in the context of motor and craft skills.”<cite>— p. 20</cite></blockquote>\n            <p>It is rather to recognise that a wider view, attentive to several kinds of norms, explains phenomena that the focus on social norms presupposes but does not account for.</p>"
 }

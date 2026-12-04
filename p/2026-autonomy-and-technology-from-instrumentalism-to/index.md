@@ -6,9 +6,12 @@
 - **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 111-120
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9_11](https://doi.org/10.1007/978-3-032-05501-9_11)
+- **Language:** English
 - **Keywords:** Instrumentalism, Autonomy of technology, Technopolitical autonomy, Technocomplexity
+- **Topics (this site’s classification):** Autonomy, Technopolitics & democracy
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-autonomy-and-technology-from-instrumentalism-to/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-technology-from-instrumentalism-to.pdf) · [HTML](https://publications.barandiaran.net/html/2026-autonomy-and-technology-from-instrumentalism-to.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-technology-from-instrumentalism-to.pdf) · [HTML](https://publications.barandiaran.net/html/2026-autonomy-and-technology-from-instrumentalism-to.html) · [Markdown](https://publications.barandiaran.net/p/2026-autonomy-and-technology-from-instrumentalism-to/fulltext.md)
 
 ## Abstract
 
@@ -49,5 +52,24 @@ Democratic technopolitical forms would involve affected humans and non-humans in
 
 Calleja-López, A., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). Autonomy and Technology: From Instrumentalism to Technocomplexity. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 111-120). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_11
 
-BibTeX: https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.bib · RIS: https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.ris
+```bibtex
+@incollection{callejalpez2026autonomy,
+  author = {Calleja-López, Antonio and Pérez-Verdugo, Marta and Barandiaran, Xabier E.},
+  editor = {Barandiaran, Xabier E. and Etxeberria, Arantza},
+  title = {Autonomy and Technology: From Instrumentalism to Technocomplexity},
+  year = {2026},
+  booktitle = {Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual},
+  pages = {111-120},
+  publisher = {Springer Nature Switzerland},
+  address = {Cham},
+  isbn = {978-3-032-05501-9},
+  doi = {10.1007/978-3-032-05501-9_11},
+  url = {https://doi.org/10.1007/978-3-032-05501-9_11},
+  langid = {english},
+  abstract = {In this chapter, we briefly present different visions of the relationships between technology and autonomy. We accomplish this by a historical and (partly) dialectical exploration of three positions. We start with the modern thesis by which autonomous humans instrumentalize tools and techniques for their own benefit and self-determination. Next, we address the antithesis: the notion that technological systems have become autonomous, subordinating people to their own self-maintenance. Finally, we explore a synthetic position, which underlines that the only space for autonomy in a technologically mediated world is a technopolitical autonomy that takes the individual beyond itself, back to the ontotechnical constitution of its being, and forward into a personal and collective, ethical and political, participation in its becoming.},
+  keywords = {Instrumentalism, Autonomy of technology, Technopolitical autonomy, Technocomplexity}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.bib · RIS: https://publications.barandiaran.net/citations/2026-autonomy-and-technology-from-instrumentalism-to.ris
 

@@ -1,6 +1,7 @@
 {
  "slug": "2017-deliberative-platform-design-the-case-study",
  "id": "https://publications.barandiaran.net/p/2017-deliberative-platform-design-the-case-study/",
+ "citekey": "aragn2017deliberative",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Deliberative Platform Design: The Case Study of the Online Discussions in Decidim Barcelona",
@@ -38,6 +39,8 @@
  "editors": [],
  "year": "2017",
  "date": "2017-09-13",
+ "date_added": "2017-12-26",
+ "date_modified": "2020-01-12",
  "venue": "Social Informatics",
  "series": "Lecture Notes in Computer Science",
  "volume": "",
@@ -60,7 +63,17 @@
   "Online discussions",
   "Discussion threads"
  ],
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

@@ -1,6 +1,7 @@
 {
  "slug": "2024-thermina-a-minimal-model-of-autonomous",
  "id": "https://publications.barandiaran.net/p/2024-thermina-a-minimal-model-of-autonomous/",
+ "citekey": "aguilera2024thermina",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Thermina: A minimal model of autonomous agency from the lens of stochastic thermodynamics",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2024",
  "date": "2024-07-22",
+ "date_added": "2024-04-11",
+ "date_modified": "2024-07-22",
  "venue": "",
  "series": "",
  "volume": "",
@@ -29,15 +32,29 @@
  "isbn": "",
  "issn": "",
  "doi": "10.1162/isal_a_00826",
- "url": "https://dx.doi.org/10.1162/isal_a_00826",
+ "url": "https://doi.org/10.1162/isal_a_00826",
  "language": "en",
- "abstract": "Abstract. We introduce a minimal model of a thermodynamic agent capable of maintaining far-from-equilibrium states by actively harvesting and storing free energy from its environment. Inspired by minimal models of autonomy like Bittorio (Varela et al., 1991), our agent —labelled Thermina—gives shape to a theoretical framework for studying the interplay between thermodynamics and autonomy. By analytically studying the nonequilibrium steady state of the system, we distinguish between regions of ‘autonomous’ states —sustaining themselves out-of-equilibrium by harvesting free energy from the environment— and regions of ‘non-autonomous’ states —close to thermodynamic equilibrium and with very low chances of gathering free energy. Furthermore, we inspect the adaptive mechanisms that allow an agent to regulate its interaction with the environment to robustly maintain its nonequilibrium state. Studying in detail the behaviour of the system, we aim to provide insights into the broader question of how thermodynamic processes contribute to the emergence and maintenance of complex, adaptive behaviour in natural and artificial systems.",
+ "abstract": "We introduce a minimal model of a thermodynamic agent capable of maintaining far-from-equilibrium states by actively harvesting and storing free energy from its environment. Inspired by minimal models of autonomy like Bittorio (Varela et al., 1991), our agent —labelled Thermina—gives shape to a theoretical framework for studying the interplay between thermodynamics and autonomy. By analytically studying the nonequilibrium steady state of the system, we distinguish between regions of ‘autonomous’ states —sustaining themselves out-of-equilibrium by harvesting free energy from the environment— and regions of ‘non-autonomous’ states —close to thermodynamic equilibrium and with very low chances of gathering free energy. Furthermore, we inspect the adaptive mechanisms that allow an agent to regulate its interaction with the environment to robustly maintain its nonequilibrium state. Studying in detail the behaviour of the system, we aim to provide insights into the broader question of how thermodynamic processes contribute to the emergence and maintenance of complex, adaptive behaviour in natural and artificial systems.",
  "keywords": [],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "agency",
+   "label": "Agency",
+   "url": "https://publications.barandiaran.net/?topic=agency"
+  }
+ ],
  "topics": [
   "Autonomy",
-  "Agency",
-  "Adaptive behavior"
+  "Agency"
  ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],
@@ -52,6 +69,6 @@
   "pdf": "https://publications.barandiaran.net/pdfs/2024-thermina-a-minimal-model-of-autonomous.pdf",
   "bibtex": "https://publications.barandiaran.net/citations/2024-thermina-a-minimal-model-of-autonomous.bib",
   "ris": "https://publications.barandiaran.net/citations/2024-thermina-a-minimal-model-of-autonomous.ris",
-  "publisher": "https://dx.doi.org/10.1162/isal_a_00826"
+  "publisher": "https://doi.org/10.1162/isal_a_00826"
  }
 }

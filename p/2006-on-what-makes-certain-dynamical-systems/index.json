@@ -1,6 +1,7 @@
 {
  "slug": "2006-on-what-makes-certain-dynamical-systems",
  "id": "https://publications.barandiaran.net/p/2006-on-what-makes-certain-dynamical-systems/",
+ "citekey": "barandiaran2006what",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "On What Makes Certain Dynamical Systems Cognitive: A Minimally Cognitive Organization Program",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2006",
  "date": "2006-06-01",
+ "date_added": "2010-03-15",
+ "date_modified": "2026-12-04",
  "venue": "Adaptive Behavior",
  "series": "",
  "volume": "14",
@@ -30,7 +33,7 @@
  "issn": "1059-7123",
  "doi": "10.1177/105971230601400208",
  "url": "http://adb.sagepub.com/cgi/content/abstract/14/2/171",
- "language": "",
+ "language": "en",
  "abstract": "Dynamicism has provided cognitive science with important tools to understand some aspects of \"how cognitive agents work\" but the issue of \"what makes something cognitive\" has not been sufficiently addressed yet and, we argue, the former will never be complete without the latter. Behavioristic characterizations of cognitive properties are criticized in favor of an organizational approach focused on the internal dynamic relationships that constitute cognitive systems. A definition of cognition as adaptive-autonomy in the embodied and situated neurodynamic domain is provided: the compensatory regulation of a web of stability dependencies between sensorimotor structures is created and pre served during a historical/developmental process. We highlight the functional role of emotional embodiment: internal bioregulatory processes coupled to the formation and adaptive regulation of neurodynamic autonomy. Finally, we discuss a \"minimally cognitive behavior program\" in evolutionary simulation modeling suggesting that much is to be learned from a complementary \"minimally cognitive organization program\"",
  "keywords": [
   "Minimal cognition",
@@ -39,7 +42,32 @@
   "Cognition-as-it-could-be",
   "Emotional embodiment"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

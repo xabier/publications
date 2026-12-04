@@ -9,10 +9,13 @@
 - **Type:** Preprint
 - **Publisher:** SocArXiv
 - **DOI:** [10.31235/osf.io/cbv4d_v1](https://doi.org/10.31235/osf.io/cbv4d_v1)
+- **Language:** English
 - **Keywords:** Intention economy, Generative AI, Intentionality, Midtended cognition, Extractivism of the will, Dividuality, Computational general intellect, Technopolitics, Attention economy
+- **Topics (this site’s classification):** AI & LLMs, Technopolitics & democracy, Free knowledge & commons
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical.pdf) · [HTML](https://publications.barandiaran.net/html/2026-a-critique-of-the-new-technopolitical.html) · [Markdown](https://publications.barandiaran.net/p/2026-a-critique-of-the-new-technopolitical/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_IntentionEconomy.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
 - **Translations:** [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf)
 - **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4)
@@ -137,9 +140,11 @@ Barandiaran, X. E., de la Torre, P. G., & Pérez-Verdugo, M. (2026). *A Critique
 - **Type:** Preprint
 - **Publisher:** arXiv
 - **DOI:** [10.48550/arXiv.2610.39869](https://doi.org/10.48550/arXiv.2610.39869)
+- **Language:** English
 - **Keywords:** Susceptive sense-making, Incorporation, Incarnation, Excorporation, Excarnation, Autonomy, Linguistic bodies, LLMs
+- **Topics (this site’s classification):** Autonomy, Enactivism, AI & LLMs
 - **Landing page:** https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [plain text](https://publications.barandiaran.net/txt/Cuffari2026_IncorporatingMachineOthers.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [Markdown](https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Cuffari2026_IncorporatingMachineOthers.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-incorporating-machine-others-an-enactive-exploration.m4b)
 
 ### Abstract
@@ -232,10 +237,13 @@ Cuffari, E. C., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). *Incorporating 
 - **Type:** Journal Article
 - **Published in:** Phenomenology and the Cognitive Sciences
 - **DOI:** [10.1007/s11097-026-10199-3](https://doi.org/10.1007/s11097-026-10199-3)
+- **Language:** English
 - **Keywords:** Behavioural norms, Teleology, Goal-directedness, Organizational biology, Teleosemantics, A-not-B error, Sensorimotor normativity
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Enactivism, Sensorimotor & habits
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b)
 
 ### Abstract
@@ -337,11 +345,14 @@ Barandiaran, X. E., & Rama, T. (2026). Sensorimotor teleology and goal-directedn
 - **Type:** Journal Article
 - **Published in:** Biological Theory, 21(1), 51-69
 - **DOI:** [10.1007/s13752-025-00500-z](https://doi.org/10.1007/s13752-025-00500-z)
+- **Language:** English
 - **Keywords:** Autonomous organization, Dysfunction, Malfunction, Natural norms, Normative field, Normative function
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Neurodynamics
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [plain text](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-organizational-accounts-of-malfunction-the-dual.pdf) · [HTML](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual.html) · [Markdown](https://publications.barandiaran.net/p/2026-organizational-accounts-of-malfunction-the-dual/fulltext.md) · [script for text-to-speech (references omitted)](https://publications.barandiaran.net/txt/barandiaran-2026-organizational-accounts-malfunction.txt)
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-organizational-accounts-of-malfunction-the-dual.m4b) · [podcast](https://publications.barandiaran.net/podcasts/barandiaran-organizational-account-malfunction.m4a)
+- **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-organizational-accounts-of-malfunction-the-dual-video.mp4)
 
 ### Abstract
 
@@ -427,9 +438,12 @@ Barandiaran, X. E. (2026). Organizational Accounts of Malfunction: The Dual-Orde
 - **Type:** Journal Article
 - **Published in:** Review of Philosophy and Psychology
 - **DOI:** [10.1007/s13164-026-00805-3](https://doi.org/10.1007/s13164-026-00805-3)
+- **Language:** English
 - **Keywords:** Normativity, Rule-following, Social norms, Sensorimotor norms, Normative cognition, Normative behavior, Practical skill
+- **Topics (this site’s classification):** Normativity & function, Enactivism, Sensorimotor & habits
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-norms-and-social-norms-a/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-norms-and-social-norms-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-norms-and-social-norms-a.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-norms-and-social-norms-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-norms-and-social-norms-a.html) · [Markdown](https://publications.barandiaran.net/p/2026-sensorimotor-norms-and-social-norms-a/fulltext.md)
 
 ### Abstract
 
@@ -497,7 +511,10 @@ Prokop, M., & Barandiaran, X. E. (2026). Sensorimotor Norms and Social Norms: A 
 - **Type:** Book
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9](https://doi.org/10.1007/978-3-032-05501-9)
+- **Language:** English
 - **Keywords:** Outonomy, Autonomy, Human autonomy, Animal autonomy, Biology and politics, Contemporary philosophy of autonomy
+- **Topics (this site’s classification):** Autonomy
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-outonomy-fleshing-out-the-concept-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-fleshing-out-the-concept-of.pdf)
 
@@ -627,9 +644,12 @@ Barandiaran, X. E., & Etxeberria, A. (Eds.) (2026). *Outonomy: Fleshing out the 
 - **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 3-12
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9_1](https://doi.org/10.1007/978-3-032-05501-9_1)
+- **Language:** English
 - **Keywords:** Autonomy, Outonomy, Individuality, Interaction, Integration, Sustainability, Collectivity, Environmentality
+- **Topics (this site’s classification):** Autonomy, Normativity & function
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf) · [HTML](https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf) · [HTML](https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html) · [Markdown](https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/fulltext.md)
 
 ### Abstract
 

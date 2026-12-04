@@ -1,6 +1,7 @@
 {
  "slug": "2009-animats-in-the-modeling-ecosystem",
  "id": "https://publications.barandiaran.net/p/2009-animats-in-the-modeling-ecosystem/",
+ "citekey": "barandiaran2009animats",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Animats in the Modeling Ecosystem",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2009",
  "date": "2009-07",
+ "date_added": "2010-03-15",
+ "date_modified": "2026-12-04",
  "venue": "Adaptive Behavior",
  "series": "",
  "volume": "17",
@@ -30,14 +33,22 @@
  "issn": "1059-7123",
  "doi": "10.1177/1059712309340847",
  "url": "http://adb.sagepub.com/cgi/pdf_extract/17/4/287",
- "language": "",
+ "language": "en",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Animats",
-  "Modeling",
-  "Ecosystem"
+ "subjects": [
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
  ],
+ "topics": [
+  "Artificial life & robotics"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

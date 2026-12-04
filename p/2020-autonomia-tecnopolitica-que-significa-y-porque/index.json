@@ -1,6 +1,7 @@
 {
  "slug": "2020-autonomia-tecnopolitica-que-significa-y-porque",
  "id": "https://publications.barandiaran.net/p/2020-autonomia-tecnopolitica-que-significa-y-porque/",
+ "citekey": "barandiaran2020autonom",
  "type": "bookSection",
  "type_label": "Book Chapter",
  "title": "Autonomía tecnopolítica Qué significa y porqué Decidim es un buen ejemplo",
@@ -18,6 +19,8 @@
  ],
  "year": "2020",
  "date": "2020",
+ "date_added": "2021-04-08",
+ "date_modified": "2025-10-01",
  "venue": "DecidimFest20: Democracia y tecnología en tiempos de emergencia",
  "series": "",
  "volume": "",
@@ -33,10 +36,25 @@
  "language": "es",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Technopolitics",
-  "Decidim"
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Autonomy",
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

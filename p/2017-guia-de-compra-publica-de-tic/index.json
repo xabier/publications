@@ -1,6 +1,7 @@
 {
  "slug": "2017-guia-de-compra-publica-de-tic",
  "id": "https://publications.barandiaran.net/p/2017-guia-de-compra-publica-de-tic/",
+ "citekey": "ruiz2017guiab",
  "type": "document",
  "type_label": "Document",
  "title": "Guia de compra pública de TIC de l'Ajuntament de Barcelona",
@@ -50,6 +51,8 @@
  "editors": [],
  "year": "2017",
  "date": "2017",
+ "date_added": "2018-01-02",
+ "date_modified": "2026-12-04",
  "venue": "",
  "series": "",
  "volume": "",
@@ -62,14 +65,22 @@
  "issn": "",
  "doi": "",
  "url": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106505/1/guia_compra_publica_tic.pdf.pdf",
- "language": "",
+ "language": "ca",
  "abstract": "",
  "keywords": [],
- "topics": [
-  "Guia",
-  "Compra",
-  "Pública"
+ "subjects": [
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  }
  ],
+ "topics": [
+  "Technopolitics & democracy"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

@@ -1,6 +1,7 @@
 {
  "slug": "2010-behavioral-metabolution-metabolism-based-behavior-enables",
  "id": "https://publications.barandiaran.net/p/2010-behavioral-metabolution-metabolism-based-behavior-enables/",
+ "citekey": "egbert2010behavioral",
  "type": "conferencePaper",
  "type_label": "Conference Paper",
  "title": "Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution",
@@ -15,13 +16,15 @@
   },
   {
    "family": "Di Paolo",
-   "given": "Ezequiel A"
+   "given": "Ezequiel A."
   }
  ],
- "author_string": "Egbert, Matthew D.; Barandiaran, Xabier E.; Di Paolo, Ezequiel A",
+ "author_string": "Egbert, Matthew D.; Barandiaran, Xabier E.; Di Paolo, Ezequiel A.",
  "editors": [],
  "year": "2010",
  "date": "2010",
+ "date_added": "2010-06-03",
+ "date_modified": "2026-12-04",
  "venue": "Artificial Life XII: Proceedings of the Twelfth International Conference on the Simulation and Synthesis of Living Systems",
  "series": "",
  "volume": "",
@@ -34,14 +37,22 @@
  "issn": "",
  "doi": "",
  "url": "",
- "language": "",
- "abstract": "Both metabolism and behavior play a key role in biological theory and artificial life modelling. Yet, despite their centrality there has been very little exploration of the relationship between these concepts and almost no exploration of how the interaction between the two could impact on evolution or instantiate alternative mechanisms for evolutionary processes. We present a simulation model of bacteria capable of metabolism-based chemotaxis: a minimal metabolic system capable of modulating behavior by influencing the probability of flagellar rotation (like in E. coli chemotaxis). We perform two illustrative experiments. In the first, the incorporation of a chemical compound into metabolism qualitatively improves the chemotactic strategy. In the second, an encounter\nwith a specific chemical compound leads to a reaction that\nopens up a new metabolic pathway while automatically regu-\nlating chemotaxis towards that same compound. Both exper-\niments illustrate the adaptive potential of metabolism-based\nbehavior and can be used to explore the idea of “Behavioral\nMetabolution,” a co-evolutionary synergy between behavior\nand metabolism. We abstract some principles of behavioral\nmetabolution and discuss its application to early prebiotic\nevolution.",
+ "language": "en",
+ "abstract": "Both metabolism and behavior play a key role in biological theory and artificial life modelling. Yet, despite their centrality there has been very little exploration of the relationship between these concepts and almost no exploration of how the interaction between the two could impact on evolution or instantiate alternative mechanisms for evolutionary processes. We present a simulation model of bacteria capable of metabolism-based chemotaxis: a minimal metabolic system capable of modulating behavior by influencing the probability of flagellar rotation (like in E. coli chemotaxis). We perform two illustrative experiments. In the first, the incorporation of a chemical compound into metabolism qualitatively improves the chemotactic strategy. In the second, an encounter with a specific chemical compound leads to a reaction that opens up a new metabolic pathway while automatically regu- lating chemotaxis towards that same compound. Both exper- iments illustrate the adaptive potential of metabolism-based behavior and can be used to explore the idea of “Behavioral Metabolution,” a co-evolutionary synergy between behavior and metabolism. We abstract some principles of behavioral metabolution and discuss its application to early prebiotic evolution.",
  "keywords": [],
- "topics": [
-  "Metabolism",
-  "Artificial life",
-  "Evolution"
+ "subjects": [
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
  ],
+ "topics": [
+  "Artificial life & robotics"
+ ],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

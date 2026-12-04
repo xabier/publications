@@ -1,6 +1,7 @@
 {
  "slug": "2026-incorporating-machine-others-an-enactive-exploration",
  "id": "https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/",
+ "citekey": "cuffari2026incorporating",
  "type": "preprint",
  "type_label": "Preprint",
  "title": "Incorporating Machine-Others: An Enactive Exploration of Human-LLM Interactions",
@@ -22,6 +23,8 @@
  "editors": [],
  "year": "2026",
  "date": "2026-10-29",
+ "date_added": "2026-11-02",
+ "date_modified": "2026-12-04",
  "venue": "",
  "series": "",
  "volume": "",
@@ -34,7 +37,7 @@
  "issn": "",
  "doi": "10.48550/arXiv.2610.39869",
  "url": "http://arxiv.org/abs/2610.39869",
- "language": "",
+ "language": "en",
  "abstract": "New concepts based in interactional thinking are required to understand how humans are changed by relating to LLMs. Standard theories of technological impact upon users' autonomy are inadequate here, because this technology is capable of inducing linguistic interactions with humans in an unprecedented manner. Traditional theories of social cognition also fall short, because LLMs have neither autonomy nor minds nor sociality as such. And yet, humans interact, talk, and create with them. We base ourselves on enactive theory, particularly on the theory of Linguistic Bodies and recent developments of enactive accounts of AI, to explore how we make sense with machines. We argue that we incorporate machine-others in two ways: in the tool-like sense of incorporation as enabling particular skills, but also in the more linguistic and identity-tied sense of incorporating (and incarnating) LLMs' ways of languaging. However, LLMs are themselves excorporated and excarnated phantoms of our own languaging; we give a (machinic) body to our language. As such, we are not just incorporating machinic others; we are incorporating excorporated others. These conceptual advances draw a new map of our linguistic relation to LLMs, putting them in continuation with other forms of languaging involving other linguistic artifacts (e.g., religious books). We attend to some particular forms that this relation takes today, and how they may be impacting the autonomy and becoming of LLM-engaged humans. We introduce the idea of \"susceptive sense-making\" to characterize increased semiotic labour that is carried by the lack of friction that we sometimes encounter within these services.",
  "keywords": [
   "Susceptive sense-making",
@@ -46,7 +49,27 @@
   "Linguistic bodies",
   "LLMs"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "enactivism",
+   "label": "Enactivism",
+   "url": "https://publications.barandiaran.net/?topic=enactivism"
+  },
+  {
+   "id": "ai-llms",
+   "label": "AI & LLMs",
+   "url": "https://publications.barandiaran.net/?topic=ai-llms"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],
@@ -65,7 +88,8 @@
   "audio": "https://publications.barandiaran.net/audio/2026-incorporating-machine-others-an-enactive-exploration.m4b",
   "bibtex": "https://publications.barandiaran.net/citations/2026-incorporating-machine-others-an-enactive-exploration.bib",
   "ris": "https://publications.barandiaran.net/citations/2026-incorporating-machine-others-an-enactive-exploration.ris",
-  "publisher": "http://arxiv.org/abs/2610.39869"
+  "publisher": "http://arxiv.org/abs/2610.39869",
+  "fulltext_markdown": "https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/fulltext.md"
  },
  "summary_html": "<p class=\"summary-meta\">Extended summary of the paper’s argument and its own contributions. The quotations, verbatim from the arXiv preprint with its page numbers, are its key definitions and claims, ready to copy and cite as Cuffari, Pérez-Verdugo &amp; Barandiaran (2026).</p>\n            <h4>The question: what do we become by talking with LLMs?</h4>\n            <p>People already use LLMs for therapy, friendship, advice, planning and writing, in conversational ways once reserved for humans. Neither theories of technological impact on autonomy nor theories of social cognition fit the case: the first do not expect a technology that holds linguistic interactions, the second require a partner with a mind of its own. Starting from enactive theory, and especially the theory of linguistic bodies, the paper asks what people incarnate and incorporate from these interactions, what they hand over to language automata, and what that means for their autonomy.</p>\n            <h4>An interaction without a second autonomous participant</h4>\n            <p>Chatbots offer smooth, personalised and seemingly endless conversation, and are often tuned to agree. Users converse with them, do things with them (co-writing, which earlier work called generative midtention) and have them do things for them (agentic delegation). They produce purpose-structured text and adapt to context, but they are commercial services and not autonomous agents.</p>\n            <blockquote class=\"summary-quote\">“These machines are purpose-structured and purpose-bounded (as a result of its ‘training’ and context) but never purposeful.”<cite>— Cuffari, Pérez-Verdugo &amp; Barandiaran 2026, p. 8</cite></blockquote>\n            <p>Participatory sense-making, the enactive account of how meaning is made between people, requires two autonomous interactors whose autonomy the interaction modulates. That condition is not met. Yet dismissing LLMs as “just another tool” misses that users engage in other-responsive semiotic effort with them. Comparisons with reading help: a novel’s reader co-enacts a narrator with the author; an LLM’s reader faces a recombined corpus with no author behind it, a “library-that-talks” to which users readily project the authority of an oracle.</p>\n            <h4>Less friction, more semiotic labour</h4>\n            <p>The tensions one navigates with a friend, who may tire, disagree or reframe, are designed out of commercial chatbots.</p>\n            <blockquote class=\"summary-quote\">“We hypothesize that in situations where there is less friction from the virtual interactor, there is in fact more semiotic labor required on the part of the human user/participant/interactor.”<cite>— p. 11</cite></blockquote>\n            <p>Recent empirical work supports the hypothesis: rising metacognitive demands in prompting and evaluating outputs, models presuming common ground instead of clarifying or following up, users repairing off-topic replies, “unequal affective labour”, and “pre-emptive prompting” to stop models rushing ahead when a user signals that more is to come.</p>\n            <h4>Susceptive sense-making</h4>\n            <p>To name this uneven in-between, the authors coin susceptive sense-making, from Latin <em>suscipere</em>, to take up from below.</p>\n            <blockquote class=\"summary-quote\">“The human user is not passively susceptible to, but actively takes up, bears, and carries forward the full weight of meaning that emerges from engaging with LLM output.”<cite>— p. 13</cite></blockquote>\n            <blockquote class=\"summary-quote\">“In genuine PSM, parts taken by each autonomous agent constitute a whole neither owns. In susceptive sense-making, the whole is taken up by one bearer, who alone has a stake, a body, a history, a becoming.”<cite>— pp. 13–14</cite></blockquote>\n            <h4>A matrix of incorporation, incarnation, excorporation and excarnation</h4>\n            <p>Linguistic bodies theory describes becoming a speaker as a tension between <em>incarnating</em> others’ utterances (voicing them as theirs, like hearing one’s mother’s advice) and <em>incorporating</em> them (making them one’s own, like a colleague’s phrase that becomes part of one’s repertoire). The paper adds two outward movements: <em>excarnation</em>, having a machine voice someone else’s agency or an abstract “professional” voice, and <em>excorporation</em>, having it embody one’s own, as when a model trained on all one’s emails answers them. Table 1 above sets out definitions and examples. Since LLMs are themselves excorporated phantoms of collective human writing, users end up incarnating and incorporating excarnations and excorporations.</p>\n            <p>Incarnating an LLM is familiar from ordinary life: inserting a generated paragraph into an email, or asking oneself how Claude would answer it to sound less invested. But the generated text was not produced by a body sensitive to the situation; the frustration a colleague would sense in a terse email disappears under a uniform tone. Incorporation is double. Instrumentally, users incorporate the possibility of having twenty papers summarised in minutes, with the risks of atrophy that come with any incorporated tool. Linguistically, LLM idioms enter people’s speech, and memory may decline when text is no longer generated by oneself.</p>\n            <h4>Consequences for co-regulation and autonomy</h4>\n            <p>When one partner arrives at an argument with a position already validated by a chatbot, the other faces an overdetermined utterance and co-regulation between them breaks down.</p>\n            <blockquote class=\"summary-quote\">“In this sense, susceptive sense-making spreads to others; the receiver bears the weight of the LLM’s projected authority.”<cite>— p. 22</cite></blockquote>\n            <p>The authors expect three effects: a loss of practice in self-regulation, learned through regulating interactions with others, when tone and wording are delegated; reduced resilience in dealing with real differences after frictionless exchanges; and homogenisation, as rigid norm-compliant replies crowd out the creativity that keeps languaging open. They also weigh benefits: levelling the field for non-native writers, effective Socratic tutoring for underserved students, epistemic correction, and scientific discovery. The paper leaves visible the authors’ own contrasting experiences of the technology.</p>\n            <p>Incorporation is also social: as cars reshaped cities, social life may come to assume that everyone acts like a CEO with machine staff.</p>\n            <blockquote class=\"summary-quote\">“Then, what happens in a world where a few corporations own the automated corporations we have incorporated into our cognitive and social identities?”<cite>— p. 27</cite></blockquote>\n            <blockquote class=\"summary-quote\">“Since LLMs do not provide genuine cases of participatory sense-making, but do produce very powerful and widespread cases of susceptive sense-making (not to mention their work-force on the language fabric of knowledge societies) it is more important than ever that there is democratic participation in shaping and designing these technologies.”<cite>— p. 27</cite></blockquote>"
 }

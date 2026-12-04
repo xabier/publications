@@ -1,6 +1,7 @@
 {
  "slug": "2024-decidim-a-technopolitical-network-for-participatory",
  "id": "https://publications.barandiaran.net/p/2024-decidim-a-technopolitical-network-for-participatory/",
+ "citekey": "barandiaran2024decidim",
  "type": "book",
  "type_label": "Book",
  "title": "Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence",
@@ -26,6 +27,8 @@
  "editors": [],
  "year": "2024",
  "date": "2024",
+ "date_added": "2023-04-13",
+ "date_modified": "2025-03-11",
  "venue": "",
  "series": "SpringerBriefs in Political Science",
  "volume": "",
@@ -55,7 +58,27 @@
   "Software development",
   "Techno-politics"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "technopolitics-democracy",
+   "label": "Technopolitics & democracy",
+   "url": "https://publications.barandiaran.net/?topic=technopolitics-democracy"
+  },
+  {
+   "id": "free-knowledge-commons",
+   "label": "Free knowledge & commons",
+   "url": "https://publications.barandiaran.net/?topic=free-knowledge-commons"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

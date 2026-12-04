@@ -2,6 +2,130 @@
 
 > Newest first. Generated 2026-12-04. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-5.txt.
 
+## Funcionalidades y características de Decidim
+
+- **Authors:** Xabier E. Barandiaran, Carol Romero
+- **Year:** 2017
+- **Type:** Report
+- **Publisher:** Decidim.org (Ajuntament de Barcelona)
+- **URL:** https://decidim.org/pdf/features-roadmap-es.pdf
+- **Language:** Spanish
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
+- **Landing page:** https://publications.barandiaran.net/p/2017-funcionalidades-y-caracteristicas-de-decidim/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-funcionalidades-y-caracteristicas-de-decidim.pdf)
+
+### Abstract
+
+Decidim [https://decidim.org] es una infraestructura digital para la democracia participativa basada en software libre (Ruby on Rails), que facilita la creación de portales de participación ciudadana. Las personas usuarias de la plataforma (participantes) interactúan a través de los mecanismos de participación llamados componentes que ofrecen funcionalidades específicas para diferentes espacios de participación. Es decir, los espacios de participación como las Iniciativas, las Asambleas, los Procesos o las Consultas disponen de componentes que se combinan como mecanismos de participación. Entre los componentes más destacados están los encuentros presenciales, las encuestas, las propuestas, las votaciones, el seguimiento de resultados y los comentarios. Por ejemplo, un proceso de participación específico como la elaboración de presupuestos participativos, puede combinar, en sus diferentes fases, varios componentes para: convocar y registrar los resultados de encuentros presenciales con la ciudadanía, realizar una encuesta, hacer propuestas,y en las fases finales del proceso, hacer una votación para decidir sobre los proyectos con un sistema de gasto del presupuesto (siempre después de un periodo de comentarios y debates), realizar una encuesta de evaluación y, finalmente, un seguimiento de la ejecución de los proyectos escogidos.
+
+### Cite
+
+Barandiaran, X. E., & Romero, C. (2017). *Funcionalidades y características de Decidim* (Decidim Documentation). Decidim.org (Ajuntament de Barcelona). https://decidim.org/pdf/features-roadmap-es.pdf
+
+---
+
+## Decidim's functionalities and features. Roadmap 2017-2018
+
+- **Authors:** Xabier E. Barandiaran, Carol Romero
+- **Year:** 2017
+- **Type:** Report
+- **Publisher:** Decidim.org (Ajuntament de Barcelona)
+- **URL:** https://decidim.org/pdf/features-roadmap-en.pdf
+- **Language:** English
+- **Topics (this site’s classification):** Normativity & function, Technopolitics & democracy, Free knowledge & commons
+- **Landing page:** https://publications.barandiaran.net/p/2017-decidim-s-functionalities-and-features-roadmap/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-decidim-s-functionalities-and-features-roadmap.pdf)
+
+### Abstract
+
+Decidim [https://decidim.org] is a digital infrastructure for participatory democracy written on free software (Ruby on Rails), which enables the creation of citizen participation portals. Users of the platform (participants) interact through participatory mechanisms known as components which provide specific functions for the various participatory spaces. In other words, participatory spaces such as Initiatives, Assemblies, Processes and Consultations have components at their disposal which work together as participatory mechanisms. The more notable components include in-person meetings, surveys, proposals, votes, results monitoring and comments. For example, the various stages of a specific participatory process, such as the preparation of participatory budgets, can incorporate various components to: convene and capture the results of in-person meetings with citizens, conduct a survey, make proposals and, during the final stages of the process, hold a vote to decide on the projects with a budget expenditure system (always after a period for commentary and debate), conduct an assessment survey and, finally, monitor the implementation of the projects selected.
+
+### Cite
+
+Barandiaran, X. E., & Romero, C. (2017). *Decidim's functionalities and features. Roadmap 2017-2018* (Decidim Documentation). Decidim.org (Ajuntament de Barcelona). https://decidim.org/pdf/features-roadmap-en.pdf
+
+---
+
+## Decidim: redes políticas y tecnopolíticas para la democracia participativa
+
+- **Authors:** Xabier E. Barandiaran, Antonio Calleja, Arnau Monterde, Pablo Aragón, Juan Linares, Carol Romero, Andrés Pereira
+- **Year:** 2017
+- **Type:** Journal Article
+- **Published in:** Recerca. Revista de pensament i anàlisi, 21, 137-150
+- **DOI:** [10.6035/Recerca.2017.21.8](https://doi.org/10.6035/Recerca.2017.21.8)
+- **Language:** Spanish
+- **Topics (this site’s classification):** Technopolitics & democracy
+- **Landing page:** https://publications.barandiaran.net/p/2017-decidim-redes-politicas-y-tecnopoliticas-para/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-decidim-redes-politicas-y-tecnopoliticas-para.pdf)
+
+### Abstract
+
+Decidim es una plataforma digital de democracia participativa desarrollada por el Ajuntament de Barcelona. Decidim es, además, un proyecto tecnopolítico que implica multitud de códigos más allá del informático. Distinguimos tres planos analíticos que sirven para conceptualizar de forma holística y sistemática el proyecto Decidim: un plano político, uno tecnopolítico, y un plano técnico. Decidim emerge como ejemplo de lo que denominamos “redes políticas” caracterizadas, frente a las “redes sociales”, por hacer del vínculo político y la construcción de inteligencia y voluntad colectivas el centro de su diseño y estructura. A su vez, la comunidad y los espacios “Metadecidim” operan como dispositivos para la democratización del software de Decidim y de la democracia en red en un sentido más amplio, constituyendo “redes tecnopolíticas”. Estas redes de nueva generación hacen de la plataforma una infraestructura público-común (financiada con dinero público y co-diseñada con la ciudadanía), abierta y libre para la democracia participativa, un proyecto que aspira a servir de dispositivo y modelo para la transformación política en un periodo de crisis de la hegemonía neoliberal.
+
+### Cite
+
+Barandiaran, X. E., Calleja, A., Monterde, A., Aragón, P., Linares, J., Romero, C., & Pereira, A. (2017). Decidim: redes políticas y tecnopolíticas para la democracia participativa. *Recerca. Revista de pensament i anàlisi*, *21*, 137-150. https://doi.org/10.6035/Recerca.2017.21.8
+
+---
+
+## Guia sobre sobirania tecnològica a l'Ajuntament de Barcelona
+
+- **Authors:** Javier Ruiz, Xabier E. Barandiaran, Màrius Boada Pla, Ana Bastida Vila, Àrea de Treball, Esther Bretschneider, Josep Carles Collazos, Malcolm Bain, Guillem Marpons Ucero, Joan Domènech Bas
+- **Year:** 2017
+- **Type:** Document
+- **Publisher:** Ajuntament de Barcelona
+- **URL:** https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf
+- **Language:** Catalan
+- **Topics (this site’s classification):** Technopolitics & democracy
+- **Landing page:** https://publications.barandiaran.net/p/2017-guia-sobre-sobirania-tecnologica-a-l/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-sobre-sobirania-tecnologica-a-l.pdf)
+
+### Cite
+
+Ruiz, J., Barandiaran, X. E., Boada Pla, M., Bastida Vila, A., de Treball, À., Bretschneider, E., Collazos, J. C., Bain, M., Marpons Ucero, G., & Domènech Bas, J. (2017). *Guia sobre sobirania tecnològica a l'Ajuntament de Barcelona*. Ajuntament de Barcelona. https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106302/1/guia_sobre_sobirania_tecnologica.pdf
+
+---
+
+## Guia de compra pública de TIC de l'Ajuntament de Barcelona
+
+- **Authors:** Javier Ruiz, Xabier E. Barandiaran, Màrius Boada Pla, Ana Bastida Vila, Àrea de Treball, Esther Bretschneider, Josep Carles Collazos, Malcolm Bain, Guillem Marpons Ucero, Joan Domènech Bas
+- **Year:** 2017
+- **Type:** Document
+- **Publisher:** Ajuntament de Barcelona
+- **URL:** https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106505/1/guia_compra_publica_tic.pdf.pdf
+- **Language:** Catalan
+- **Topics (this site’s classification):** Technopolitics & democracy
+- **Landing page:** https://publications.barandiaran.net/p/2017-guia-de-compra-publica-de-tic/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-guia-de-compra-publica-de-tic.pdf)
+
+### Cite
+
+Ruiz, J., Barandiaran, X. E., Boada Pla, M., Bastida Vila, A., de Treball, À., Bretschneider, E., Collazos, J. C., Bain, M., Marpons Ucero, G., & Domènech Bas, J. (2017). *Guia de compra pública de TIC de l'Ajuntament de Barcelona*. Ajuntament de Barcelona. https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/106505/1/guia_compra_publica_tic.pdf.pdf
+
+---
+
+## Framework for democratic governance of distributed architectures: DEcentralised Citizens Owned Data Ecosystem
+
+- **Authors:** Antonio Calleja-Lopez, Arnau Monterde, Xabier E. Barandiaran
+- **Year:** 2017
+- **Type:** Report
+- **Publisher:** DECODE
+- **URL:** https://openaccess.uoc.edu/handle/10609/100368
+- **Language:** English
+- **Topics (this site’s classification):** Technopolitics & democracy
+- **Landing page:** https://publications.barandiaran.net/p/2017-framework-for-democratic-governance-of-distributed/
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2017-framework-for-democratic-governance-of-distributed.pdf)
+
+### Abstract
+
+The DECODE (DEcentralized Citizen Owned Data Ecosystems) project turns around three key realities at the core of the current data economy: technological infrastructures (software and hardware), data, and social actors. It proposes a model of data ecosystems where, in opposition to the current data economy, citizens (both individually and collectively) own, govern, and make the most of their data1. In this deliverable we carry on two main tasks. Firstly and more importantly, we outline a preliminary framework for the democratic governance of distributed ledger technologies (or blockchains) such as DECODE. Otherwise, we focus upon the connection between social actors and DECODE technology, attending primarily to software. We leave the systematic consideration of the democratic governance of data for a later work (D2.5). Secondly, we look at some of the impacts that DECODE technology (specifically, in connection with the Decidim digital platform for participatory democracy) may have upon democratic governance in the network society.
+
+### Cite
+
+Calleja-Lopez, A., Monterde, A., & Barandiaran, X. E. (2017). *Framework for democratic governance of distributed architectures: DEcentralised Citizens Owned Data Ecosystem* (Deliverable for DECODE DEcentralised Citizens Owned Data Ecosystem, H2020–ICT-2016-1, EU Funded Project no. 732546, D 2.3). DECODE. https://openaccess.uoc.edu/handle/10609/100368
+
+---
+
 ## Plan de desarrollo Decidim Barcelona
 
 - **Authors:** Xabier E. Barandiaran, Andrés Pereira, Arnau Monterde, Antonio Calleja-López
@@ -9,7 +133,9 @@
 - **Type:** Report
 - **Publisher:** Ajuntament de Barcelona City Council, Barcelona
 - **URL:** https://decidim-barcelona.s3.amazonaws.com/uploads/decidim/attachment/file/54/Plan_desarrollo_decidim.pdf
+- **Language:** Spanish
 - **Keywords:** Plataforma digital de participación, Red política, Participación, Decidim, Consul, Democracia digital
+- **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2016-plan-de-desarrollo-decidim-barcelona/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2016-plan-de-desarrollo-decidim-barcelona.pdf)
 
@@ -30,7 +156,9 @@ Barandiaran, X. E., Pereira, A., Monterde, A., & Calleja-López, A. (2016). *Pla
 - **Type:** Journal Article
 - **Published in:** Frontiers in Systems Neuroscience, 10
 - **DOI:** [10.3389/fnsys.2016.00076](https://doi.org/10.3389/fnsys.2016.00076)
+- **Language:** English
 - **Keywords:** Neural assemblies, Metastability, Criticality, Synaptic plasticity, Embodied cognition, Sensorimotor coupling, Evolutionary robotics
+- **Topics (this site’s classification):** Autonomy, Normativity & function, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2016-extended-neural-metastability-in-an-embodied/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2016-extended-neural-metastability-in-an-embodied.pdf)
 
@@ -51,7 +179,9 @@ Aguilera, M., Bedia, M. G., & Barandiaran, X. E. (2016). Extended Neural Metasta
 - **Type:** Journal Article
 - **Published in:** Information, Communication & Society, 18(8), 930-950
 - **DOI:** [10.1080/1369118X.2015.1043315](https://doi.org/10.1080/1369118X.2015.1043315)
+- **Language:** English
 - **Keywords:** Collective identity, Network-movements, 15M, Systemic dimension, Network analysis, Synchronization analysis, Multitudinous identity
+- **Topics (this site’s classification):** Neurodynamics, Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2015-multitudinous-identities-a-qualitative-and-network/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-multitudinous-identities-a-qualitative-and-network.pdf)
 
@@ -73,7 +203,8 @@ Monterde, A., Calleja-López, A., Aguilera, M., Barandiaran, X. E., & Postill, J
 - **Published in:** PLOS ONE, 10(2), e0117465
 - **Publisher:** Public Library of Science
 - **DOI:** [10.1371/journal.pone.0117465](https://doi.org/10.1371/journal.pone.0117465)
-- **Topics (assigned by the site; no author keywords):** Self-organization, Cognition, Cognitive science, Sensorimotor, Agency, Self-organized criticality
+- **Language:** English
+- **Topics (this site’s classification):** Agency, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2015-self-organized-criticality-plasticity-and-sensorimotor/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-self-organized-criticality-plasticity-and-sensorimotor.pdf)
 
@@ -87,14 +218,15 @@ Aguilera, M., Barandiaran, X. E., Bedia, M. G., & Seron, F. (2015). Self-Organiz
 
 ---
 
-## Neurociencia y tecnopolítica:  hacia un marco analógico para comprender la mente colectiva del 15M
+## Neurociencia y tecnopolítica: hacia un marco analógico para comprender la mente colectiva del 15M
 
 - **Authors:** Xabier E. Barandiaran, Miguel Aguilera
 - **Year:** 2015
 - **Type:** Book Chapter
-- **Published in:** Tecnopolítica y 15M. La potencia de las multitudes conectadas., 163-211
+- **Published in:** Tecnopolítica y 15M. La potencia de las multitudes conectadas, 163-211
 - **Publisher:** Editorial UOC, Barcelona
-- **Topics (assigned by the site; no author keywords):** Technopolitics, Social movements
+- **Language:** Spanish
+- **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2015-neurociencia-y-tecnopolitica-hacia-un-marco/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-neurociencia-y-tecnopolitica-hacia-un-marco.pdf)
 
@@ -111,7 +243,9 @@ Barandiaran, X. E., & Aguilera, M. (2015). Neurociencia y tecnopolítica: hacia 
 - **Type:** Book
 - **Publisher:** IAEN-CIESPAL, Quito, Ecuador
 - **URL:** http://book.floksociety.org/ec/
-- **Topics (assigned by the site; no author keywords):** Free software, Commons
+- **Language:** Spanish
+- **Topics (this site’s classification):** Free knowledge & commons
+- **Rights:** Copyleft
 - **Landing page:** https://publications.barandiaran.net/p/2015-buen-conocer-flok-society-modelos-sostenibles/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-buen-conocer-flok-society-modelos-sostenibles.pdf)
 
@@ -146,7 +280,10 @@ Vila-Viñas, D., & Barandiaran, X. E. (Eds.) (2015). *Buen conocer / FLOK Societ
 - **Type:** Book Chapter
 - **Published in:** Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador, 35-88
 - **Publisher:** IAEN-CIESPAL, Quito, Ecuador
+- **Language:** Spanish
 - **Keywords:** Metodología, Diseño participativo, Cooperación, Diseño de políticas públicas, Investigación-acción participativa, FLOK, Conocimiento libre, Copyleft, Economía social del conocimiento común y abierto
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
+- **Rights:** Copyleft
 - **Landing page:** https://publications.barandiaran.net/p/2015-el-proceso-buen-conocer-flok-society/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-el-proceso-buen-conocer-flok-society.pdf)
 
@@ -160,7 +297,7 @@ Barandiaran, X. E., Vila-Viñas, D., & Vázquez, D. (2015). El proceso Buen Cono
 
 ---
 
-## Ciencia: Investigación colaborativa, participativa y abierta.
+## Ciencia: Investigación colaborativa, participativa y abierta
 
 - **Authors:** Xabier E. Barandiaran, Daniel Araya, David Vila-Viñas
 - **Year:** 2015
@@ -168,7 +305,10 @@ Barandiaran, X. E., Vila-Viñas, D., & Vázquez, D. (2015). El proceso Buen Cono
 - **Published in:** Buen conocer / FLOK Society: modelos sostenibles y políticas públicas para una economía social del conocimiento común y abierto en Ecuador, 181-268
 - **Publisher:** IAEN-CIESPAL, Quito, Ecuador
 - **URL:** http://book.floksociety.org/ec/1/1-2-ciencia-investigacion-colaborativa-participativa-y-abierta/
+- **Language:** Spanish
 - **Keywords:** Open Science, Science 2.0, e-Science, Science Commons, Ciencia abierta, Open Data, FLOK, Ciencia ciudadana, Infraestructuras científicas abiertas, Capitalismo cognitivo, Capitalismo académico
+- **Topics (this site’s classification):** Technopolitics & democracy, Free knowledge & commons
+- **Rights:** Copyleft
 - **Landing page:** https://publications.barandiaran.net/p/2015-ciencia-investigacion-colaborativa-participativa-y-abierta/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-ciencia-investigacion-colaborativa-participativa-y-abierta.pdf)
 
@@ -189,7 +329,8 @@ Barandiaran, X. E., Araya, D., & Vila-Viñas, D. (2015). Ciencia: Investigación
 - **Type:** Journal Article
 - **Published in:** Journal of Peer Production, 7
 - **URL:** http://peerproduction.net/issues/issue-7-policies-for-the-commons/the-flok-doctrine/
-- **Topics (assigned by the site; no author keywords):** Free software, FLOK, Doctrine
+- **Language:** English
+- **Topics (this site’s classification):** Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2015-the-flok-doctrine/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2015-the-flok-doctrine.pdf)
 
@@ -206,6 +347,7 @@ Barandiaran, X. E., & Vila-Viñas, D. (2015). The FLOK doctrine. *Journal of Pee
 - **Type:** Journal Article
 - **Published in:** Artificial Life, 20, 319-337
 - **DOI:** [10.1162/ARTL_a_00133](https://doi.org/10.1162/ARTL_a_00133)
+- **Language:** English
 - **Keywords:** Intermittent behavior, Adaptive behavior, Adjustment-deployment dilemma, Behavioral modeling
 - **Landing page:** https://publications.barandiaran.net/p/2014-intermittent-animal-behavior-the-adjustment-deployment/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-intermittent-animal-behavior-the-adjustment-deployment.pdf)
@@ -228,7 +370,8 @@ Aguilera, M., Bedia, M. G., Seron, F., & Barandiaran, X. E. (2014). Intermittent
 - **Published in:** 40th Annual Convention of the Society for the Study of Artificial Intelligence and the Simulation of Behaviour, 640-642
 - **Publisher:** Curran Associates, Inc., Red Hook, NY
 - **URL:** http://doc.gold.ac.uk/aisb50/AISB50-S25/AISB50-S25-Barandiaran-extabs.pdf
-- **Topics (assigned by the site; no author keywords):** Autonomy, Cognition, Enactivism, Sensorimotor, Agency, Habits
+- **Language:** English
+- **Topics (this site’s classification):** Autonomy, Agency, Enactivism, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2014-enactivism-without-autonomy-what-went-wrong/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-enactivism-without-autonomy-what-went-wrong.pdf)
 
@@ -244,12 +387,14 @@ Barandiaran, X. E. (2014). Enactivism without Autonomy? What went wrong at the r
 
 ## A genealogical map of the concept of habit
 
-- **Authors:** Xabier E. Barandiaran, Ezequiel Alejandro Di Paolo
+- **Authors:** Xabier E. Barandiaran, Ezequiel A. Di Paolo
 - **Year:** 2014
 - **Type:** Journal Article
 - **Published in:** Frontiers in Human Neuroscience, 8, 522
 - **DOI:** [10.3389/fnhum.2014.00522](https://doi.org/10.3389/fnhum.2014.00522)
+- **Language:** English
 - **Keywords:** Habit, Associationism, Organicism, History of psychology, History of philosophy
+- **Topics (this site’s classification):** Enactivism, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2014-a-genealogical-map-of-the-concept/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-a-genealogical-map-of-the-concept.pdf)
 
@@ -270,7 +415,9 @@ Barandiaran, X. E., & Di Paolo, E. A. (2014). A genealogical map of the concept 
 - **Type:** Journal Article
 - **Published in:** Frontiers in Human Neuroscience, 8, 551
 - **DOI:** [10.3389/fnhum.2014.00551](https://doi.org/10.3389/fnhum.2014.00551)
+- **Language:** English
 - **Keywords:** Sensorimotor contingencies, Piaget’s theory of equilibration, Dynamical systems, Open-ended learning
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2014-learning-to-perceive-in-the-sensorimotor/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-learning-to-perceive-in-the-sensorimotor.pdf)
 
@@ -291,7 +438,9 @@ Di Paolo, E. A., Barandiaran, X. E., Beaton, M., & Buhrmann, T. (2014). Learning
 - **Type:** Journal Article
 - **Published in:** Frontiers in Human Neuroscience, 8, 590
 - **DOI:** [10.3389/fnhum.2014.00590](https://doi.org/10.3389/fnhum.2014.00590)
+- **Language:** English
 - **Keywords:** Sensorimotor, Self-maintaining patterns-of-behavior, Mental life, Habits, Meso-scale modeling
+- **Topics (this site’s classification):** Autonomy, Sensorimotor & habits, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2014-modeling-habits-as-self-sustaining-patterns/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-modeling-habits-as-self-sustaining-patterns.pdf)
 
@@ -312,7 +461,9 @@ Egbert, M. D., & Barandiaran, X. E. (2014). Modeling habits as self-sustaining p
 - **Type:** Journal Article
 - **Published in:** Artificial Life, 20(1), 5-28
 - **DOI:** [10.1162/ARTL_a_00094](https://doi.org/10.1162/ARTL_a_00094)
+- **Language:** English
 - **Keywords:** Minimal agency, Normativity, Viability, Organicism, Precariousness, Normative field
+- **Topics (this site’s classification):** Autonomy, Agency, Normativity & function
 - **Landing page:** https://publications.barandiaran.net/p/2014-norm-establishing-and-norm-following-in/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2014-norm-establishing-and-norm-following-in.pdf)
 
@@ -328,13 +479,14 @@ Barandiaran, X. E., & Egbert, M. D. (2014). Norm-establishing and norm-following
 
 ## Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter
 
-- **Authors:** Miguel Aguilera, Ignacio Morer, Xabier E. Barandiaran, Manuel Bedia
+- **Authors:** Miguel Aguilera, Ignacio Morer, Xabier E. Barandiaran, Manuel G. Bedia
 - **Year:** 2013
 - **Type:** Conference Paper
 - **Published in:** P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013, 395-402
 - **Publisher:** MIT Press
 - **DOI:** [10.7551/978-0-262-31709-2-ch057](https://doi.org/10.7551/978-0-262-31709-2-ch057)
-- **Topics (assigned by the site; no author keywords):** Self-organization, Social movements
+- **Language:** English
+- **Topics (this site’s classification):** Technopolitics & democracy
 - **Landing page:** https://publications.barandiaran.net/p/2013-quantifying-political-self-organization-in-social/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-quantifying-political-self-organization-in-social.pdf)
 
@@ -344,7 +496,7 @@ The objective of this work is to better analyse and understand social self-organ
 
 ### Cite
 
-Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. (2013). Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter. In *P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013* (pp. 395-402). MIT Press. https://doi.org/10.7551/978-0-262-31709-2-ch057
+Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. G. (2013). Quantifying Political Self-Organization in Social Media. Fractal patterns in the Spanish 15M movement on Twitter. In *P. Lio, O. Miglino, G. Nicosia, S. Nolfi & M. Pavone (Eds.), Advances in Artificial Life: ECAL 2013* (pp. 395-402). MIT Press. https://doi.org/10.7551/978-0-262-31709-2-ch057
 
 ---
 
@@ -354,7 +506,9 @@ Aguilera, M., Morer, I., Barandiaran, X. E., & Bedia, M. (2013). Quantifying Pol
 - **Year:** 2013
 - **Type:** Report
 - **Publisher:** IAEN (Instituto de Altos Estudios Nacionales), Quito, Ecuador
+- **Language:** English
 - **Keywords:** Knowledge society, FLOK (Free/Libre Open Knowledge) society, Sumak kawsay, Sumak yachay, Knowledge Pachamama, Collaborative investigation, Process-summit, Copyleft, Free software, Commons, Procommons, Cognitive autonomy, Community economy, Social economy of knowledge
+- **Topics (this site’s classification):** Autonomy, Technopolitics & democracy, Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2013-sumak-yachay-devenir-sociedad-del-conocimiento/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-sumak-yachay-devenir-sociedad-del-conocimiento.pdf)
 
@@ -370,18 +524,19 @@ Barandiaran, X. E., & Vázquez, D. (2013). *Sumak Yachay - Devenir Sociedad del 
 
 ## eSMCs and Embodied Cognition
 
-- **Authors:** Xabier E. Barandiaran, Michael JS Beaton, Thomas Buhrmann, Ezequiel A. Di Paolo
+- **Authors:** Xabier E. Barandiaran, Michael Beaton, Thomas Buhrmann, Ezequiel A. Di Paolo
 - **Year:** 2013
 - **Type:** Report
 - **Publisher:** UPV/EHU, University of the Basque Country
 - **URL:** http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
-- **Topics (assigned by the site; no author keywords):** Cognition, Embodiment
+- **Language:** English
+- **Topics (this site’s classification):** Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2013-esmcs-and-embodied-cognition/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-esmcs-and-embodied-cognition.pdf)
 
 ### Cite
 
-Barandiaran, X. E., Beaton, M. J., Buhrmann, T., & Di Paolo, E. A. (2013). *eSMCs and Embodied Cognition* (Deliverable for EU project "Extending Sensorimotor Contingencies to Cognition" FP7-ICT-2009-6 Grant Agreement No. 270212, D1.2). UPV/EHU, University of the Basque Country. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
+Barandiaran, X. E., Beaton, M., Buhrmann, T., & Di Paolo, E. A. (2013). *eSMCs and Embodied Cognition* (Deliverable for EU project "Extending Sensorimotor Contingencies to Cognition" FP7-ICT-2009-6 Grant Agreement No. 270212, D1.2). UPV/EHU, University of the Basque Country. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.698.3252&rep=rep1&type=pdf
 
 ---
 
@@ -392,7 +547,9 @@ Barandiaran, X. E., Beaton, M. J., Buhrmann, T., & Di Paolo, E. A. (2013). *eSMC
 - **Type:** Journal Article
 - **Published in:** Frontiers in Cognition, 4, 285
 - **DOI:** [10.3389/fpsyg.2013.00285](https://doi.org/10.3389/fpsyg.2013.00285)
+- **Language:** English
 - **Keywords:** Embodied cognition, Sensorimotor contingencies, Dynamical systems, Sensorimotor approach to perception, Minimal cognition
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits
 - **Landing page:** https://publications.barandiaran.net/p/2013-a-dynamical-systems-account-of-sensorimotor/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-a-dynamical-systems-account-of-sensorimotor.pdf)
 
@@ -413,7 +570,8 @@ Buhrmann, T., Di Paolo, E. A., & Barandiaran, X. E. (2013). A dynamical systems 
 - **Type:** Report
 - **Publisher:** IAEN (Instituto de Altos Estudios Nacionales), Quito, Ecuador
 - **URL:** http://xabierbarandiaran.files.wordpress.com/2014/07/barandiaran_-_2013_-_informe_politicas_e_infraestructura_ciencia_abierta_y_colaborativa_-_iaen-flok.pdf
-- **Topics (assigned by the site; no author keywords):** Informe, Diseño, Políticas
+- **Language:** Spanish
+- **Topics (this site’s classification):** Free knowledge & commons
 - **Landing page:** https://publications.barandiaran.net/p/2013-informe-para-el-diseno-de-politicas/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-informe-para-el-diseno-de-politicas.pdf)
 
@@ -434,7 +592,9 @@ Barandiaran, X. E. (2013). *Informe para el diseño de políticas e infra- estru
 - **Type:** Journal Article
 - **Published in:** Frontiers in Computational Neuroscience, 7
 - **DOI:** [10.3389/fncom.2013.00117](https://doi.org/10.3389/fncom.2013.00117)
+- **Language:** English
 - **Keywords:** HKB model, Situated HKB model, Embodied cognition, Sensorimotor coupling, Coordination dynamics, Dynamical analysis, Neurodynamics
+- **Topics (this site’s classification):** Sensorimotor & habits, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2013-the-situated-hkb-model-how-sensorimotor/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2013-the-situated-hkb-model-how-sensorimotor.pdf)
 
@@ -455,7 +615,9 @@ Aguilera, M., Bedia, M. G., Santos, B. A., & Barandiaran, X. E. (2013). The situ
 - **Type:** Journal Article
 - **Published in:** Artificial Life, 18(1), 1-25
 - **DOI:** [10.1162/artl_a_00047](https://doi.org/10.1162/artl_a_00047)
+- **Language:** English
 - **Keywords:** Metabolism, Adaptive behavior, Autopoiesis, Chemotaxis
+- **Topics (this site’s classification):** Normativity & function
 - **Landing page:** https://publications.barandiaran.net/p/2012-behavioral-metabolution-the-adaptive-and-evolutionary/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2012-behavioral-metabolution-the-adaptive-and-evolutionary.pdf)
 
@@ -471,12 +633,14 @@ Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2012). Behavioral Metabolu
 
 ## Synchrony and phase relation dynamics underlying sensorimotor coordination
 
-- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Philip Husbands
+- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands
 - **Year:** 2012
 - **Type:** Journal Article
 - **Published in:** Adaptive Behavior, 321-336
 - **DOI:** [10.1177/1059712312451859](https://doi.org/10.1177/1059712312451859)
+- **Language:** English
 - **Keywords:** Neural synchrony, Phase-coupled oscillators, Sensorimotor coordination
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2012-synchrony-and-phase-relation-dynamics-underlying/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2012-synchrony-and-phase-relation-dynamics-underlying.pdf)
 
@@ -492,12 +656,14 @@ Santos, B. A., Barandiaran, X. E., & Husbands, P. (2012). Synchrony and phase re
 
 ## Sensorimotor coordination and metastability in a situated HKB model
 
-- **Authors:** Bruno Santos, Xabier E. Barandiaran, Philip Husbands, Miguel Aguilera, Manuel Bedia
+- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands, Miguel Aguilera, Manuel G. Bedia
 - **Year:** 2012
 - **Type:** Journal Article
 - **Published in:** Connection Science, 24(4), 143-161
 - **DOI:** [10.1080/09540091.2013.770821](https://doi.org/10.1080/09540091.2013.770821)
+- **Language:** English
 - **Keywords:** Sensorimotor coordination, Oscillatory dynamics, Metastability, Coordination dynamics
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits, Neurodynamics
 - **Landing page:** https://publications.barandiaran.net/p/2012-sensorimotor-coordination-and-metastability-in-a/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2012-sensorimotor-coordination-and-metastability-in-a.pdf)
 
@@ -507,7 +673,7 @@ Oscillatory phenomena are ubiquitous in nature and have become particularly rele
 
 ### Cite
 
-Santos, B., Barandiaran, X. E., Husbands, P., Aguilera, M., & Bedia, M. (2012). Sensorimotor coordination and metastability in a situated HKB model. *Connection Science*, *24*(4), 143-161. https://doi.org/10.1080/09540091.2013.770821
+Santos, B. A., Barandiaran, X. E., Husbands, P., Aguilera, M., & Bedia, M. G. (2012). Sensorimotor coordination and metastability in a situated HKB model. *Connection Science*, *24*(4), 143-161. https://doi.org/10.1080/09540091.2013.770821
 
 ---
 
@@ -518,7 +684,7 @@ Santos, B., Barandiaran, X. E., Husbands, P., Aguilera, M., & Bedia, M. (2012). 
 - **Type:** Book Chapter
 - **Published in:** Handbook of the Philosophy of Science, Philosophy of Complex Systems, 311-333
 - **Publisher:** Elsevier
-- **Topics (assigned by the site; no author keywords):** Cognition, Cognitive science, Dynamical systems, Complexity, Individuality
+- **Language:** English
 - **Landing page:** https://publications.barandiaran.net/p/2011-the-impact-of-the-paradigm-of/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-the-impact-of-the-paradigm-of.pdf)
 
@@ -534,13 +700,14 @@ Moreno, A., Ruiz-Mirazo, K., & Barandiaran, X. E. (2011). The impact of the para
 
 ## Metastable dynamical regimes in an oscillatory network modulated by an agent's sensorimotor loop
 
-- **Authors:** B. A Santos, Xabier E. Barandiaran, P. Husbands
+- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands
 - **Year:** 2011
 - **Type:** Conference Paper
 - **Published in:** 2011 IEEE Symposium on Artificial Life (ALIFE), 124-131
 - **Publisher:** IEEE
 - **DOI:** [10.1109/ALIFE.2011.5954659](https://doi.org/10.1109/ALIFE.2011.5954659)
-- **Topics (assigned by the site; no author keywords):** Cognition, Sensorimotor, Agency, Neuroscience, Robotics, Coordination dynamics
+- **Language:** English
+- **Topics (this site’s classification):** Agency, Normativity & function, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2011-metastable-dynamical-regimes-in-an-oscillatory/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-metastable-dynamical-regimes-in-an-oscillatory.pdf)
 
@@ -556,12 +723,13 @@ Santos, B. A., Barandiaran, X. E., & Husbands, P. (2011). Metastable dynamical r
 
 ## Neurodynamic regimes of phase relation and behavior in robotic models
 
-- **Authors:** Bruno Santos, Xabier E. Barandiaran, Phil Husbands
+- **Authors:** Bruno A. Santos, Xabier E. Barandiaran, Phil Husbands
 - **Year:** 2011
 - **Type:** Journal Article
 - **Published in:** BMC Neuroscience, 12(Suppl 1), P155
 - **URL:** http://www.biomedcentral.com/1471-2202/12/S1/P155
-- **Topics (assigned by the site; no author keywords):** Neuroscience, Robotics
+- **Language:** English
+- **Topics (this site’s classification):** Normativity & function, Sensorimotor & habits, Neurodynamics, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2011-neurodynamic-regimes-of-phase-relation-and/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-neurodynamic-regimes-of-phase-relation-and.pdf)
 
@@ -571,7 +739,7 @@ Both oscillatory phenomena and the dynamics of integration and segregation in th
 
 ### Cite
 
-Santos, B., Barandiaran, X. E., & Husbands, P. (2011). Neurodynamic regimes of phase relation and behavior in robotic models. *BMC Neuroscience*, *12*(Suppl 1), P155. http://www.biomedcentral.com/1471-2202/12/S1/P155
+Santos, B. A., Barandiaran, X. E., & Husbands, P. (2011). Neurodynamic regimes of phase relation and behavior in robotic models. *BMC Neuroscience*, *12*(Suppl 1), P155. http://www.biomedcentral.com/1471-2202/12/S1/P155
 
 ---
 
@@ -582,7 +750,8 @@ Santos, B., Barandiaran, X. E., & Husbands, P. (2011). Neurodynamic regimes of p
 - **Type:** Conference Paper
 - **Published in:** Proceedings of the 11th European Conference on Artificial Life, 210-218
 - **Publisher:** MIT Press
-- **Topics (assigned by the site; no author keywords):** Autonomy, Metabolism, Agency, Normativity, Viability
+- **Language:** English
+- **Topics (this site’s classification):** Autonomy, Agency, Normativity & function
 - **Landing page:** https://publications.barandiaran.net/p/2011-quantifying-normative-behaviour-and-precariousness-in/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2011-quantifying-normative-behaviour-and-precariousness-in.pdf)
 
@@ -603,7 +772,7 @@ Egbert, M. D., & Barandiaran, X. E. (2011). Quantifying Normative Behaviour and 
 - **Type:** Journal Article
 - **Published in:** PLoS Comput Biol, 6(12), e1001004
 - **DOI:** [10.1371/journal.pcbi.1001004](https://doi.org/10.1371/journal.pcbi.1001004)
-- **Topics (assigned by the site; no author keywords):** Metabolism, Minimal, Model, Metabolism-Based
+- **Language:** English
 - **Landing page:** https://publications.barandiaran.net/p/2010-a-minimal-model-of-metabolism-based/
 - **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-a-minimal-model-of-metabolism-based.pdf)
 
@@ -624,158 +793,12 @@ Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2010). A Minimal Model of 
 - **Type:** Conference Paper
 - **Published in:** Proceedings of CogSys2010
 - **URL:** http://cogsys2010.ethz.ch/proceedings.html
-- **Topics (assigned by the site; no author keywords):** Habits, Robotics
+- **Language:** English
+- **Topics (this site’s classification):** Sensorimotor & habits, Artificial life & robotics
 - **Landing page:** https://publications.barandiaran.net/p/2010-homeostatic-plasticity-in-robots-from-development/
 
 ### Cite
 
 Barandiaran, X. E., & Di Paolo, E. A. (2010). Homeostatic Plasticity in Robots: from development to operant conditioning to habit formation. In *Proceedings of CogSys2010*. http://cogsys2010.ethz.ch/proceedings.html
-
----
-
-## Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution
-
-- **Authors:** Matthew D. Egbert, Xabier E. Barandiaran, Ezequiel A Di Paolo
-- **Year:** 2010
-- **Type:** Conference Paper
-- **Published in:** Artificial Life XII: Proceedings of the Twelfth International Conference on the Simulation and Synthesis of Living Systems
-- **Topics (assigned by the site; no author keywords):** Metabolism, Artificial life, Evolution
-- **Landing page:** https://publications.barandiaran.net/p/2010-behavioral-metabolution-metabolism-based-behavior-enables/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2010-behavioral-metabolution-metabolism-based-behavior-enables.pdf)
-
-### Abstract
-
-Both metabolism and behavior play a key role in biological theory and artificial life modelling. Yet, despite their centrality there has been very little exploration of the relationship between these concepts and almost no exploration of how the interaction between the two could impact on evolution or instantiate alternative mechanisms for evolutionary processes. We present a simulation model of bacteria capable of metabolism-based chemotaxis: a minimal metabolic system capable of modulating behavior by influencing the probability of flagellar rotation (like in E. coli chemotaxis). We perform two illustrative experiments. In the first, the incorporation of a chemical compound into metabolism qualitatively improves the chemotactic strategy. In the second, an encounter
-with a specific chemical compound leads to a reaction that
-opens up a new metabolic pathway while automatically regu-
-lating chemotaxis towards that same compound. Both exper-
-iments illustrate the adaptive potential of metabolism-based
-behavior and can be used to explore the idea of “Behavioral
-Metabolution,” a co-evolutionary synergy between behavior
-and metabolism. We abstract some principles of behavioral
-metabolution and discuss its application to early prebiotic
-evolution.
-
-### Cite
-
-Egbert, M. D., Barandiaran, X. E., & Di Paolo, E. A. (2010). Behavioral Metabolution: Metabolism based behavior enables new forms of adaptation and evolution. In *Artificial Life XII: Proceedings of the Twelfth International Conference on the Simulation and Synthesis of Living Systems*.
-
----
-
-## Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action
-
-- **Authors:** Xabier E. Barandiaran, Ezequiel Di Paolo, Marieke Rohde
-- **Year:** 2009
-- **Type:** Journal Article
-- **Published in:** Adaptive Behavior, 17(5), 367-386
-- **DOI:** [10.1177/1059712309343819](https://doi.org/10.1177/1059712309343819)
-- **Keywords:** Agency, Individuality, Interactional asymmetry, Normativity, Spatiality, Temporality
-- **Landing page:** https://publications.barandiaran.net/p/2009-defining-agency-individuality-normativity-asymmetry-and/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-defining-agency-individuality-normativity-asymmetry-and.pdf)
-
-### Abstract
-
-The concept of agency is of crucial importance in cognitive science and artificial intelligence, and it is often used as an intuitive and rather uncontroversial term, in contrast to more abstract and theoretically heavily weighted terms such as intentionality , rationality, or mind. However, most of the available definitions of agency are too loose or unspecific to allow for a progressive scientific research program. They implicitly and unproblematically assume the features that characterize agents, thus obscuring the full potential and challenge of modeling agency. We identify three conditions that a system must meet in order to be considered as a genuine agent: (a) a system must define its own individuality, (b) it must be the active source of activity in its environment (interactional asymmetry), and (c) it must regulate this activity in relation to certain norms (normativity). We find that even minimal forms of proto-cellular systems can already provide a paradigmatic example of genuine agency. By abstracting away some specific details of minimal models of living agency we define the kind of organization that is capable of meeting the required conditions for agency (which is not restricted to living organisms). On this basis, we define agency as an autonomous organization that adaptively regulates its coupling with its environment and contributes to sustaining itself as a consequence. We find that spatiality and temporality are the two fundamental domains in which agency spans at different scales. We conclude by giving an outlook for the road that lies ahead in the pursuit of understanding, modeling, and synthesizing agents.
-
-### Cite
-
-Barandiaran, X. E., Di Paolo, E., & Rohde, M. (2009). Defining Agency: Individuality, Normativity, Asymmetry, and Spatio-temporality in Action. *Adaptive Behavior*, *17*(5), 367-386. https://doi.org/10.1177/1059712309343819
-
----
-
-## Animats in the Modeling Ecosystem
-
-- **Authors:** Xabier E. Barandiaran, Anthony Chemero
-- **Year:** 2009
-- **Type:** Journal Article
-- **Published in:** Adaptive Behavior, 17(4), 287-292
-- **DOI:** [10.1177/1059712309340847](https://doi.org/10.1177/1059712309340847)
-- **Topics (assigned by the site; no author keywords):** Animats, Modeling, Ecosystem
-- **Landing page:** https://publications.barandiaran.net/p/2009-animats-in-the-modeling-ecosystem/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-animats-in-the-modeling-ecosystem.pdf)
-
-### Cite
-
-Barandiaran, X. E., & Chemero, A. (2009). Animats in the Modeling Ecosystem. *Adaptive Behavior*, *17*(4), 287-292. https://doi.org/10.1177/1059712309340847
-
----
-
-## Chemo-ethology of an adaptive protocell: Sensor-less sensitivity to implicit viability conditions
-
-- **Authors:** Matthew D. Egbert, Ezequiel A. Di Paolo, Xabier E. Barandiaran
-- **Year:** 2009
-- **Type:** Conference Paper
-- **Published in:** Proceedings of the Ninth European Conference on Artificial Life, 242-249
-- **Publisher:** Springer Verlag, Berlin
-- **Topics (assigned by the site; no author keywords):** Metabolism, Viability, Adaptive behavior
-- **Landing page:** https://publications.barandiaran.net/p/2009-chemo-ethology-of-an-adaptive-protocell/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2009-chemo-ethology-of-an-adaptive-protocell.pdf)
-
-### Abstract
-
-The viability of a living system is a non-trivial concept, yet it is often highly simplified in models of adaptive behavior. What is lost in this abstraction? How do viability conditions appear in the first place? In order to address these questions we present a new model of an au- topoietic or protocellular system simulated at the molecular level. We propose a measurement for the viability of the system and analyze the ‘viability condition’ that becomes evident when using this measurement. We observe how the system behaves in relation to this condition, generating instances of chemotaxis, behavioural preferences and simple (yet not trivial) examples of action selection. The model permits the formulation of a number of conclusions regarding the nature of viability conditions and adaptive behaviour modulated by metabolic processes.
-
-### Cite
-
-Egbert, M. D., Di Paolo, E. A., & Barandiaran, X. E. (2009). Chemo-ethology of an adaptive protocell: Sensor-less sensitivity to implicit viability conditions. In *Proceedings of the Ninth European Conference on Artificial Life* (pp. 242-249). Springer Verlag.
-
----
-
-## Adaptivity: From Metabolism to Behavior
-
-- **Authors:** Xabier E. Barandiaran, Alvaro Moreno
-- **Year:** 2008
-- **Type:** Journal Article
-- **Published in:** Adaptive Behavior, 16(5), 325-344
-- **DOI:** [10.1177/1059712308093868](https://doi.org/10.1177/1059712308093868)
-- **Keywords:** Naturalist approach to normativity, Autonomous systems, Adaptivity, Minimal agency, Decoupling of the nervous system, Definition of adaptive behavior
-- **Landing page:** https://publications.barandiaran.net/p/2008-adaptivity-from-metabolism-to-behavior/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2008-adaptivity-from-metabolism-to-behavior.pdf)
-
-### Abstract
-
-In this article, we propose some fundamental requirements for the appearance of adaptivity. We argue that a basic metabolic organization, taken in its minimal sense, may provide the conceptual framework for naturalizing the origin of teleology and normative functionality as it appears in living systems. However, adaptivity also requires the emergence of a regulatory subsystem, which implies a certain form of dynamic decoupling within a globally integrated, autonomous system. Thus, we analyze several forms of minimal adaptivity, including the special case of motility. We go on to explain how an open-ended complexity growth of motility-based adaptive agency, namely, behavior, requires the appearance of the nervous system. Finally, we discuss some implications of these ideas for embodied robotics.
-
-### Cite
-
-Barandiaran, X. E., & Moreno, A. (2008). Adaptivity: From Metabolism to Behavior. *Adaptive Behavior*, *16*(5), 325-344. https://doi.org/10.1177/1059712308093868
-
----
-
-## Modelling autonomy: Simulating the essence of life and cognition
-
-- **Authors:** Xabier E. Barandiaran, K. Ruiz-Mirazo
-- **Year:** 2008
-- **Type:** Journal Article
-- **Published in:** Biosystems, 91(2), 295-304
-- **DOI:** [10.1016/j.biosystems.2007.07.001](https://doi.org/10.1016/j.biosystems.2007.07.001)
-- **Topics (assigned by the site; no author keywords):** Autonomy, Cognition
-- **Landing page:** https://publications.barandiaran.net/p/2008-modelling-autonomy-simulating-the-essence-of/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2008-modelling-autonomy-simulating-the-essence-of.pdf)
-
-### Cite
-
-Barandiaran, X. E., & Ruiz-Mirazo, K. (2008). Modelling autonomy: Simulating the essence of life and cognition. *Biosystems*, *91*(2), 295-304. https://doi.org/10.1016/j.biosystems.2007.07.001
-
----
-
-## On the nature of neural information: A critique of the received view 50 years later
-
-- **Authors:** Xabier E. Barandiaran, Alvaro Moreno
-- **Year:** 2008
-- **Type:** Journal Article
-- **Published in:** Neurocomputing, 71(4-6), 681-692
-- **DOI:** [10.1016/j.neucom.2007.09.014](https://doi.org/10.1016/j.neucom.2007.09.014)
-- **Keywords:** Philosophy of neuroscience, Neural information, Autonomous systems, Neurodynamic self-organization, Embodiment, Error detection
-- **Landing page:** https://publications.barandiaran.net/p/2008-on-the-nature-of-neural-information/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2008-on-the-nature-of-neural-information.pdf)
-
-### Abstract
-
-We offer a critical review of the concept of neural information, as received within mainstream neuroscience from Artificial Intelligence. This conception of information is constructed as a conditional probability of a stimulus given a certain neural activation, a correlation that cannot be accessed by the organism and fails to explain its causal organization. We reconstruct an alternative conception of neural information: a pattern of signals that is selected by the organism (as an autonomous system) to contribute to its self-maintenance in virtue of its correlation with external conditions, a correlation that might further be evaluated by the very system.
-
-### Cite
-
-Barandiaran, X. E., & Moreno, A. (2008). On the nature of neural information: A critique of the received view 50 years later. *Neurocomputing*, *71*(4-6), 681-692. https://doi.org/10.1016/j.neucom.2007.09.014
 
 ---

@@ -1,6 +1,7 @@
 {
  "slug": "2014-modeling-habits-as-self-sustaining-patterns",
  "id": "https://publications.barandiaran.net/p/2014-modeling-habits-as-self-sustaining-patterns/",
+ "citekey": "egbert2014modeling",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Modeling habits as self-sustaining patterns of sensorimotor behavior",
@@ -18,6 +19,8 @@
  "editors": [],
  "year": "2014",
  "date": "2014",
+ "date_added": "2014-10-30",
+ "date_modified": "2026-12-04",
  "venue": "Frontiers in Human Neuroscience",
  "series": "",
  "volume": "8",
@@ -30,7 +33,7 @@
  "issn": "",
  "doi": "10.3389/fnhum.2014.00590",
  "url": "http://journal.frontiersin.org/Journal/10.3389/fnhum.2014.00590/full",
- "language": "",
+ "language": "en",
  "abstract": "In the recent history of psychology and cognitive neuroscience, the notion of habit has been reduced to a stimulus-triggered response probability correlation. In this paper we use a computational model to present an alternative theoretical view (with some philosophical implications), where habits are seen as self-maintaining patterns of behavior that share properties in common with self-maintaining biological processes, and that inhabit a complex ecological context, including the presence and influence of other habits. Far from mechanical automatisms, this organismic and self-organizing concept of habit can overcome the dominating atomistic and statistical conceptions, and the high temporal resolution effects of situatedness, embodiment and sensorimotor loops emerge as playing a more central, subtle and complex role in the organization of behavior. The model is based on a novel “iterant deformable sensorimotor medium (IDSM),” designed such that trajectories taken through sensorimotor-space increase the likelihood that in the future, similar trajectories will be taken. We couple the IDSM to sensors and motors of a simulated robot, and show that under certain conditions, the IDSM conditions, the IDSM forms self-maintaining patterns of activity that operate across the IDSM, the robot's body, and the environment. We present various environments and the resulting habits that form in them. The model acts as an abstraction of habits at a much needed sensorimotor “meso-scale” between microscopic neuron-based models and macroscopic descriptions of behavior. Finally, we discuss how this model and extensions of it can help us understand aspects of behavioral self-organization, historicity and autonomy that remain out of the scope of contemporary representationalist frameworks.",
  "keywords": [
   "Sensorimotor",
@@ -39,7 +42,27 @@
   "Habits",
   "Meso-scale modeling"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

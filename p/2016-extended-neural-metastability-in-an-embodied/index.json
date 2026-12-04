@@ -1,6 +1,7 @@
 {
  "slug": "2016-extended-neural-metastability-in-an-embodied",
  "id": "https://publications.barandiaran.net/p/2016-extended-neural-metastability-in-an-embodied/",
+ "citekey": "aguilera2016extended",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Extended Neural Metastability in an Embodied Model of Sensorimotor Coupling",
@@ -22,6 +23,8 @@
  "editors": [],
  "year": "2016",
  "date": "2016",
+ "date_added": "2016-09-29",
+ "date_modified": "2022-07-02",
  "venue": "Frontiers in Systems Neuroscience",
  "series": "",
  "volume": "10",
@@ -45,7 +48,37 @@
   "Sensorimotor coupling",
   "Evolutionary robotics"
  ],
+ "subjects": [
+  {
+   "id": "autonomy",
+   "label": "Autonomy",
+   "url": "https://publications.barandiaran.net/?topic=autonomy"
+  },
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  },
+  {
+   "id": "artificial-life-robotics",
+   "label": "Artificial life & robotics",
+   "url": "https://publications.barandiaran.net/?topic=artificial-life-robotics"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],

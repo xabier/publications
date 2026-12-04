@@ -6,9 +6,12 @@
 - **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 3-12
 - **Publisher:** Springer Nature Switzerland, Cham
 - **DOI:** [10.1007/978-3-032-05501-9_1](https://doi.org/10.1007/978-3-032-05501-9_1)
+- **Language:** English
 - **Keywords:** Autonomy, Outonomy, Individuality, Interaction, Integration, Sustainability, Collectivity, Environmentality
+- **Topics (this site’s classification):** Autonomy, Normativity & function
+- **Licence of the publication:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **Landing page:** https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf) · [HTML](https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf) · [HTML](https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html) · [Markdown](https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/fulltext.md)
 
 ## Abstract
 
@@ -57,5 +60,24 @@ Care, in Puig de la Bellacasa’s sense of the practices that sustain bodies, co
 
 Barandiaran, X. E., & Etxeberria, A. (2026). Outonomy, the Very Idea. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 3-12). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_1
 
-BibTeX: https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.bib · RIS: https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.ris
+```bibtex
+@incollection{barandiaran2026outonomyb,
+  author = {Barandiaran, Xabier E. and Etxeberria, Arantza},
+  editor = {Barandiaran, Xabier E. and Etxeberria, Arantza},
+  title = {Outonomy, the Very Idea},
+  year = {2026},
+  booktitle = {Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual},
+  pages = {3-12},
+  publisher = {Springer Nature Switzerland},
+  address = {Cham},
+  isbn = {978-3-032-05501-9},
+  doi = {10.1007/978-3-032-05501-9_1},
+  url = {https://doi.org/10.1007/978-3-032-05501-9_1},
+  langid = {english},
+  abstract = {The concept of autonomy, as the capacity of a system to govern itself according to its own normativity, is central to modernity. Its theoretical significance spans across various scientific and philosophical fields. Traditionally, however, autonomy has been conceived as arising within the boundaries attributed to the individual in an abstract, internalist and self-sufficient manner. During the last decades, this conception has been challenged at different scales and requires a revision that crosses the boundaries of the individual and takes into account the material embeddedness, open interactivity, and deep interdependency of natural and social phenomena. We propose that autonomous systems are better understood as emerging-from and depending-on different scales of interactivity, collectivity, extensionality, environmentality, and through the lenses of integrativity and sustainability. This updated approach we call Outonomy.},
+  keywords = {Autonomy, Outonomy, Individuality, Interaction, Integration, Sustainability, Collectivity, Environmentality}
+}
+```
+
+BibTeX file: https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.bib · RIS: https://publications.barandiaran.net/citations/2026-outonomy-the-very-idea.ris
 

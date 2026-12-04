@@ -1,6 +1,7 @@
 {
  "slug": "2012-synchrony-and-phase-relation-dynamics-underlying",
  "id": "https://publications.barandiaran.net/p/2012-synchrony-and-phase-relation-dynamics-underlying/",
+ "citekey": "santos2012synchrony",
  "type": "journalArticle",
  "type_label": "Journal Article",
  "title": "Synchrony and phase relation dynamics underlying sensorimotor coordination",
@@ -15,13 +16,15 @@
   },
   {
    "family": "Husbands",
-   "given": "Philip"
+   "given": "Phil"
   }
  ],
- "author_string": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Philip",
+ "author_string": "Santos, Bruno A.; Barandiaran, Xabier E.; Husbands, Phil",
  "editors": [],
  "year": "2012",
  "date": "2012",
+ "date_added": "2012-07-13",
+ "date_modified": "2026-12-04",
  "venue": "Adaptive Behavior",
  "series": "",
  "volume": "",
@@ -41,7 +44,27 @@
   "Phase-coupled oscillators",
   "Sensorimotor coordination"
  ],
+ "subjects": [
+  {
+   "id": "normativity-function",
+   "label": "Normativity & function",
+   "url": "https://publications.barandiaran.net/?topic=normativity-function"
+  },
+  {
+   "id": "sensorimotor-habits",
+   "label": "Sensorimotor & habits",
+   "url": "https://publications.barandiaran.net/?topic=sensorimotor-habits"
+  },
+  {
+   "id": "neurodynamics",
+   "label": "Neurodynamics",
+   "url": "https://publications.barandiaran.net/?topic=neurodynamics"
+  }
+ ],
  "topics": [],
+ "rights": "",
+ "license": "",
+ "license_label": "",
  "keywords_note": "",
  "featured": false,
  "talks": [],
