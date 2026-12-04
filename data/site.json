@@ -350,13 +350,6 @@
     "path": "pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf"
    },
    {
-    "kind": "video",
-    "label": "Video summary",
-    "note": "AI-generated with NotebookLM",
-    "title": "Video summary of the paper (AI-generated with NotebookLM)",
-    "path": "videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4"
-   },
-   {
     "kind": "audio",
     "lang": "es",
     "label": "Pódcast en español",
