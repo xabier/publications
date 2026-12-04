@@ -124,6 +124,18 @@
    "txt": "txt/Barandiaran2026_IntentionEconomy.txt",
    "audio": "audio/2026-a-critique-of-the-new-technopolitical.m4b",
    "podcast": "podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a"
+  },
+  "TD3JANT8": {
+   "txt": "txt/Barandiaran2026_SensorimotorTeleology.txt",
+   "audio": "audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b"
+  },
+  "VFEQ7ET5": {
+   "txt": "txt/Cabello2026_SocialecologicalAffectiveArrangements.txt",
+   "audio": "audio/2026-socialecological-affective-arrangements-mapping-with-a.m4b"
+  },
+  "R5WQRJST": {
+   "txt": "txt/Cuffari2026_IncorporatingMachineOthers.txt",
+   "audio": "audio/2026-incorporating-machine-others-an-enactive-exploration.m4b"
   }
  },
  "talks": {
@@ -345,6 +357,15 @@
     "path": "videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4"
    },
    {
+    "kind": "audio",
+    "lang": "es",
+    "label": "Pódcast en español",
+    "short_label": "Pódcast ES",
+    "note": "NotebookLM · about 20 minutes",
+    "title": "Cómo la IA monetiza nuestras intenciones: pódcast en español (generado con NotebookLM, unos 20 minutos)",
+    "path": "podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm-es.m4a"
+   },
+   {
     "kind": "slides",
     "title": "A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI",
     "date": "2026-11-07",
@@ -364,8 +385,17 @@
  "_materials_about": "Translations, slides and videos of a publication: {ZoteroKey: [{kind: translation|slides|video, title, path or url, optional label, note, lang, date, host}]}. Shown as tiles and a Slides section on the landing page, and as links on the homepage.",
  "media_notes": {
   "3F5W5D5B": {
-   "podcast": "Long audio discussion (NotebookLM) · about 1 hour",
+   "podcast": "Long audio discussion (NotebookLM) · about 57 minutes",
    "audio": "Full paper · about 1 hour"
+  },
+  "TD3JANT8": {
+   "audio": "Full paper · about 1 hour 32 minutes"
+  },
+  "VFEQ7ET5": {
+   "audio": "Full paper · about 1 hour 6 minutes"
+  },
+  "R5WQRJST": {
+   "audio": "Full paper · about 1 hour 19 minutes"
   }
  },
  "_media_notes_about": "Optional note shown on a media tile instead of the default: {ZoteroKey: {audio|podcast: note}}.",

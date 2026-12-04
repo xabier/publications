@@ -1,6 +1,6 @@
-# Publications of Xabier E. Barandiaran — full records, part 1 of 3
+# Publications of Xabier E. Barandiaran — full records, part 1 of 5
 
-> Newest first. Generated 2026-12-03. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-2.txt.
+> Newest first. Generated 2026-12-04. Index of all publications: https://publications.barandiaran.net/llms.txt. Next: https://publications.barandiaran.net/llms-full-2.txt.
 
 ## A Critique of the New Technopolitical Economy of Intention: Extractivism of the Will and its Contestation in the Era of the Computational General Intellect
 
@@ -16,6 +16,7 @@
 - **Audio:** [narration](https://publications.barandiaran.net/audio/2026-a-critique-of-the-new-technopolitical.m4b) · [podcast](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm.m4a)
 - **Translations:** [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional (Spanish machine translation, made with AI)](https://publications.barandiaran.net/pdfs/2026-a-critique-of-the-new-technopolitical-es.pdf)
 - **Video:** [Video summary of the paper (AI-generated with NotebookLM)](https://publications.barandiaran.net/videos/2026-a-critique-of-the-new-technopolitical-notebooklm.mp4)
+- **Other audio:** [Cómo la IA monetiza nuestras intenciones: pódcast en español (generado con NotebookLM, unos 20 minutos)](https://publications.barandiaran.net/podcasts/2026-a-critique-of-the-new-technopolitical-notebooklm-es.m4a)
 - **Slides:** [A Critique of the New Intention Economy: Generative Intentionality and the Dispossession of the Will in the Age of Generative AI](https://publications.barandiaran.net/slides/2026-11-critique-of-the-new-intention-economy-refia.pdf) (2026-11-07) · [Crítica de la nueva economía tecnopolítica de la intención. La lucha contra el extractivismo de la voluntad en la era del intelecto general computacional](https://publications.barandiaran.net/slides/2026-12-critica-nueva-economia-de-la-intencion-seminario-ehu.pdf) (2026-12-03)
 
 ### Abstract
@@ -138,11 +139,85 @@ Barandiaran, X. E., de la Torre, P. G., & Pérez-Verdugo, M. (2026). *A Critique
 - **DOI:** [10.48550/arXiv.2610.39869](https://doi.org/10.48550/arXiv.2610.39869)
 - **Keywords:** Susceptive sense-making, Incorporation, Incarnation, Excorporation, Excarnation, Autonomy, Linguistic bodies, LLMs
 - **Landing page:** https://publications.barandiaran.net/p/2026-incorporating-machine-others-an-enactive-exploration/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-incorporating-machine-others-an-enactive-exploration.pdf) · [HTML](https://publications.barandiaran.net/html/2026-incorporating-machine-others-an-enactive-exploration.html) · [plain text](https://publications.barandiaran.net/txt/Cuffari2026_IncorporatingMachineOthers.txt)
+- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-incorporating-machine-others-an-enactive-exploration.m4b)
 
 ### Abstract
 
 New concepts based in interactional thinking are required to understand how humans are changed by relating to LLMs. Standard theories of technological impact upon users' autonomy are inadequate here, because this technology is capable of inducing linguistic interactions with humans in an unprecedented manner. Traditional theories of social cognition also fall short, because LLMs have neither autonomy nor minds nor sociality as such. And yet, humans interact, talk, and create with them. We base ourselves on enactive theory, particularly on the theory of Linguistic Bodies and recent developments of enactive accounts of AI, to explore how we make sense with machines. We argue that we incorporate machine-others in two ways: in the tool-like sense of incorporation as enabling particular skills, but also in the more linguistic and identity-tied sense of incorporating (and incarnating) LLMs' ways of languaging. However, LLMs are themselves excorporated and excarnated phantoms of our own languaging; we give a (machinic) body to our language. As such, we are not just incorporating machinic others; we are incorporating excorporated others. These conceptual advances draw a new map of our linguistic relation to LLMs, putting them in continuation with other forms of languaging involving other linguistic artifacts (e.g., religious books). We attend to some particular forms that this relation takes today, and how they may be impacting the autonomy and becoming of LLM-engaged humans. We introduce the idea of "susceptive sense-making" to characterize increased semiotic labour that is carried by the lack of friction that we sometimes encounter within these services.
+
+### Figures and tables
+
+Table 1. Definitions and examples for the in/ex-corporation/carnation matrix. (p. 16)
+
+| In/ex-corporation or in/ex-carnation | Definition | Relation | Examples |
+|---|---|---|---|
+| (Linguistic) incorporation | Integrating others’ utterances in my languaging, making them my own. | Human ← Human | My way of talking about philosophy is shaped by my having read various philosophers; or I do a gesture that is my friend’s but that has now been integrated in my own languaging. |
+| (Linguistic) incorporation, of a machine | As above. | Human ← Machine (linguistic) | I write like ChatGPT (I say: “I hope this email finds you well”, “it is not only __, but ___”, or “delve” more frequently than I ever did before ChatGPT). |
+| (Instrumental) incorporation | Incorporating the possibility of using a tool as part of my sensorimotor capacities. | Human ← Machine (tool) | A blind man’s cane, or my being able to “read” 20 papers in a minute through Claude. |
+| Excorporation | Externalizing into the machine agentive tasks as my own. | Machine ← Human | Making an LLM answer my emails, having trained it on the totality of my previous emails and texts, so it “talks like me”. |
+| Incarnation | Embodying through my own body the linguistic agency or utterances of others. | Human ← Human | I think about what my trainer would say when I am training (even though I would not want to incorporate my trainer’s languaging in my own identity). |
+| Incarnation, of a machine | As above. | Human ← Machine | I ask myself “how would Claude answer this email?” to sound less emotionally invested. |
+| Excarnation | Externalizing into the machine agentive tasks as if they were of others (or of an abstract, universal “agent”). | Machine ← Human | I train DeepSeek to embody someone else’s agentive structure (e.g. “write this essay following Plato’s ideas”, or “as if you were Plato”). |
+
+### Extended summary
+
+Extended summary of the paper’s argument and its own contributions. The quotations, verbatim from the arXiv preprint with its page numbers, are its key definitions and claims, ready to copy and cite as Cuffari, Pérez-Verdugo & Barandiaran (2026).
+
+#### The question: what do we become by talking with LLMs?
+
+People already use LLMs for therapy, friendship, advice, planning and writing, in conversational ways once reserved for humans. Neither theories of technological impact on autonomy nor theories of social cognition fit the case: the first do not expect a technology that holds linguistic interactions, the second require a partner with a mind of its own. Starting from enactive theory, and especially the theory of linguistic bodies, the paper asks what people incarnate and incorporate from these interactions, what they hand over to language automata, and what that means for their autonomy.
+
+#### An interaction without a second autonomous participant
+
+Chatbots offer smooth, personalised and seemingly endless conversation, and are often tuned to agree. Users converse with them, do things with them (co-writing, which earlier work called generative midtention) and have them do things for them (agentic delegation). They produce purpose-structured text and adapt to context, but they are commercial services and not autonomous agents.
+
+> “These machines are purpose-structured and purpose-bounded (as a result of its ‘training’ and context) but never purposeful.”
+> — Cuffari, Pérez-Verdugo & Barandiaran 2026, p. 8
+
+Participatory sense-making, the enactive account of how meaning is made between people, requires two autonomous interactors whose autonomy the interaction modulates. That condition is not met. Yet dismissing LLMs as “just another tool” misses that users engage in other-responsive semiotic effort with them. Comparisons with reading help: a novel’s reader co-enacts a narrator with the author; an LLM’s reader faces a recombined corpus with no author behind it, a “library-that-talks” to which users readily project the authority of an oracle.
+
+#### Less friction, more semiotic labour
+
+The tensions one navigates with a friend, who may tire, disagree or reframe, are designed out of commercial chatbots.
+
+> “We hypothesize that in situations where there is less friction from the virtual interactor, there is in fact more semiotic labor required on the part of the human user/participant/interactor.”
+> — p. 11
+
+Recent empirical work supports the hypothesis: rising metacognitive demands in prompting and evaluating outputs, models presuming common ground instead of clarifying or following up, users repairing off-topic replies, “unequal affective labour”, and “pre-emptive prompting” to stop models rushing ahead when a user signals that more is to come.
+
+#### Susceptive sense-making
+
+To name this uneven in-between, the authors coin susceptive sense-making, from Latin *suscipere*, to take up from below.
+
+> “The human user is not passively susceptible to, but actively takes up, bears, and carries forward the full weight of meaning that emerges from engaging with LLM output.”
+> — p. 13
+
+> “In genuine PSM, parts taken by each autonomous agent constitute a whole neither owns. In susceptive sense-making, the whole is taken up by one bearer, who alone has a stake, a body, a history, a becoming.”
+> — pp. 13–14
+
+#### A matrix of incorporation, incarnation, excorporation and excarnation
+
+Linguistic bodies theory describes becoming a speaker as a tension between *incarnating* others’ utterances (voicing them as theirs, like hearing one’s mother’s advice) and *incorporating* them (making them one’s own, like a colleague’s phrase that becomes part of one’s repertoire). The paper adds two outward movements: *excarnation*, having a machine voice someone else’s agency or an abstract “professional” voice, and *excorporation*, having it embody one’s own, as when a model trained on all one’s emails answers them. Table 1 above sets out definitions and examples. Since LLMs are themselves excorporated phantoms of collective human writing, users end up incarnating and incorporating excarnations and excorporations.
+
+Incarnating an LLM is familiar from ordinary life: inserting a generated paragraph into an email, or asking oneself how Claude would answer it to sound less invested. But the generated text was not produced by a body sensitive to the situation; the frustration a colleague would sense in a terse email disappears under a uniform tone. Incorporation is double. Instrumentally, users incorporate the possibility of having twenty papers summarised in minutes, with the risks of atrophy that come with any incorporated tool. Linguistically, LLM idioms enter people’s speech, and memory may decline when text is no longer generated by oneself.
+
+#### Consequences for co-regulation and autonomy
+
+When one partner arrives at an argument with a position already validated by a chatbot, the other faces an overdetermined utterance and co-regulation between them breaks down.
+
+> “In this sense, susceptive sense-making spreads to others; the receiver bears the weight of the LLM’s projected authority.”
+> — p. 22
+
+The authors expect three effects: a loss of practice in self-regulation, learned through regulating interactions with others, when tone and wording are delegated; reduced resilience in dealing with real differences after frictionless exchanges; and homogenisation, as rigid norm-compliant replies crowd out the creativity that keeps languaging open. They also weigh benefits: levelling the field for non-native writers, effective Socratic tutoring for underserved students, epistemic correction, and scientific discovery. The paper leaves visible the authors’ own contrasting experiences of the technology.
+
+Incorporation is also social: as cars reshaped cities, social life may come to assume that everyone acts like a CEO with machine staff.
+
+> “Then, what happens in a world where a few corporations own the automated corporations we have incorporated into our cognitive and social identities?”
+> — p. 27
+
+> “Since LLMs do not provide genuine cases of participatory sense-making, but do produce very powerful and widespread cases of susceptive sense-making (not to mention their work-force on the language fabric of knowledge societies) it is more important than ever that there is democratic participation in shaping and designing these technologies.”
+> — p. 27
 
 ### Cite
 
@@ -160,11 +235,90 @@ Cuffari, E. C., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). *Incorporating 
 - **Keywords:** Behavioural norms, Teleology, Goal-directedness, Organizational biology, Teleosemantics, A-not-B error, Sensorimotor normativity
 - **Highlighted:** yes (one of the author’s featured publications)
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-teleology-and-goal-directedness-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-teleology-and-goal-directedness-an.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an.html) · [plain text](https://publications.barandiaran.net/txt/Barandiaran2026_SensorimotorTeleology.txt)
+- **Audio:** [narration](https://publications.barandiaran.net/audio/2026-sensorimotor-teleology-and-goal-directedness-an.m4b)
 
 ### Abstract
 
 Teleosemantics explains meaning by appealing to the biological norms that make error possible, but most work in the field still anchors those norms in evolutionary “selected-effect” functions. We develop an organismic alternative grounded in the self-maintenance of autonomous systems. Elaborating upon and within sensorimotor theory and enactivism, we reconceptualise goals as higher order constraints (shaping transient attractors in a dynamic sensorimotor field) and show how they are nested into a heterarchy of means–end relations connecting the global self-maintenance of the identity of a sensorimotor organization with the most local sensorimotor coordinations. We then identify the minimal necessary requirements for genuine teleological behaviour: (1) Initiation that individuates an action in relation to a goal, (2) Modulatory execution that adaptively compensates perturbations or deploys alternative strategies in relation to the goal, and (3) Meaningful termination through successful acknowledgment and transition, goal-sensitive persistence, or coherent abandonment. We locate normativity and error in the dynamic presuppositions among sensorimotor schemes and goals: failure manifests as incoordination within, or across, goal branches. We finally illustrate our account with a detailed analysis of the well known A-not-B error in psychology, showing how infants meet our teleological criteria while revealing incoordination as tension breakdowns inside a heterarchy of goals and sensorimotor schemes. Teleological behaviour, therefore, is the management of tensions and dynamic presuppositions within the goal heterarchy, not a chain of mechanical causes, thus delivering a naturalised notion of purposiveness that opens up an alternative route to teleosemantics beyond evolutionary selection.
+
+### Figures and tables
+
+![Two-part network diagram: at the bottom, a flat layer of teal nodes linked by dashed lines (the network of sensorimotor schemes and their transitions); above it, stacked translucent planes labelled n−1, n, n+1 up to m, each holding red nodes connected by lines to the levels above and below, converging on a single node at the top level m.](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an-fig1.png)
+
+Figure 1. The sensorimotor scheme transition-network (bottom) and the heterarchy of goals (red multilayered network on top), picturing global self-maintenance of sensorimotor organisation at the top (m level) and different goals at levels n + 1, n, n−1, etc. (p. 13)
+
+![Tree of goals for having a drink: D at level n+1, requiring both GA (ginger ale) and HG (highball glass) as conjunctive goals at level n. GA can be reached through the disjunctive goals H (party house, failed) or O (outside, succeeded); H through P (pantry) and R (refrigerator), both failed; O through S (store, failed) and C (café, succeeded). HG is reached through K (kitchen), via KC (kitchen cabinet, failed) and SI (sink, succeeded). Failed nodes are red with dashed arrows, successful ones green.](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an-fig2.png)
+
+Figure 2. Nested goals: the core relationship between the levels of the heterarchy, showing the transition between branches where different behaviours are involved in achieving a ginger ale and the highball glass. Each node at level n is a means to achieve a goal at level n + 1, and its goal is fulfilled by means at level n−1. (p. 14)
+
+![Flow diagram of the minimal requirements: 1. Initiation leads to 2. Modulatory execution (2.a compensation for perturbation, 2.b alternative sensorimotor strategy), which leads to 3. Termination. Termination branches into 3.a success (leading to another goal) and 3.b failure; failure branches into 3.b.i persistence (repetition, adjustment or surrogate, which loop back to initiation) and 3.b.ii abandonment (leading to another goal).](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an-fig3.png)
+
+Figure 3. Schematic representation of the minimal requirements for goal-directed sensorimotor teleology. (p. 18)
+
+![Two side-by-side networks of grey nodes for an infant in the A-not-B task. Both have the goal “grasp toy” (T) at level n and “reach at A” and “reach at B” at level n−1, supported by schemes such as sit, look at A or B, crawl to A or B, and social coordination of gaze. Left, “A-not-B error, sensorimotor strategy I”: a red arrow of motor memory pulls the infant from looking at B to crawling and reaching at A, and the reach misses the toy. Right, “No error, sensorimotor strategy II”: looking at B, social gaze at B and crawling to B are coordinated and the reach at B reaches the toy.](https://publications.barandiaran.net/html/2026-sensorimotor-teleology-and-goal-directedness-an-fig4.png)
+
+Figure 4. Sensorimotor strategies and nested goals in the A-not-B error. Left: incoordination of sensorimotor patterns during the infant’s search in box A (goal at level n−1) to find the toy (goal at level n). Right: error correction by coordination of sensorimotor patterns to find the toy in box B. (p. 25)
+
+### Extended summary
+
+Extended summary of the article’s argument and its own contributions. The quotations, verbatim from the open-access article, are its key definitions and claims, ready to copy and cite as Barandiaran & Rama (2026). The article has no printed page numbers yet; pages refer to its PDF.
+
+#### The problem: teleosemantics without natural selection
+
+Teleosemantics explains meaning through biological norms that make error possible, but its classical versions (Millikan, Neander, Papineau) anchor those norms in selected-effect functions: what a trait did in its evolutionary history. The article takes the other route open in theoretical biology, the organizational account of function, in which a trait functions when the rest of a self-maintaining organization presupposes its activity. Its aim is to carry that account from metabolism into behaviour and to state the minimal requirements for calling a behaviour teleological, which is also what makes behavioural error intelligible.
+
+Beyond metabolism, the authors locate a distinct level of identity in the self-maintaining web of sensorimotor schemes or habits. A single habit is self-reinforcing, like a riverbed carved by the water it channels; but only a network of interdependent schemes forms a behavioural identity whose viability conditions ground a properly sensorimotor normativity, parallel to and supported by the biological one.
+
+#### Goals as higher-order constraints
+
+The first move is to distinguish the modal profile of teleological explanation from that of mechanism. In a mechanism, holding the mechanism fixed and varying the initial conditions changes the outcome.
+
+> “In a teleological explanation, the dependence is inverted: holding the goal constant and varying the initial or background conditions produces a systematic change in the means (sequence of intervening processes) deployed to achieve it.”
+> — Barandiaran & Rama 2026, p. 9
+
+Attractors in dynamical systems capture part of this: a system pulled by a topology of constraints rather than pushed by a trigger. The authors develop the image of a ball on an elastic blanket that deforms as the ball moves, so the attractor does not pre-exist the movement. But a raw attractor cannot fail (whatever state is reached would count as the goal), and goals are satisfied and give way to new ones. Goals are therefore higher-order constraints on sensorimotor dynamics: they fix, for a certain unfolding, the stability conditions towards which trajectories are robust against perturbation.
+
+> “The ‘teleology’ of action is more akin to an attractor dynamically emerging from an evolving landscape of constraints than an externally pre-set causal endpoint.”
+> — p. 11
+
+A goal is not a node of the sensorimotor network either. Reaching and pulling a handle may satisfy the goal of opening a cabinet without being the goal: “A goal is the field of tensions that orients and shapes the enactment of schemes” (p. 12).
+
+#### A nested heterarchy of goals
+
+Two meshed structures must be told apart (Figure 1 above): the transition network of sensorimotor schemes, and a heterarchy of goals stacked from the global self-maintenance of the sensorimotor organization at the top to raw coordinations at the bottom. Each goal at level n is a means for a goal at level n + 1 and is fulfilled by means at level n − 1. Branches can be disjunctive (alternative ways to the same goal) or conjunctive (several goals needed together). The paper’s running example, wanting ginger ale in one’s favourite highball glass at a party, traces how failures at one level push the agent to alternatives at the next (Figure 2 above).
+
+> “Goal-directedness implies the capacity to navigate this hierarchy, i.e. a way of using alternative means to achieve different goals at different levels.”
+> — p. 15
+
+#### Minimal requirements for sensorimotor teleology
+
+The core contribution is a scheme of requirements (Figure 3 above). A behaviour is teleological only if a sensorimotor strategy, coordinated with a node of the goal heterarchy, unfolds through: (1) *initiation* that individuates the behaviour as goal-directed (finding a 50-euro note on a walk does not make the walk directed at it); (2) *modulatory execution*, either compensating for perturbations or switching to an alternative strategy when obstacles appear (the authors rename the classical “persistence” and “plasticity”); and (3) *termination*, in which success is acknowledged and the agent moves on, or failure leads to goal-sensitive persistence (iterative repetition, adjustment or a surrogate strategy) or to abandonment, an active suspension of the goal that leaves traces such as frustration or relief and moves the agent to another branch. Blind, loopy repetition after failure is a sign that the behaviour was not goal-directed.
+
+> “It is the tension that coordinates all potential developments of the interaction process, from initiation to execution to termination, what constitutes the teleological nature of sensorimotor goal-directedness.”
+> — p. 17
+
+The whole arc must be dynamically presupposed at every moment of execution. Behaviourists may call this a disposition, cognitivists a representation of counterfactual states, enactivists a virtuality; the requirements are meant to hold under each reading. Because the heterarchy is recursive, the same manoeuvre can be described as compensation, adjustment or surrogate depending on the level from which it is seen.
+
+> “What marks behaviour as teleological, then, is not the triumphant gulp of ginger ale (which might never come) but the self-organising network of dispositions that actively sustains that tension open until switching to a new one.”
+> — p. 21
+
+#### Where error lives
+
+Error is what makes behaviour teleo-logical: a perceivable and actionable distance between current state and goal conditions to which behaviour stays sensitive from start to end. Its normative force comes not from evolutionary history but from dynamic presuppositions among the schemes that compose a coordination: bending towards the fridge presupposes the leg holding one’s weight, the open hand presupposes the grasp of the handle. “Errors involve an incoordination between schemes” (p. 22), and what makes a pattern an incoordination rather than just another coordination is the goal that specifies what the schemes ought to achieve. Mismatches can then scale up across branches and levels, up to the identity of the agent.
+
+#### Case study: the A-not-B error
+
+In Piaget’s classic task, infants of 8 to 12 months who have found a toy several times at location A keep reaching for A after watching it hidden at B. The authors show that the infants meet every requirement: they initiate a search, compensate when the box is moved while they crawl, show violation-of-expectation responses when they fail, persist over an “error run” of several trials, adjust and eventually search at B, sometimes switch to B directly, and sometimes abandon the task. Following the dynamicist reading of Thelen and Smith, the error is located as an incoordination inside the goal heterarchy (Figure 4 above): a field towards A built by motor memory from the previous trials is in tension with a field towards B held by the short-term memory of the hiding, so that looking at B and crawling to A come apart. A raw habit, whose goal is to repeat itself, collides with the more articulated goal of reaching the toy.
+
+#### Teleology, intention and the organismic route
+
+The discussion separates designed goal-directedness in artefacts from intrinsic teleology, and both from intentional agency.
+
+> “While teleological behaviour involves navigating the existing normative field according to the system’s goals, intentional agency emerges when the agent gains the capacity to actively modulate this normative landscape itself.”
+> — p. 28
+
+Infants making the A-not-B error behave teleologically but lack, in that context, full intentional control. The authors acknowledge that real action is multiple constraint satisfaction rather than a single hierarchical branch, propose that interaction-dominant 1/f (pink) noise should be a signature of genuinely teleological behaviour, and sketch how proscriptive norms (repellors), effectiveness, grace, style or ritual fidelity could fit the framework. Their four contributions: goals as higher-order constraints modulating transient attractors; goals nested in a meshed heterarchy; teleology as the tension coordinating initiation, execution and termination; and error as incoordination that fails the dynamic presuppositions on which goals, and ultimately the self-maintenance of sensorimotor organization, depend.
 
 ### Talks and video
 
@@ -192,6 +346,16 @@ Barandiaran, X. E., & Rama, T. (2026). Sensorimotor teleology and goal-directedn
 ### Abstract
 
 The notion of malfunction is critical to biological explanation. It provides a test bed for the normative character of functional attribution. Theories of biological functioning must permit traits to operate but, at the same time, be judged as malfunctioning (in some naturalized, nonarbitrary sense). Whereas malfunctioning has attracted the most attention and discussion in evolutionary etiological approaches, in systemic and organizational theories it has been less discussed. The most influential of the organizational approaches (by Saborido, Moreno, and Mossio) takes a dual-order approach to malfunctions, as a set of functions that fit first-order constitutive norms but fail to obey second-order regulatory ones. We argue that this conception is unnecessarily complicated (malfunctions do not need to arise as a result of two conflicting orders of norms) and too narrow (it excludes canonical cases of malfunctioning). We provide an alternative organizational account grounded on viability theory. The dynamics of the traits that constitute an organism define the normative field of its viability space: sugar must be replaced at a certain rate, blood must be pumped at a certain pace, and so on. A trait operates normatively when its effects on the viability space correlate positively with the normative field. Three senses of dysfunctionality might be distinguished: subfunctional operations are those that positively correlate with the normative field but quantitatively fail to match the required speed; malfunctional operations are those that do not positively correlate with the normative field; and nonfunctional traits either don’t operate at all or operate with null effect on the normative field.
+
+### Figures and tables
+
+![Diagram of a minimal self-producing cell: metabolites A, B and C form a closed reaction cycle fed by food molecules F and releasing waste W, while producing membrane molecules M that enclose the cycle and regulate food inflow and waste outflow.](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual-fig1.png)
+
+Figure 1. Minimal functional diagram of a self-producing and self-maintaining system composed of metabolites A, B and C, organized in a self-producing loop fed by food molecules F and generating a waste product W, while producing a membrane molecule M that encapsulates the whole system and constrains food inflow and waste outflow. (p. 54)
+
+![Four panels plotting internal metabolite concentration [A] against food concentration [F]. (a) “Life, death and equilibria”: a stable viable branch, an unstable dashed branch and the stable death state at [A] = 0, with vertical arrows showing tendencies. (b) The state space divided into a precarious region, a viable region, a normative boundary and a terminal irreversible region. (c) The normative field: horizontal arrows in the precarious region showing the increase of [F] needed to avoid death. (d) Four trajectories labelled functioning, malfunctioning, non-functioning and sub-functioning.](https://publications.barandiaran.net/html/2026-organizational-accounts-of-malfunction-the-dual-fig2.png)
+
+Figure 2. Bifurcation diagram of a system with the incoming food concentration [F] on the x-axis and the internal metabolite concentration [A] on the y-axis. (a) The tendency of the system to two stable equilibria, death at [A] = 0 and the viable state, separated by an unstable equilibrium (dashed). (b) Partition of the state space into Viable, Precarious and Terminal regions. (c) The normative field: the positive change of [F] necessary at each point of the precarious region to avoid death. (d) Four types of trajectory: functioning (positively correlated with the normative field), malfunctioning (not correlated, eventually leading to death), non-functioning (death by inactivity) and sub-functioning (positively correlated but failing to save the organism). (p. 60)
 
 ### Extended summary
 
@@ -265,11 +429,60 @@ Barandiaran, X. E. (2026). Organizational Accounts of Malfunction: The Dual-Orde
 - **DOI:** [10.1007/s13164-026-00805-3](https://doi.org/10.1007/s13164-026-00805-3)
 - **Keywords:** Normativity, Rule-following, Social norms, Sensorimotor norms, Normative cognition, Normative behavior, Practical skill
 - **Landing page:** https://publications.barandiaran.net/p/2026-sensorimotor-norms-and-social-norms-a/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-norms-and-social-norms-a.pdf)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-sensorimotor-norms-and-social-norms-a.pdf) · [HTML](https://publications.barandiaran.net/html/2026-sensorimotor-norms-and-social-norms-a.html)
 
 ### Abstract
 
 The performance of complex motor and craft skills is a norm-governed process, reliant on an agent’s sensitivity to standards of correct and incorrect performance. Whilst norm-governed practical skills tend to be understood in terms of social norms, this paper proposes an alternative, pluralistic perspective, which recognises socially underdetermined normative dimensions in practical skills. Specifically, drawing on the enactive approach, we argue that sensorimotor norms, understood as situated patterns of sensorimotor organisation, constitute skill-guiding normative standards which are not fully captured by social rules and expectations. We demonstrate the value of this pluralistic perspective for the explanation of skill-related norms by showing how it delivers a better interpretation of a recent proposal about the skill-based evolution of social norms, namely Jonathan Birch’s ‘skill hypothesis’. Building on this discussion, we then elaborate on the explanatory benefits of our proposal for making sense of cases of norm change and innovation in the context of practical skills and highlight its potential to address challenges connected to the origins and development of social norms. We conclude that a pluralistic perspective which takes account of both sensorimotor and social norms is better suited to explain essential features of norm-governed motor and craft skills than a view which limits itself to the consideration of social norms.
+
+### Extended summary
+
+Extended summary of the article’s argument and its own contributions. The quotations, verbatim from the open-access article, are its key definitions and claims, ready to copy and cite as Prokop & Barandiaran (2026). The article has no printed page numbers yet; pages refer to its PDF.
+
+#### The question: are skill norms only social?
+
+Mountain biking, high jumping or toolmaking are norm-governed: a performance can be done well or badly. The dominant view in psychology, anthropology and philosophy, which the authors call “the standard view”, explains these standards exclusively as social norms. The article defends a pluralist alternative: practical skills answer to several kinds of standards, and some of them, sensorimotor norms, are not fully captured by social rules and expectations.
+
+#### Authority and compliance
+
+Following Haugeland, the article separates two questions any norm raises: how people come to comply with it, and where its authority, its claim on compliance, comes from. Psychological accounts of norm learning usually answer the first and leave the second open, and norms with different sources of authority (a recipe, a traffic law) may rely on the same mechanisms of compliance. For social norms, the working definition comes from Westra and Andrews’ “normative regularities”: patterns of behavioural conformity whose authority derives at least partly from a community and whose compliance is maintained at least partly by social interaction.
+
+#### The Fosbury Flop and the normativity of technique
+
+In 1968 Dick Fosbury won the Olympic high jump with a backwards technique that broke with the prevailing straddle, and it was at once clear that he was doing something right. Social norms cannot fully explain that rightness: convention said his jump was wrong, and the rules only say that the highest clearance wins, which does not explain why this technique clears higher. Drawing on Di Paolo, Buhrmann and Barandiaran’s account of sensorimotor coordinations, schemes and networks, the authors define techniques as specific spatiotemporal organisations of sensorimotor schemes.
+
+> “In short, techniques are context-sensitive strategies for performing a goal-oriented activity, characterised by ‘behavioural signatures’ or spatiotemporal profiles of sensorimotor organisation.”
+> — Prokop & Barandiaran 2026, p. 8
+
+Techniques are embodied and embedded: the Flop may not be best for every jumper, depending on strength and build. That situatedness does not undermine their authority; it specifies it.
+
+> “In summary, we can characterise sensorimotor norms as standards of assessment of behaviour which apply in the context of goal-directed activities performed in specific situations, which include aspects of an agent’s body and environment.”
+> — p. 9
+
+> “Sensorimotor normativity derives from fundamentally embodied and sensorimotor organizational constraints on individual behaviour, which exert their action-guiding force independently of how other individuals or a group of agents behave.”
+> — p. 9
+
+#### Rereading Birch’s skill hypothesis
+
+Jonathan Birch’s skill hypothesis holds that complex motor and craft skills are guided by internally represented norms of correct performance, and that this capacity evolved to standardise, learn and teach toolmaking. Birch locates these norms in well-calibrated cognitive-control models coupled with affect, so that deviations feel wrong. The authors argue that such models are normatively silent: they explain how an agent follows a standard, not what makes it the right one, that is, compliance rather than authority. Birch’s own examples, which depend on terrain, equipment, body and technique, already point to standards that are not socially maintained, whereas his toolmaking story treats “technical norms” as purely social, “our ways” of doing things.
+
+Two readings follow: a standard one, in which skill norms are only social, and a pluralistic one, in which some are not fully socially constituted. The pluralistic reading is more consistent. When Kath rides a hard section smoothly and Wayne has to get off his bike, both “complete the section”, yet one is clearly doing it better; sensorimotor norms say what “instrumentally effective” means. They also explain Westra and Andrews’ observation that the normativity of craft is transparent, embodied and concrete.
+
+#### Objections, innovation and norm change
+
+Social norms are often a condition of intelligibility (high jumping is defined by its rules), but they are not sufficient to explain why a technique is correct. Animal skills such as a falcon’s stoop show norm-governed performance with little social input, and it would be ad hoc to deny such standards a role once human skills are socially scaffolded. Pluralism pays off in explaining how norms emerge and change. A handaxe too long to hold is wrong first because of hand size and grip, and community-wide standards can emerge from such shared bodily constraints. Fosbury’s innovation is best explained as a tension between norms with different sources of authority: the sensorimotor norm in his technique against the social norm of prevailing convention.
+
+> “In our view, this is because socio-normative standards involved in motor and craft skills underdetermine the space of possible ways of meeting them (since they tend towards behavioural conformity and coordination at the expense of individual differences).”
+> — p. 18
+
+#### Prospects and conclusion
+
+Sensorimotor norms could help with the circularity problem in accounts of how social norms originate and are learned, since some learning norms must be non-social, and with a finer-grained link between biological and social norms than evolutionary function provides. They could also ground the instrumental-rationality norms that developmental psychology often takes for granted.
+
+> “In summary, to advocate a pluralistic perspective is not to say that the predominant focus on social norms is, strictly speaking, false or unjustified in the context of motor and craft skills.”
+> — p. 20
+
+It is rather to recognise that a wider view, attentive to several kinds of norms, explains phenomena that the focus on social norms presupposes but does not account for.
 
 ### Cite
 
@@ -291,6 +504,60 @@ Prokop, M., & Barandiaran, X. E. (2026). Sensorimotor Norms and Social Norms: A 
 ### Abstract
 
 This volume, edited by Xabier E. Barandiaran and Arantza Etxeberria, is the integrated result of the research project Outonomy. It gathers a cross-disciplinary exploration of autonomy that moves beyond the classic, self-sufficient, abstract, rational and detached model of the individual inherited from modernity. Instead, it develops the concept of outonomy to capture how autonomy is constituted through relations: with environments, other agents, technologies, institutions, and social-ecological systems. The opening chapter outlines four key properties that articulate this shift (interactivity, collectivity, extensionality and environmentality) along two fundamental dimensions (integration and sustainability), reframing autonomy as something that emerges across scales of interaction and dependence rather than something sealed within an isolated individual. The volume is organized into four parts: Theoretical Insights (the conceptual stakes of outonomy, control and organization in biological systems); The Fabric of Life (environments and asymmetries, the origins of life, reproduction, menstrual health); The Psychic Self and Its Environment (psychiatry, salutogenesis, pain); and Technology, Ecology & Politics (technocomplexity, the limits of autonomy in social-ecological systems, subjects-in-common, mindshaping and adaptive preferences).
+
+### Extended summary
+
+Extended summary of the volume: its framing concept and the contribution of each of its fourteen chapters. The quotations are verbatim from the open-access book, with its page numbers; cite the volume as Barandiaran & Etxeberria (Eds.) (2026).
+
+#### The project
+
+The volume gathers the results of the research projects Outonomy and Outagencies to rethink autonomy, the capacity of a system to govern itself by its own norms, beyond the self-sufficient, internalist and abstract individual inherited from modernity. Contributions span the philosophy of biology and origins of life, enactive philosophy of mind, philosophy of medicine, technology, ecology and politics. The authors reviewed each other’s chapters alongside external reviewers.
+
+> “We propose that autonomous systems are better understood as emerging-from and depending-on different scales of interactivity, collectivity, extensionality, environmentality, and through the lenses of integrativity and sustainability. This updated approach we call Outonomy.”
+> — Barandiaran & Etxeberria 2026, p. 3
+
+#### Part I. Theoretical insights
+
+**1. Outonomy, the very idea** (Barandiaran & Etxeberria) diagnoses the crisis of the modern individual of autonomy and introduces outonomy through six properties: interactivity, collectivity, extensionality and environmentality, which expand autonomy beyond the individual, and integration and sustainability, which reshape its self and its norms.
+
+**2. Intrinsic purposiveness and autonomy in interaction** (Virenque) asks how autonomy theory can account for purposive behaviours that do not serve survival, or run against it, such as play or smoking, and weighs three answers: underlying biological needs, a sensorimotor level of organization, and a social level of closure.
+
+**3. Autonomy and heterarchy** (Bich & Bechtel) shows that biological control mechanisms are organized heterarchically rather than as a pyramid, using glucose regulation in mammals as exemplar.
+
+#### Part II. The fabric of life
+
+**4. Environment(s), autonomy and (a)symmetries** (Etxeberria) argues that the environment is co-constitutive and relational, through epigenetic, exposomic and interorganismal dynamics, and that both views of environment, as surroundings and as entanglements, are needed for outonomy.
+
+**5. Outonomy at the origins of life** (Ruiz-Mirazo, Moreno & Shirt-Ediss) shows that even the first cells depended on ecological relations and on reproduction within open-ended evolution, so that biology requires a deep, if asymmetric, interweaving of individual and collective dynamics from abiogenesis on.
+
+**6. Biological autonomy and reproduction** (Cortés-García) extends self-reproduction to interorganismal and ecological relations, as sexual reproduction and symbiotic dependencies require.
+
+**7. Autonomy and alienation in menstrual health** (Martínez-Quintero & Rodríguez Muguruza) reframes menstrual agency as relational and embodied, against its reduction to reproductive function, and calls for structural changes that let menstruators reclaim it.
+
+#### Part III. The psychic self and its environment
+
+**8. Process and relational ontology in enactive psychiatry** (García) presents mental disorders as developmental sensorimotor trajectories shaped by embodied and social interaction rather than as isolated brain disorders.
+
+**9. Salutogenesis, adaptivity and the continuum of health** (Menatti) situates salutogenesis within biological autonomy and adaptivity, highlighting “salutogenic environments” that support individual and collective capacities to change ourselves and our surroundings.
+
+**10. Pain beyond nociception** (Monterde-Fuertes) distinguishes pain, a context-sensitive phenomenon that protects autonomy and anticipates threats, from nociception, a mechanistic process that triggers protective reflexes.
+
+#### Part IV. Technology, ecology and politics
+
+**11. Autonomy and technology** (Calleja-López, Pérez-Verdugo & Barandiaran) moves from technoinstrumentalism through technoautonomism to technocomplexity, and argues for a recursive technopolitical autonomy.
+
+**12. Autonomy and its limits in social-ecological systems** (Cabello, Merlo, Mancilla, Siqueiros & Barandiaran) brings outonomy to social-ecological systems and to Gaia, where the modern ideal of a self-sufficient individual finds its only satisfying member in the Earth system itself.
+
+**13. From self-sufficient individuals to subjects-in-common** (Urdangarin & Umerez) proposes autonomy as a situated, plural capacity for self-governance developed within, through and against the social relations that make and dispossess subjects.
+
+**14. Mindshaping and adaptive preferences** (Maiese) treats adaptive preferences, through which agents take part in their own oppression, as rigid habit bundles produced by covert social influence that signal a localized autonomy deficit.
+
+#### What holds it together
+
+> “Sustainability: The normative matrix that characterizes autonomous systems incorporates the care for the sustainability of what is beyond the individual.”
+> — p. 8
+
+Across scales, from prebiotic chemistry to the planet, the chapters treat vulnerability and interdependence not as limits imposed on autonomy from outside, but as conditions of its constitution that call for care.
 
 ### About the book
 
@@ -362,358 +629,53 @@ Barandiaran, X. E., & Etxeberria, A. (Eds.) (2026). *Outonomy: Fleshing out the 
 - **DOI:** [10.1007/978-3-032-05501-9_1](https://doi.org/10.1007/978-3-032-05501-9_1)
 - **Keywords:** Autonomy, Outonomy, Individuality, Interaction, Integration, Sustainability, Collectivity, Environmentality
 - **Landing page:** https://publications.barandiaran.net/p/2026-outonomy-the-very-idea/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf)
+- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-outonomy-the-very-idea.pdf) · [HTML](https://publications.barandiaran.net/html/2026-outonomy-the-very-idea.html)
 
 ### Abstract
 
 The concept of autonomy, as the capacity of a system to govern itself according to its own normativity, is central to modernity. Its theoretical significance spans across various scientific and philosophical fields. Traditionally, however, autonomy has been conceived as arising within the boundaries attributed to the individual in an abstract, internalist and self-sufficient manner. During the last decades, this conception has been challenged at different scales and requires a revision that crosses the boundaries of the individual and takes into account the material embeddedness, open interactivity, and deep interdependency of natural and social phenomena. We propose that autonomous systems are better understood as emerging-from and depending-on different scales of interactivity, collectivity, extensionality, environmentality, and through the lenses of integrativity and sustainability. This updated approach we call Outonomy.
 
+### Extended summary
+
+Extended summary of the chapter that introduces the concept of outonomy and opens the volume. The quotations, verbatim from the open-access chapter with its page numbers, are its key definitions, ready to copy and cite as Barandiaran & Etxeberria (2026).
+
+#### A modern concept in crisis
+
+Autonomy, the capacity of a system to operate according to its own norms, runs through biology (the defining character of life, function, teleology, agency, health), metaphysics (action, free will, emergence), ethics (freedom and responsibility) and political theory (the subject, emancipation, democratic self-institution). These uses circulate and cross-pollinate, but many still gravitate around a cluster of properties inherited from modernity: an individual conceived as self-sufficient, internalist and abstract. That picture is now under pressure from several directions: symbionts and holobionts unsettle the boundaries of the organism; embodied and extended approaches spread cognition beyond the skull; feminist philosophers recast autonomy as constituted by social relations; and the environment is no longer a passive backdrop.
+
+The threats are practical as well as conceptual: technologies and capital that escape democratic control, epitomised by artificial intelligence, and the “intrusion of Gaia”, which destabilises the material conditions of human societies.
+
+> “It might be tempting to put into question the very concept of autonomy altogether.”
+> — Barandiaran & Etxeberria 2026, p. 5
+
+The authors choose renewal instead. Organicist, organizational and enactive theories, heirs to a line running from Aristotle, Spinoza and Kant through Bernard, Cannon and Goldstein to cybernetics, autopoiesis and Margulis’s symbiogenesis, already conceive autonomy as a dynamic, relational process sustained through interaction with the environment.
+
+#### Outonomy and its six properties
+
+> “Departing from the legacy of modern individualistic views of autonomy, we introduce and elaborate an renewed approach by the term Outonomy, after the language game of ‘out’, to break the self-referential appeal of the ‘autos’ (self).”
+> — p. 6
+
+Four properties expand autonomy beyond the individual towards its environment:
+
+**Interactivity.** Exchanges across membrane, skin, skull or border are not mere resource intake but forms of constitution; breathing and touching are ways in which the individual’s autonomy is made.
+
+**Collectivity.** Every autonomy is both enabled and limited by interactions with other agents, from the origins of life and reproduction to the relational, interdependent autonomy of moral and political subjects.
+
+**Extensionality.** Autonomous systems extend into sedimented structures they build, from biofilms, nests and stigmergic structures to technologies and institutions, which can in turn become so autonomous that they hinder their makers.
+
+**Environmentality.** Every autonomous system depends on a wider environment that actively sustains it and is largely constructed by interdependent autonomous systems, which challenges anthropocentric models of governance.
+
+Two further properties reshape the self (*autos*) and the norm (*nomos*) across these four scales:
+
+**Integration.** The type and degree of integration of heterogeneous, interdependent processes can serve as the criterion of a system’s identity, perhaps complementing or replacing closure, and allowing autonomy to be a matter of degree.
+
+> “Sustainability: The normative matrix that characterizes autonomous systems incorporates the care for the sustainability of what is beyond the individual.”
+> — p. 8
+
+Care, in Puig de la Bellacasa’s sense of the practices that sustain bodies, communities and environments, enters the definition of autonomy itself, and with it the precariousness of the relational scales that support and implicate individuals. Each property is linked to chapters of the volume, from prebiotic chemistry and reproduction to menstrual health, psychiatry, technology, social-ecological systems and oppression.
+
 ### Cite
 
 Barandiaran, X. E., & Etxeberria, A. (2026). Outonomy, the Very Idea. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 3-12). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_1
-
----
-
-## Autonomy and Its Limits in Social-Ecological Systems
-
-- **Authors:** Violeta Cabello, Alejandro Merlo, María Mancilla, Jesús M. Siqueiros, Xabier E. Barandiaran
-- **Year:** 2026
-- **Type:** Book Chapter
-- **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 121-130
-- **Publisher:** Springer Nature Switzerland, Cham
-- **DOI:** [10.1007/978-3-032-05501-9_12](https://doi.org/10.1007/978-3-032-05501-9_12)
-- **Keywords:** Social-ecological systems, Earth limits, Gaia, Social-ecological outonomy
-- **Landing page:** https://publications.barandiaran.net/p/2026-autonomy-and-its-limits-in-social/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-its-limits-in-social.pdf)
-
-### Abstract
-
-Traditionally, autonomy has been perceived through the lens of individualism and internalism, a view increasingly challenged by contemporary philosophical approaches, as well as by the context of global sustainability. Environmental challenges underline the need to shift from Earth-imposed limits to social-ecological limitations to achieve autonomy, democracy, and sustainability. In the realm of sustainability sciences, the concept of social-ecological systems has been developed to explore the interdependencies between humans and their environments. Despite the significance of autonomy in discussions around sustainability, its exploration within this field remains limited. This chapter aims to discuss the potential contribution of the concept of outonomy for social-ecological systems and the planetary scale and, conversely, to open up the concept of autonomy to planetary-ecological dependencies.
-
-### Cite
-
-Cabello, V., Merlo, A., Mancilla, M., Siqueiros, J. M., & Barandiaran, X. E. (2026). Autonomy and Its Limits in Social-Ecological Systems. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 121-130). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_12
-
----
-
-## Autonomy and Technology: From Instrumentalism to Technocomplexity
-
-- **Authors:** Antonio Calleja-López, Marta Pérez-Verdugo, Xabier E. Barandiaran
-- **Year:** 2026
-- **Type:** Book Chapter
-- **Published in:** Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual, 111-120
-- **Publisher:** Springer Nature Switzerland, Cham
-- **DOI:** [10.1007/978-3-032-05501-9_11](https://doi.org/10.1007/978-3-032-05501-9_11)
-- **Keywords:** Instrumentalism, Autonomy of technology, Technopolitical autonomy, Technocomplexity
-- **Landing page:** https://publications.barandiaran.net/p/2026-autonomy-and-technology-from-instrumentalism-to/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-autonomy-and-technology-from-instrumentalism-to.pdf)
-
-### Abstract
-
-In this chapter, we briefly present different visions of the relationships between technology and autonomy. We accomplish this by a historical and (partly) dialectical exploration of three positions. We start with the modern thesis by which autonomous humans instrumentalize tools and techniques for their own benefit and self-determination. Next, we address the antithesis: the notion that technological systems have become autonomous, subordinating people to their own self-maintenance. Finally, we explore a synthetic position, which underlines that the only space for autonomy in a technologically mediated world is a technopolitical autonomy that takes the individual beyond itself, back to the ontotechnical constitution of its being, and forward into a personal and collective, ethical and political, participation in its becoming.
-
-### Cite
-
-Calleja-López, A., Pérez-Verdugo, M., & Barandiaran, X. E. (2026). Autonomy and Technology: From Instrumentalism to Technocomplexity. In X. E. Barandiaran, & A. Etxeberria (Eds.), *Outonomy: Fleshing out the Concept of Autonomy Beyond the Individual* (pp. 111-120). Springer Nature Switzerland. https://doi.org/10.1007/978-3-032-05501-9_11
-
----
-
-## Socialecological affective arrangements: mapping with a small sea of many seas
-
-- **Authors:** Violeta Cabello, Xabier Barandiaran, Blanca Gonzalez-Mon, Juan Manuel Zaragoza, Jesús Mario Siqueiros, Marcela Brugnach
-- **Year:** 2026
-- **Type:** Preprint
-- **URL:** https://philsci-archive.pitt.edu/id/eprint/31699/
-- **Keywords:** Affective arrangements, Emotions, Affective knowing, Socialecological systems, Mixed methods, Eutrophication, Mar Menor
-- **Highlighted:** yes (one of the author’s featured publications)
-- **Landing page:** https://publications.barandiaran.net/p/2026-socialecological-affective-arrangements-mapping-with-a/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2026-socialecological-affective-arrangements-mapping-with-a.pdf)
-
-### Abstract
-
-Environmental degradation engenders deep affective experiences that shape how people explain its causes and respond to it, yet socialecological research lacks tools to analyse these affective relations alongside factual accounts. This article proposes the concept of socialecological affective arrangement (SEAA), a historically and geographically situated formation of entities and practices that affect, and are affected by, one another, together with a method to map it: the mapparatus. The mapparatus codes interview narratives into networks whose nodes are narrators, entities (from nitrogen and algae to laws) and practices, and whose links are affects and emotions. It distinguishes egoaffective relations, through which narrators are themselves affected, from alteraffective relations, through which they explain what affects others, and combines network analysis with close qualitative reading. The method is explored through eight interviews with farmers, biologists, a fisher and a researcher concerned with the eutrophication of the Mar Menor, a Spanish coastal lagoon and the first ecosystem in Europe granted legal personhood. Participants are divided yet connected. Farmers cohere around how new regulations and public blame affect them; non-farmers cohere in signalling agriculture as a direct cause of eutrophication. Shared attachments to the lagoon, such as bathing and sailing with family, a common frustration with its governance and a participant experiencing inner affective contradictions about the lagoon connect both groups. Mapping SEAAs foregrounds affective experience as a crucial source of socialecological information and helps explain why people know-feel different worlds in contested environmental problems, offering a tool for affective knowing in sustainability research.
-
-### Cite
-
-Cabello, V., Barandiaran, X., Gonzalez-Mon, B., Zaragoza, J. M., Siqueiros, J. M., & Brugnach, M. (2026). *Socialecological affective arrangements: mapping with a small sea of many seas* [Preprint]. https://philsci-archive.pitt.edu/id/eprint/31699/
-
----
-
-## The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement
-
-- **Authors:** Marta Pérez-Verdugo, Xabier E. Barandiaran
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** Topoi
-- **DOI:** [10.1007/s11245-025-10259-4](https://doi.org/10.1007/s11245-025-10259-4)
-- **Keywords:** Technology, Normativity, Sensorimotor scheme, Radical embodiment, Enactivism, Affordances
-- **Landing page:** https://publications.barandiaran.net/p/2025-the-equilibration-of-technical-objects-uncovering/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-equilibration-of-technical-objects-uncovering.pdf)
-
-### Abstract
-
-In this paper we argue that radically embodied approaches to cognition can be expanded to show that: (a) our sensorimotor engagements with technical objects can be normatively shaped in a direct manner (i.e. not necessarily involving symbolic processes), and that (b) this normativity is not only anchored in the agent but also partially supported by technical objects themselves. We depart from the enactive reinterpretation of Piagetian sensorimotor schemes and his theory of equilibration to establish how both agent-sided and environment-sided support structures (including artefacts) contribute to the autonomous self-maintenance of sensorimotor networks. We will then introduce technical behaviour as a regulatory transformation of the environment enacted to equilibrate certain sensorimotor structures. We will defend that technical objects, as products of technical behaviour, sediment these normative constraints in their material structure. Then, through the dynamics of assimilation and accommodation, we schematize how different scenarios give rise to canonical or alternative uses in the encounter of agents with artefacts. Finally, we will offer a complexification of the normative entanglement of objects and agents by introducing the sociohistorical notion of activity as developed within Activity Theory approaches as collectively articulating individual actions. Based on all of this, we will have offered a picture of technical objects as also radically embodying normative layers, without submitting to an overly-deterministic picture of artefacts as rigidly prescribing behaviour, or to the purely symbolic or culturalist interpretation of them.
-
-### Cite
-
-Pérez-Verdugo, M., & Barandiaran, X. E. (2025). The Equilibration of Technical Objects: Uncovering Normative Layers of Sensorimotor Engagement. *Topoi*. https://doi.org/10.1007/s11245-025-10259-4
-
----
-
-## Transforming agency: On the mode of existence of large language models
-
-- **Authors:** Xabier E. Barandiaran, Lola S. Almendros
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** Phenomenology and the Cognitive Sciences
-- **DOI:** [10.1007/s11097-025-10094-3](https://doi.org/10.1007/s11097-025-10094-3)
-- **Keywords:** Transformers, Large language models, Agency, Autonomy, Interlocutor automata, Human machine interaction
-- **Highlighted:** yes (one of the author’s featured publications)
-- **Landing page:** https://publications.barandiaran.net/p/2025-transforming-agency-on-the-mode-of/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-transforming-agency-on-the-mode-of.pdf)
-
-### Abstract
-
-This paper investigates the ontological characterization of Large Language Models (LLMs) like ChatGPT. Between inflationary and deflationary accounts, we pay special attention to their status as agents. This requires explaining in detail the architecture, processing, and training procedures that enable LLMs to display their capacities, and the extensions used to turn LLMs into agent-like systems. After a systematic analysis we conclude that a LLM fails to meet necessary and sufficient conditions for autonomous agency in the light of embodied theories of mind: the individuality condition (it is not the product of its own activity, it is not even directly affected by it), the normativity condition (it does not generate its own norms or goals), and, partially the interactional asymmetry condition (it is not the origin and sustained source of its interaction with the environment). If not agents, then… What are LLMs? We argue that ChatGPT should be characterized as an interlocutor or linguistic automaton, a library-that-talks, devoid of (autonomous) agency, but capable to engage performatively on non-purposeful yet purpose-structured and purpose-bounded tasks. When interacting with humans, a “ghostly” component of the human-machine interaction makes it possible to enact genuine conversational experiences with LLMs. Despite their lack of sensorimotor and biological embodiment, LLMs textual embodiment (the training corpus), digital extended interface embodiments, and resource-hungry computational embodiment, significantly transform existing forms of machine automatism and human agency. Beyond assisted and extended agency, the LLM-human coupling can produce midtended forms of agency, closer to the production of intentional agency than to the extended instrumentality of any previous technologies.
-
-### Talks and video
-
-- [Transformar la Humanidad: El modo de existencia de la IA generativa en la sociedad](https://www.youtube.com/watch?v=PczZ4_L-cQ0) — 2024-12-16 · ES
-- [Transforming Agency: LLMs in a human world](https://youtu.be/i_0fmzIBsyU?si=q6uvjEXogKcXhnTT&t=169) — 2025-11-16
-- [Transforming agency through generative midtended cognition. Digital thinging with thinging things](https://sussex.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f6d678b6-14d1-47e0-a708-b42c0122f316) — 2026-04-14 · University of Sussex
-
-### Cite
-
-Barandiaran, X. E., & Almendros, L. S. (2025). Transforming agency: On the mode of existence of large language models. *Phenomenology and the Cognitive Sciences*. https://doi.org/10.1007/s11097-025-10094-3
-
----
-
-## Attention is all they need: cognitive science and the (techno)political economy of attention in humans and machines
-
-- **Authors:** Pablo G. de la Torre, Marta Pérez-Verdugo, Xabier E. Barandiaran
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** AI & SOCIETY
-- **DOI:** [10.1007/s00146-025-02400-z](https://doi.org/10.1007/s00146-025-02400-z)
-- **Keywords:** Attention economy, Engagement, Habit, Attention, Digital platforms, Enactive cognitive science, Dividual
-- **Landing page:** https://publications.barandiaran.net/p/2025-attention-is-all-they-need-cognitive/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-attention-is-all-they-need-cognitive.pdf)
-
-### Abstract
-
-This paper critically analyses the “attention economy” within the framework of cognitive science and techno-political economics, as applied to both human and machine interactions. We explore how current business models, particularly in digital platform capitalism, harness user engagement by strategically shaping attentional patterns. These platforms utilize advanced AI and massive data analytics to enhance user engagement, creating a cycle of attention capture and data extraction. We review contemporary (neuro)cognitive theories of attention and platform engagement design techniques and criticize classical cognitivist and behaviourist theories for their inadequacies in addressing the potential harms of such engagement on user autonomy and wellbeing. 4E approaches to cognitive science, instead, emphasizing the embodied, extended, enactive, and ecological aspects of cognition, offer us an intrinsic normative standpoint and a more integrated understanding of how attentional patterns are actively constituted by adaptive digital environments. By examining the precarious nature of habit formation in digital contexts, we reveal the techno-economic underpinnings that threaten personal autonomy by disaggregating habits away from the individual, into an AI managed collection of behavioural patterns. Our current predicament suggests the necessity of a paradigm shift towards an ecology of attention. This shift aims to foster environments that respect and preserve human cognitive and social capacities, countering the exploitative tendencies of cognitive capitalism.
-
-### Cite
-
-de la Torre, P. G., Pérez-Verdugo, M., & Barandiaran, X. E. (2025). Attention is all they need: cognitive science and the (techno)political economy of attention in humans and machines. *AI & SOCIETY*. https://doi.org/10.1007/s00146-025-02400-z
-
----
-
-## Generative midtended cognition and Artificial Intelligence: thinging with thinging things
-
-- **Authors:** Xabier E. Barandiaran, Marta Pérez-Verdugo
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** Synthese, 205(4), 1-24
-- **Publisher:** Springer Netherlands
-- **DOI:** [10.1007/s11229-025-04961-4](https://doi.org/10.1007/s11229-025-04961-4)
-- **Keywords:** Extended cognition, Generative AI, Creativity, Authorship, Cyborg intentionality, Midtention
-- **Highlighted:** yes (one of the author’s featured publications)
-- **Landing page:** https://publications.barandiaran.net/p/2025-generative-midtended-cognition-and-artificial-intelligence/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-generative-midtended-cognition-and-artificial-intelligence.pdf)
-
-### Abstract
-
-This paper introduces the concept of “generative midtended cognition”, that explores the integration of generative AI technologies with human cognitive processes. The term “generative” reflects AI’s ability to iteratively produce structured outputs, while “midtended” captures the potential hybrid (human-AI) nature of the process. It stands between traditional conceptions of intended creation, understood as steered or directed from within, and extended processes that bring exo-biological processes into the creative process. We examine the working of current generative technologies (based on multimodal transformer architectures typical of large language models like ChatGPT) to explain how they can transform human cognitive agency beyond what the conceptual resources of standard theories of extended cognition can capture. We suggest that the type of cognitive activity typical of the coupling between a human and generative technologies is closer (but not equivalent) to social cognition than to classical extended cognitive paradigms. Yet, it deserves a specific treatment. We provide an explicit definition of generative midtended cognition in which we treat interventions by AI systems as constitutive of the agent’s intentional creative processes. Furthermore, we distinguish two dimensions of generative hybrid creativity: 1. Width: captures the sensitivity of the context of the generative process (from the single letter to the whole historical and surrounding data), 2. Depth: captures the granularity of iteration loops involved in the process. Generative midtended cognition stands in the middle depth between conversational forms of cognition in which complete utterances or creative units are exchanged, and micro-cognitive (e.g. neural) subpersonal processes. Finally, the paper discusses the potential risks and benefits of widespread generative AI adoption, including the challenges of authenticity, generative power asymmetry, and creative boost or atrophy.
-
-### Talks and video
-
-- [Generative midtended cognition and Artificial Intelligence](https://www.youtube.com/watch?v=PkcUrHLOuxk) — 2025-12-04
-- [Transforming agency through generative midtended cognition. Digital thinging with thinging things](https://sussex.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=f6d678b6-14d1-47e0-a708-b42c0122f316) — 2026-04-14 · University of Sussex
-
-### Cite
-
-Barandiaran, X. E., & Pérez-Verdugo, M. (2025). Generative midtended cognition and Artificial Intelligence: thinging with thinging things. *Synthese*, *205*(4), 1-24. https://doi.org/10.1007/s11229-025-04961-4
-
----
-
-## Varieties of normativity and mental health: an enactive approach
-
-- **Authors:** Enara García, Xabier E. Barandiaran
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** Synthese, 205(2), 1-29
-- **Publisher:** Springer Netherlands
-- **DOI:** [10.1007/s11229-024-04854-y](https://doi.org/10.1007/s11229-024-04854-y)
-- **Keywords:** Normativity, Autonomy, Mental health, Enactivism, Participatory sense-making
-- **Landing page:** https://publications.barandiaran.net/p/2025-varieties-of-normativity-and-mental-health/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-varieties-of-normativity-and-mental-health.pdf)
-
-### Abstract
-
-In recent years, (autonomy-centered) enactivism has been used to provide an integrative and relational account of mental conditions. A significant advancement lies in its naturalized and pluralistic treatment of normativity, which transcends traditional objectivist and normativist dichotomies. This article explores the varieties of normativity within this paradigm and their implications for understanding mental conditions. We address purported challenges associated with the integration of social normativity into the enactive naturalistic framework of cognition, particularly concerning mental conditions. Drawing upon the distinction between the constitution problem and the status problem, we conceptualize mental conditions as intersubjectively constituted with an intersubjectively negotiated status. Adopting a participatory sense-making perspective, we address three challenges posed by social movements: (1) Hermeneutical dilemmas related to the ontological openness of mental health categories. (2) The difficulties and urgency to mitigate epistemic injustices. (3) The complex attribution of (social) responsibility in psychological wellbeing. In conclusion, this perspective prompts a reevaluation of epistemological assumptions, advocating for a second-person and engaged perspective on mental conditions.
-
-### Cite
-
-García, E., & Barandiaran, X. E. (2025). Varieties of normativity and mental health: an enactive approach. *Synthese*, *205*(2), 1-29. https://doi.org/10.1007/s11229-024-04854-y
-
----
-
-## The Organismic Turn. Teleosemantics after 4E
-
-- **Authors:** Xabier E. Barandiaran, Tiago Rama
-- **Year:** 2025
-- **Type:** Book Chapter
-- **Published in:** Analytic Philosophy and 4E Cognition, 143-159
-- **Publisher:** Routledge
-- **URL:** https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama
-- **Keywords:** Organicism, 4E cognition, Autonomous systems, Sensorimotor organization, Normativity, Teleosemantics
-- **Landing page:** https://publications.barandiaran.net/p/2025-the-organismic-turn-teleosemantics-after-4e/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-the-organismic-turn-teleosemantics-after-4e.pdf)
-
-### Abstract
-
-This chapter calls for an “organismic” approach to teleosemantics, integrating insights from the 4E cognition paradigm (Embodied, Enactive, Extended, and Ecological) and deeply transforming one of the strongest naturalizing projects in analytic philosophy. Classical teleosemantics traditionally explains mental intentionality through evolutionary selection, positing that the function of cognitive states derive from historical adaptive advantages. However, this view faces challenges, including insufficient explanatory power regarding specific intentional properties and conflicts with contemporary biological theories that emphasize structural constraints and developmental processes over pure selection pressures. The proposed organismic turn shifts normativity from evolutionary history to current autonomous organization, particularly to sensorimotor dynamics in embodied organisms. Drawing on organizational biology and enactivism, we suggest that intentionality and normativity naturally emerge from the organization of a network of sensorimotor schemes. This perspective reframes intentional states as integral to the immediate, dynamic organization of an organism’s sensorimotor life, providing a grounding for cognitive normativity and teleology. Bringing together environmental (ecological) and agent-side (neurodynamic and musculoskeletal) support-structures for the enaction of sensorimotor schemes, makes possible to reconcile internalist theories of meaning (such as Conceptual Role Semantics and Semantic Networks) with teleosemantics. This connection provides a holistic, biologically plausible, foundation for the naturalization of meaning and intentionality in more traditional yet renewed analytic (and synthetic) terms.
-
-### Cite
-
-Barandiaran, X. E., & Rama, T. (2025). The Organismic Turn. Teleosemantics after 4E. In M. Heras-Escribano (Ed.), *Analytic Philosophy and 4E Cognition* (pp. 143-159). Routledge. https://www.taylorfrancis.com/chapters/oa-edit/10.4324/9781003649359-13/organismic-turn-teleosemantics-4e-xabier-barandiaran-tiago-rama
-
----
-
-## Emergence and Autonomous Agency
-
-- **Authors:** Xabier E. Barandiaran
-- **Year:** 2025
-- **Type:** Journal Article
-- **Published in:** RIEV, Revista Internacional de Estudios Vascos, 70(2)
-- **Publisher:** Eusko Ikaskuntza
-- **DOI:** [10.61879/riev702zkia202511](https://doi.org/10.61879/riev702zkia202511)
-- **Keywords:** Agency, Emergence, Agent-causation, Organization, Basic autonomy, Sensorimotor autonomy, Origins of life, Intentional action
-- **Landing page:** https://publications.barandiaran.net/p/2025-emergence-and-autonomous-agency/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2025-emergence-and-autonomous-agency.pdf) · [improved postprint (PDF)](https://publications.barandiaran.net/pdfs/2025-emergence-and-autonomous-agency-postprint.pdf)
-
-### Abstract
-
-The primary aim of emergentism is to find a balance between the undeniable material foundation of our reality and the complex characteristics displayed by biological and psychological phenomena. Emergentism disputes dualism by negating the need for separate substances or distinct domains of reality. Moreover, it contradicts reductionism by denying that all properties can be derived from lower or more fundamental levels of explanation. And against a proliferating pluralism, it preserves the coherence of a unified science by acknowledging systematic relations across levels that are accessible to scientific scrutiny. One of the greatest challenges to a scientific understanding of the world is agency as a manifestation of autonomous organized systems. Explaining agency (from the origins of life to the appearance of state intelligent agencies) involves explanatory resources unlike those of classical physicalist vocabulary: instead of events we speak of actions, instead of laws we talk of norms, instead of equilibria we talk of goals, instead of forces we talk of intentions. The most basic type of agent can be traced back to the recurrent interactions that a protocell establishes with its environment in order to stay alive. This minimal organization, that of basic autonomous systems, is used to illustrate the central features of organizational emergence and the distinctive form of causality that we attribute to agents. This way, in a world that is so often poorly understood as a mere collection of events, we can make room for a scientific understanding of the emergence of goal-directedness, reasons, and, ultimately, human agency.
-
-### Cite
-
-Barandiaran, X. E. (2025). Emergence and Autonomous Agency. *RIEV, Revista Internacional de Estudios Vascos*, *70*(2). https://doi.org/10.61879/riev702zkia202511
-
----
-
-## Thermina: A minimal model of autonomous agency from the lens of stochastic thermodynamics
-
-- **Authors:** Miguel Aguilera, Xabier E. Barandiaran
-- **Year:** 2024
-- **Type:** Conference Paper
-- **Publisher:** MIT Press
-- **DOI:** [10.1162/isal_a_00826](https://doi.org/10.1162/isal_a_00826)
-- **Topics (assigned by the site; no author keywords):** Autonomy, Agency, Adaptive behavior
-- **Landing page:** https://publications.barandiaran.net/p/2024-thermina-a-minimal-model-of-autonomous/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2024-thermina-a-minimal-model-of-autonomous.pdf)
-
-### Abstract
-
-Abstract. We introduce a minimal model of a thermodynamic agent capable of maintaining far-from-equilibrium states by actively harvesting and storing free energy from its environment. Inspired by minimal models of autonomy like Bittorio (Varela et al., 1991), our agent —labelled Thermina—gives shape to a theoretical framework for studying the interplay between thermodynamics and autonomy. By analytically studying the nonequilibrium steady state of the system, we distinguish between regions of ‘autonomous’ states —sustaining themselves out-of-equilibrium by harvesting free energy from the environment— and regions of ‘non-autonomous’ states —close to thermodynamic equilibrium and with very low chances of gathering free energy. Furthermore, we inspect the adaptive mechanisms that allow an agent to regulate its interaction with the environment to robustly maintain its nonequilibrium state. Studying in detail the behaviour of the system, we aim to provide insights into the broader question of how thermodynamic processes contribute to the emergence and maintenance of complex, adaptive behaviour in natural and artificial systems.
-
-### Cite
-
-Aguilera, M., & Barandiaran, X. E. (2024). Thermina: A minimal model of autonomous agency from the lens of stochastic thermodynamics. In *ALIFE 2024: Proceedings of the 2024 Artificial Life Conference*. MIT Press. https://doi.org/10.1162/isal_a_00826
-
----
-
-## Beyond fatalism: Gaia, entropy, and the autonomy of anthropogenic life on Earth
-
-- **Authors:** Alejandro Merlo, Xabier E. Barandiaran
-- **Year:** 2024
-- **Type:** Journal Article
-- **Published in:** Ethics in Science and Environmental Politics, 24, 61-75
-- **DOI:** [10.3354/esep00213](https://doi.org/10.3354/esep00213)
-- **Keywords:** Thermodynamics, Life system, Earth system science, Gaia, Maximum entropy production, Climate change
-- **Landing page:** https://publications.barandiaran.net/p/2024-beyond-fatalism-gaia-entropy-and-the/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2024-beyond-fatalism-gaia-entropy-and-the.pdf)
-
-### Abstract
-
-The current disruption of ecosystems and climate systems can be likened to an increase in entropy within our planet. This concept is often linked to the second law of thermodynamics, which predicts a necessary rise in entropy resulting from all material and energy-related processes, including the intricate organisation of living systems. Consequently, discussions surrounding the ongoing crisis commonly carry an underlying sense of fatalism when referencing thermodynamic principles. In this study, we explore how the understanding of life has been harmonized with thermodynamics to show that entropy production is a consequence of heightened complexity in life rather than its breakdown. Furthermore, it is crucial to perform a thermodynamic analysis of the Earth system as a whole to dispel fatalistic assumptions. The extremum principles linked to thermodynamics do not foretell the precise evolution of complex organisations but rather set the thermodynamic boundaries associated with their development. Ultimately, treating the Earth system as an integrated autonomous entity in which life and human societies play pivotal roles is essential for charting a sustainable path forward for humanity. Understanding how to contribute to thermodynamic states that are more conducive to life, rather than hastening the journey towards chaotic states, is paramount for human survival and well-being in the Anthropocene era.
-
-### Cite
-
-Merlo, A., & Barandiaran, X. E. (2024). Beyond fatalism: Gaia, entropy, and the autonomy of anthropogenic life on Earth. *Ethics in Science and Environmental Politics*, *24*, 61-75. https://doi.org/10.3354/esep00213
-
----
-
-## Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence
-
-- **Authors:** Xabier E. Barandiaran, Antonio Calleja-López, Arnau Monterde, Carol Romero
-- **Year:** 2024
-- **Type:** Book
-- **Publisher:** Springer Nature Switzerland, Cham, Switzerland
-- **DOI:** [10.1007/978-3-031-50784-7](https://doi.org/10.1007/978-3-031-50784-7)
-- **Keywords:** Collective intelligence, Decidim, Democratic innovation, Digital democracy, Digital platforms, Metadecidim, Network society, Participatory democracy, Participatory governance, Political network, Public-commons partnership, Software development, Techno-politics
-- **Landing page:** https://publications.barandiaran.net/p/2024-decidim-a-technopolitical-network-for-participatory/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2024-decidim-a-technopolitical-network-for-participatory.pdf)
-
-### Abstract
-
-This book presents Decidim, the free software platform and community for participatory democracy, and the philosophy, practice and autonomy of a collective platform in the age of digital intelligence. Chapter 1 summarizes the nature of the project, its impact, its history and why it was born in the context of cognitive capitalism and the decline of neoliberal "democracies" on the one hand, and the dawn of digital commons and radical democracy on the other. Chapter 2, the most theoretical, reviews contemporary social and democratic theory to explain the radically democratic vision that Decidim aims to achieve. Chapter 3 covers perhaps the most original aspect of the project, its technopolitical crafting: how technical details are assembled to produce specific political effects, and how the community recursively embodies those technical and political mechanisms in its own constitution. Chapter 4 gives a technical description of the infrastructure: the software, the community and the legal framework. Chapter 5, the most philosophical and speculative, recapitulates the book, projects past, present and future challenges and offers a reading of what Decidim is and could be. The book draws on the IAS-Research group's study of the autonomy of the living, transposed to the autonomy of sociotechnical hybrids. It is published open access under a Creative Commons BY-SA licence.
-
-### About the book
-
-*From the author’s blog: [Decidim Book is out!](https://xabier.barandiaran.net/2024/02/01/decidim-book-is-out/) (1 February 2024)*
-
-It has taken **almost 6 years** since we started writing what, at the time, we called *Decidim’s White Paper*. Some drafts of the early book have been circulating ever since, but we never completed the story. We were very busy doing [Decidim](https://decidim.org). Years passed, the project settled, and we took the time (thanks Antonio for offering us the great opportunity to push the book forward in Arantzazu!) **to finally write it**.
-
-The **table of contents of the book** makes for a good summary:
-
-- Decidim: A Brief Overview Here we summarize the nature of the project, its current impact, its history and why the project was born in the context of cognitive capitalism and the decline of neoliberal “democracies” on the one hand, and the dawn of digital commons and radical democracy on the other.
-
-- The Political Plane: Decidim and the Vision of a Radically Democratic Society This part is the most theoretical, we review contemporary social and democratic theory to explain the type of democratic vision that Decidim is aimed to achieve.
-
-- The Technopolitical Plane: Decidim as a Democratic Software Paradigm This chapter covers perhaps the most original aspect of the project, its careful technopolitical crafting, the way in which technical details are assembled to produce specific types of political effects and how the community embodies recursively those technical and political mechanism on its own constitution.
-
-- The Technical Plane: The Fabric of an Infrastructure As the title anticipates, this is the most technical description of how the software, the community and the legal framework of Decidim fit together.
-
-- A Technopolitical Network for Participatory Democracy: The Future of a Collective Platform This is perhaps the most philosophical and speculative of all chapters. Recapitulating the content of the entire book, we project past, present and future challenges and provide a reading of what Decidim *is* and *could* be.
-
-As an academic publication the book owes much to the work of [IAS-Research](https://ias-research.net) Group, and its decades of study of the *autonomy of the living*, now transposed to the autonomy of sociotechnical hybrids like this project: the democratic autonomous assemblage of the organic and the inorganic. The project [Outonomy](https://outonomy.net) partially financed the publication with [Open Access CreativeCommons By-SA licence](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
-
-I leave you with two quotes of the conclusions (chapter 5):
-
-> At the beginning of this book, we made clear that a project like Decidim might be necessary, but is certainly not sufficient for advancing democracy. There is no future for Decidim or for democracy without a deep transformation of the material living conditions, the social (and global) inequalities and the myriad of oppressive structures that are reproduced every day. Decidim should leave no room for techno-solutionism (the idea that social or political problems have technological solutions). It should equally debunk techno-fatalism. It already has. Decidim is an example of how it is possible to create and deploy a large-scale, radically transformative software project out of the platform capitalist model. An important challenge to any radical democratization process (particularly when addressing struggles) is the problem of coordination of collective action. This is where Decidim should be ready to become a valuable infrastructure, which may then contribute to address the challenges of complexity and conflictuality of society. (p. 124-5)
-
-> As a coagulation of hundreds of Metadecidim debates, the movement recursivity includes this very text; and so recrafts thinking, action, and, crucially, the frequently forgotten (re)production. We began suggesting that this book aims to think through Decidim after we did take part in it. Actually, we were thinking through Decidim as we were doing it, and Decidim keeps making and thinking itself today. With this book we came to recapitulate and throw out several lines of flight that show how Decidim has aimed to retie technology, politics, economics, ecology and beyond, and that flight has the form of a living animal: it is the flight of a cyborg owl. The cyborg owl can be taken as an imaginary ode to our animal and our technical, increasingly post-natural and allegedly post-humanist condition. Yet this owl is not the symbol of a Hegelian self-reflective movement that satisfies itself in contemplation, but the owl that flies in the evening to bring, back to the nest, the provision to sustain a new day. It is reflective action and active reflection aimed at producing and reproducing flourishing forms of life. (p.130-1)
-
-### Reviews
-
-- Peiruza Parga, J. (2024). Reseña de "Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence". Argumentos de Razón Técnica, 249–274.
-- Navarro, F. S. (2025). Xabier Barandiaran, Antonio Calleja-López, Arnau Monterde, and Carol Romero, Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence. International Journal of Communication, 19, 4. https://ijoc.org/index.php/ijoc/article/view/25463
-
-### Cite
-
-Barandiaran, X. E., Calleja-López, A., Monterde, A., & Romero, C. (2024). *Decidim, a Technopolitical Network for Participatory Democracy: Philosophy, Practice and Autonomy of a Collective Platform in the Age of Digital Intelligence*. Springer Nature Switzerland. https://doi.org/10.1007/978-3-031-50784-7
-
----
-
-## Personal Autonomy and (Digital) Technology: An Enactive Sensorimotor Framework
-
-- **Authors:** Marta Pérez-Verdugo, Xabier E. Barandiaran
-- **Year:** 2023
-- **Type:** Journal Article
-- **Published in:** Philosophy & Technology, 36(4), 84
-- **DOI:** [10.1007/s13347-023-00683-y](https://doi.org/10.1007/s13347-023-00683-y)
-- **Keywords:** Sensorimotor autonomy, Personal autonomy, Digital platforms, Interface design, Dark patterns, Technology and autonomy
-- **Landing page:** https://publications.barandiaran.net/p/2023-personal-autonomy-and-digital-technology-an/
-- **Open full text:** [PDF](https://publications.barandiaran.net/pdfs/2023-personal-autonomy-and-digital-technology-an.pdf)
-
-### Abstract
-
-Many digital technologies, designed and controlled by intensive data-driven corporate platforms, have become ubiquitous for many of our daily activities. This has raised political and ethical concerns over how they might be threatening our personal autonomy. However, not much philosophical attention has been paid to the specific role that their hyper-designed (sensorimotor) interfaces play in this regard. In this paper, we aim to offer a novel framework that can ground personal autonomy on sensorimotor interaction and, from there, directly address how technological design affects personal autonomy. To do this, we will draw from enactive sensorimotor approaches to cognition, focusing on the central notion of habits, understood as sensorimotor schemes that, in networked relations, give rise to sensorimotor agency. Starting from sensorimotor agency as a basis for more complex forms of personal autonomy, our approach gives us grounds to analyse our relationship with technology (in general) and to distinguish between autonomy-enhancing and autonomy-diminishing technologies. We argue that, by favouring/obstructing the enactment of certain (networks of) habits over others, technologies can directly act upon our personal autonomy, locally and globally. With this in mind, we then discuss how current digital technologies are often being designed to be autonomy-diminishing (as is the case of “dark patterns” in design), and sketch some ideas on how to build more autonomy-enhancing digital technologies.
-
-### Cite
-
-Pérez-Verdugo, M., & Barandiaran, X. E. (2023). Personal Autonomy and (Digital) Technology: An Enactive Sensorimotor Framework. *Philosophy & Technology*, *36*(4), 84. https://doi.org/10.1007/s13347-023-00683-y
 
 ---
