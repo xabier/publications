@@ -21,6 +21,7 @@ Writes
   llms.txt              short index for AI systems (https://llmstxt.org)
   llms-full.txt         every record with abstract and keywords, one file
   sitemap.xml
+  explore/              concept map, by explore.py (page, index.md, concepts.json)
 and rewrites index.html in place (idempotent; safe to re-run):
   - drops the bulky data-search attributes (script.js builds search text)
   - trims the head JSON-LD to an index (full records live on landing pages)
@@ -40,6 +41,7 @@ import urllib.parse
 from xml.sax.saxutils import escape as xml_escape
 
 import audiometa
+import explore
 import fulltext
 import machine
 import og_card
@@ -1186,6 +1188,8 @@ How to read this site (for AI agents and crawlers):
                  + (f" Keywords: {', '.join(r['keywords'])}." if r["keywords"] else "")
                  + (f" Topics: {', '.join(sj['label'] for sj in r['subjects'])}." if r["subjects"] else "")
                  + (f" [{', '.join(extra)}]" if extra else ""))
+    if explore.llms_lines():
+        L += ["", "## Concept map", ""] + explore.llms_lines()
     L += ["", "## Optional", "",
           f"- [Homepage]({BASE}/): the full human-oriented list (large HTML page with filters)",
           f"- [Sitemap]({BASE}/sitemap.xml)",
@@ -1403,6 +1407,11 @@ def run(entries):
            "count": len(chron), "items": [public(r) for r in chron]}
     machine.write_schema()
     write(os.path.join(ROOT, "publications.json"), json.dumps(out, ensure_ascii=False, indent=1) + "\n")
+    try:                                    # concept map (/explore/), from the records just written
+        explore.run(out["items"], today)
+    except Exception as ex:                 # a problem with the map must not stop the list from being built
+        explore.STATS["error"] = f"{type(ex).__name__}: {ex}"
+        print("explore: NOT rebuilt:", explore.STATS["error"])
     write(os.path.join(ROOT, "publications.csl.json"),
           json.dumps([csl(r) for r in chron], ensure_ascii=False, indent=1) + "\n")
     for ext in ("bib", "ris"):
@@ -1433,7 +1442,7 @@ def run(entries):
     write(os.path.join(ROOT, "llms.txt"), build_llms(chron, today, [fn for fn, _ in parts]))
 
     # ---- slim + link index.html, then sitemap (needs final mtimes)
-    write(INDEX, slim_index(doc, chron))
+    write(INDEX, explore.inject_teaser(slim_index(doc, chron)))
     n_urls = machine.build_sitemap(chron)
 
     size = lambda fn: os.path.getsize(os.path.join(ROOT, fn)) // 1024

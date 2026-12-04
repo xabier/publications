@@ -44,6 +44,9 @@ def build_sitemap(records):
     urls = []
     newest = max(record_lastmod(r) for r in records)
     urls.append(("/", newest))
+    import explore
+    for p in explore.sitemap_paths():           # concept map: page and its two twins
+        urls.append((p, newest))
     for r in records:
         lm = record_lastmod(r)
         urls.append((f"/p/{r['slug']}/", lm))

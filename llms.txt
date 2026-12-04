@@ -149,6 +149,10 @@ How to read this site (for AI agents and crawlers):
 - [Hacklabs. Ensamblaje colectivo de la tecnopolítica como realidad social](https://publications.barandiaran.net/p/2003-hacklabs-ensamblaje-colectivo-de-la-tecnopolitica/index.md): Xabier E. Barandiaran (2003). Journal Article. Topics: Technopolitics & democracy. [open PDF]
 - [Adaptive Behaviour, Autonomy and Value systems. Normative function in dynamical adaptive systems](https://publications.barandiaran.net/p/2002-adaptive-behaviour-autonomy-and-value-systems/index.md): Xabier E. Barandiaran (2002). Thesis. Keywords: Homeostatic adaptation, Autonomy, Value systems, Dynamical systems, Adaptive behaviour, Emergent autonomous functionality, Normativity, Simulation models. Topics: Autonomy, Normativity & function. [open PDF]
 
+## Concept map
+
+- Concept map: [explore/index.md](https://publications.barandiaran.net/explore/index.md) lists 279 concepts found in the full texts, the groups they form and what each goes with; [explore/concepts.json](https://publications.barandiaran.net/explore/concepts.json) has the publications of every concept. Interactive version: https://publications.barandiaran.net/explore/
+
 ## Optional
 
 - [Homepage](https://publications.barandiaran.net/): the full human-oriented list (large HTML page with filters)

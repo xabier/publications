@@ -12,6 +12,7 @@ The repository *is* the site: GitHub Pages serves the `main` branch as it stands
 | Path | Content |
 |---|---|
 | `index.html` | The complete list, with search and filters |
+| `explore/` | Concept map: the concepts found in the full texts, the groups they form and the publications of each, with `index.md` and `concepts.json` twins |
 | `p/{slug}/` | One page per publication, with `index.md` and `index.json` twins and, where a web full text exists, `fulltext.md` |
 | `pdfs/`, `html/` | Open PDFs and web full texts |
 | `audio/`, `podcasts/`, `videos/`, `slides/`, `txt/` | Audiobooks, podcasts, videos, slides, scripts for text-to-speech |

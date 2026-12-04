@@ -435,5 +435,36 @@
    "artificial-life-robotics"
   ]
  },
- "_site_summaries_about": "data/site-summaries/{ZoteroKey}.txt: a short summary shown where a publication has no abstract. Written for the site (with AI assistance, from the full text), labelled as such on every page and in every format, and never exported as the publication's abstract (not in BibTeX, RIS, CSL or the PDF)."
+ "_site_summaries_about": "data/site-summaries/{ZoteroKey}.txt: a short summary shown where a publication has no abstract. Written for the site (with AI assistance, from the full text), labelled as such on every page and in every format, and never exported as the publication's abstract (not in BibTeX, RIS, CSL or the PDF).",
+ "explore": {
+  "announce": "New",
+  "groups": [
+   {
+    "anchor": "Autonomy",
+    "name": "Life",
+    "label_near": "Normativity"
+   },
+   {
+    "anchor": "Cognition",
+    "name": "Mind and cognition"
+   },
+   {
+    "anchor": "Technopolitics",
+    "name": "Technopolitics"
+   },
+   {
+    "anchor": "Artificial intelligence",
+    "name": "Philosophy of AI"
+   },
+   {
+    "anchor": "Outonomy",
+    "name": "Social-ecological systems"
+   }
+  ],
+  "orient": {
+   "right": "Technopolitics",
+   "top": "Artificial intelligence"
+  }
+ },
+ "_explore_about": "Concept map (/explore/). announce: word shown before 'Concept map' in the header of the home page ('' for none). groups: the names of the groups of the map; each group of data/explore/layout.json is recognised by one concept that belongs to it (anchor); label_near: write the name of the group below this concept instead of at the outer edge of the group. orient: which way round explore_layout.py turns a new map (the group of 'right' to the right, of 'top' to the top). The vocabulary is in data/explore/vocabulary.json."
 }

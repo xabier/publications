@@ -1,0 +1,273 @@
+{
+ "_about": "Vocabulary of the concept map (/explore/), on top of the authors' keywords and citelib.LEXICON. merge: keyword as written (lower case) -> concept it counts for. extra: other spellings and translations searched in the texts for a concept (regular expressions). text: recurrent phrases of the texts that are nobody's keyword, added as concepts (regular expressions). head_only: everyday words that count only where they are in a title, abstract or keyword list.",
+ "merge": {
+  "política": "Politics",
+  "poder": "Power",
+  "autonomía": "Autonomy",
+  "información": "Information",
+  "comunicación": "Communication",
+  "participación": "Participation",
+  "software libre": "Free software",
+  "código abierto": "Open source",
+  "cooperación": "Cooperation",
+  "procesos de participación": "Participatory processes",
+  "capitalismo cognitivo": "Cognitive capitalism",
+  "servicios digitales": "Digital services",
+  "diseño participativo": "Participatory design",
+  "conocimiento libre": "Free knowledge",
+  "ciencia abierta": "Open Science",
+  "ciencia ciudadana": "Citizen science",
+  "capitalismo académico": "Academic capitalism",
+  "ciberespacio": "Cyberspace",
+  "democracia digital": "Digital democracy",
+  "red política": "Political network",
+  "plataforma digital de participación": "Digital participation platforms",
+  "metabolismo": "Metabolism",
+  "algoritmos genéticos": "Genetic algorithms",
+  "transferencia genética horizontal": "Horizontal gene transfer",
+  "redes bacterianas": "Bacterial networks",
+  "redes de innovación tecnológica": "Technological innovation networks",
+  "nuevos movimientos sociales": "Social movements",
+  "activismo digital y telemático": "Digital activism",
+  "guerrilla de la comunicación": "Communication guerrilla",
+  "configuración de plataforma": "Platform configuration",
+  "diseño de políticas públicas": "Public policy design",
+  "investigación-acción participativa": "Participatory action research",
+  "infraestructuras científicas abiertas": "Open science infrastructures",
+  "procommons": "Commons",
+  "situated hkb model": "HKB model",
+  "extended cognition": "Extended mind",
+  "metodología": "Methodology",
+  "network-movements": "Social movements",
+  "behavioural norms": "Normative behaviour",
+  "tecnopolítica": "Technopolitics",
+  "techno-politics": "Technopolitics",
+  "tecnopolitica": "Technopolitics",
+  "participación democrática": "Participatory democracy",
+  "democracia participativa": "Participatory democracy",
+  "socialecological systems": "Social-ecological systems",
+  "cognitive science": "Cognitive science",
+  "large language models": "Large language models",
+  "llms": "Large language models",
+  "generative ai": "Generative AI",
+  "autonomous systems": "Autonomous systems",
+  "normative behavior": "Normative behaviour",
+  "adaptive behaviour": "Adaptive behavior",
+  "habit": "Habits",
+  "embodiment": "Embodiment",
+  "enactive cognitive science": "Enactivism",
+  "enactive approach": "Enactivism",
+  "enaction": "Enactivism",
+  "dividual": "Dividuality",
+  "midtention": "Midtended cognition",
+  "digital platforms": "Digital platforms",
+  "attention": "Attention",
+  "sensorimotor autonomy": "Sensorimotor autonomy"
+ },
+ "extra": {
+  "Open source": [
+   "open[- ]source"
+  ],
+  "Cognitive capitalism": [
+   "cognitive capitalism"
+  ],
+  "Citizen science": [
+   "citizen science"
+  ],
+  "Open Science": [
+   "open science"
+  ],
+  "Free knowledge": [
+   "free knowledge"
+  ],
+  "Participatory design": [
+   "participatory design"
+  ],
+  "Genetic algorithms": [
+   "genetic algorithms?"
+  ],
+  "Politics": [
+   "politics"
+  ],
+  "Power": [
+   "power"
+  ],
+  "Information": [
+   "information"
+  ],
+  "Communication": [
+   "communication"
+  ],
+  "Participation": [
+   "participation"
+  ],
+  "Autonomy": [
+   "autonom[ií]a",
+   "autonomia"
+  ],
+  "Agency": [
+   "agencia",
+   "agencialidad"
+  ],
+  "Normativity": [
+   "normatividad"
+  ],
+  "Technopolitics": [
+   "tecnopol[ií]tic\\w*",
+   "techno-?politic\\w*"
+  ],
+  "Participatory democracy": [
+   "democracia participativa",
+   "participaci[óo]n democr[áa]tica",
+   "participatory democrac(?:y|ies)"
+  ],
+  "Free software": [
+   "software libre",
+   "programari lliure"
+  ],
+  "Commons": [
+   "procom[uú]n",
+   "b[eé]n com[uú]",
+   "bienes comunes"
+  ],
+  "Collective intelligence": [
+   "inteligencia colectiva"
+  ],
+  "Collective identity": [
+   "identidad(?:es)? colectivas?"
+  ],
+  "Technological sovereignty": [
+   "soberan[ií]a tecnol[óo]gica",
+   "sobirania tecnol[òo]gica"
+  ],
+  "Decidim": [
+   "decidim"
+  ],
+  "Large language models": [
+   "large language models?",
+   "\\bLLMs?\\b"
+  ],
+  "Enactivism": [
+   "enactiv\\w+",
+   "enaction"
+  ],
+  "Habits": [
+   "h[áa]bitos?"
+  ],
+  "Self-organization": [
+   "auto-?organizaci[óo]n"
+  ],
+  "Complexity": [
+   "complejidad"
+  ],
+  "Democracy": [
+   "democracia",
+   "democrac(?:y|ies)"
+  ],
+  "Social movements": [
+   "movimientos? sociales?",
+   "15m"
+  ],
+  "Open access": [
+   "acceso abierto"
+  ],
+  "Hacktivism": [
+   "hacktivis\\w+",
+   "hacklabs?"
+  ]
+ },
+ "text": {
+  "Nervous system": [
+   "nervous systems?",
+   "sistemas? nerviosos?"
+  ],
+  "Living systems": [
+   "living (?:systems?|beings?|organisms?)",
+   "sistemas? vivos?",
+   "seres vivos"
+  ],
+  "Essential variables": [
+   "essential variables?"
+  ],
+  "Complex systems": [
+   "complex systems?",
+   "sistemas complejos"
+  ],
+  "Operational closure": [
+   "operational closure",
+   "organi[sz]ational closure",
+   "clausura operacional"
+  ],
+  "State space": [
+   "state space",
+   "phase space"
+  ],
+  "Minimal models": [
+   "minimal models?"
+  ],
+  "Coordination patterns": [
+   "coordination patterns?",
+   "patterns? of coordination"
+  ],
+  "Brain dynamics": [
+   "brain dynamics"
+  ],
+  "Information processing": [
+   "information[- ]processing"
+  ],
+  "Sense-making": [
+   "sense-?\\s?making",
+   "sensemaking"
+  ],
+  "Dissipative structures": [
+   "dissipative (?:structures?|systems?)"
+  ],
+  "Adaptive regulation": [
+   "adaptive regulation"
+  ],
+  "Natural selection": [
+   "natural selection"
+  ],
+  "Systems theory": [
+   "systems theory"
+  ],
+  "Collective action": [
+   "collective action",
+   "acci[óo]n colectiva"
+  ],
+  "Technical objects": [
+   "technical objects?"
+  ],
+  "Social media": [
+   "social media",
+   "social networks?",
+   "redes sociales"
+  ],
+  "Boundary conditions": [
+   "boundary conditions?"
+  ],
+  "Phase relations": [
+   "phase relations?",
+   "relative phase"
+  ]
+ },
+ "head_only": [
+  "Authorship",
+  "Collectivity",
+  "Communication",
+  "Cooperation",
+  "Creativity",
+  "Engagement",
+  "Incarnation",
+  "Incorporation",
+  "Information",
+  "Integration",
+  "Methodology",
+  "Participation",
+  "Politics",
+  "Power",
+  "Spatiality",
+  "Sustainability",
+  "Temporality"
+ ]
+}

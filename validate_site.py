@@ -158,6 +158,38 @@ def check():
             add("Build", f"p/{i['slug']}/: link with a raw space ({bad[0]})")
         if doc.count("<h1") != 1:
             add("Build", f"p/{i['slug']}/: {doc.count('<h1')} top-level headings")
+
+    # ---- concept map (/explore/)
+    twin = _load("explore/concepts.json")
+    lay = _load("data/explore/layout.json", {}).get("concepts", {})
+    if not twin or not os.path.exists(os.path.join(ROOT, "explore", "index.html")):
+        add("Explore", "explore/ is missing or incomplete: run build_site.py (needs pdftotext)")
+    else:
+        on_map = [c for c in twin["concepts"] if "position" in c]
+        new = [c["label"] for c in on_map if c["label"] not in lay]
+        if new:
+            add("Explore", f"{len(new)} concept(s) are on the map but not in the layout, so they sit beside their closest "
+                           f"concepts for now ({', '.join(new[:8])}{'…' if len(new) > 8 else ''}). To redraw the map: "
+                           "python3 explore_layout.py, then --write (every concept moves)")
+        stray = [c["label"] for c in on_map if c.get("group") is None]
+        if len(stray) > 3:
+            add("Explore", f"{len(stray)} concepts on the map belong to no named group: check data/site.json explore.groups")
+        used = {p["id"].rstrip("/").rsplit("/", 1)[-1] for c in twin["concepts"] for p in c["publications"]}
+        none = sorted(slugs - used)
+        if none:
+            add("Explore", f"{len(none)} publication(s) with no concept at all: {', '.join(none[:6])}")
+        gone = sorted(used - slugs)
+        if gone:
+            add("Explore", f"explore/concepts.json names publications that are not in the list: {', '.join(gone[:6])}")
+        if twin.get("generated") != pub.get("generated"):
+            add("Explore", f"explore/ was built on {twin.get('generated')}, the list on {pub.get('generated')}: "
+                           "see the 'explore:' line of the last build")
+        page = open(os.path.join(ROOT, "explore", "index.html"), encoding="utf-8").read()
+        if re.search(r"__[A-Z0-9_]+__", page.split('<script type="application/json"')[0]):
+            add("Explore", "explore/index.html: a placeholder of the template was not filled")
+        home = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+        if 'href="explore/"' not in home:
+            add("Explore", "the home page does not link to explore/")
     return out
 
 
